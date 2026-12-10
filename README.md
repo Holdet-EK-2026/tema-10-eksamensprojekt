@@ -16,3 +16,20 @@ Desktop og mobil deler HTML-filer. `css/` er til designtokens, fælles stil, kom
 `assets/` har mapper til billeder, videoer, ikoner, fonte, ornamenter og logoer.
 
 [Endelig Prototype](https://www.figma.com/design/ClCWwkR2WiR5lqCVtdxlwI?node-id=1-5)
+
+## Planlagt Supabase-integration
+
+Frontend bruger fortsat HTML, CSS og Vanilla JavaScript uden frameworks eller nye afhængigheder. Når integrationen implementeres, skal `js/supabase.js` samle dataopslag via Supabases REST-API med browserens `fetch`. De sidespecifikke filer skal bruge dette fælles modul og stå for visningen af indholdet.
+
+| Fil | Planlagt ansvar |
+|---|---|
+| `js/supabase.js` | Fælles dataopslag for de moduler, der viser dynamisk indhold. |
+| `js/menukort.js` | Vise retter, kategorier og priser på menukortet. |
+| `js/cocktailkort.js` | Vise cocktails, kategorier og priser på cocktailkortet. |
+| `js/royal-arena.js` | Vise koncertmenu og relevante koncertdatoer. |
+| `js/forside.js` | Vise udvalgt indhold på forsiden, fx næste event. |
+| `js/footer.js` | Vise fælles footeroplysninger som åbningstider og kontakt. |
+| `supabase/migrations/.gitkeep` | Holde mappen til fremtidige SQL-migrationer i Git. |
+| `supabase/seed.sql` | Rumme eksempeldata til lokal udvikling, når databaseskemaet er etableret. |
+
+Alle otte nye filer er tomme. Database, tabeller, adgangsregler og API-konfiguration afventer implementeringen.
