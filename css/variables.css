@@ -1,0 +1,53 @@
+:root {
+  --color-green: #203d32;
+  --color-cream: #f5ebdd;
+  --color-paper: #fcf7ee;
+  --color-gold: #c49a4a;
+  --color-chili: #8f302c;
+
+  --color-text: var(--color-green);
+  --color-background: var(--color-cream);
+  --font-heading: "Chonburi", Georgia, serif;
+  --font-body: "Sarabun", Arial, sans-serif;
+  --font-lora: "Lora", Georgia, serif;
+  --font-inter: "Inter", Arial, sans-serif;
+  --text-small: 0.875rem;
+  --text-body: 1rem;
+  --text-lead: clamp(1.125rem, 1rem + 0.45vw, 1.375rem);
+  --text-title: clamp(2.375rem, 1.625rem + 3vw, 4.875rem);
+  --text-section: clamp(2rem, 1.625rem + 1.55vw, 3.625rem);
+  --text-subheading: clamp(1.375rem, 1.125rem + 0.65vw, 2rem);
+  --line-height-body: 1.55;
+  --line-height-heading: 1.16;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-12: 3rem;
+  --space-section: clamp(3rem, 2rem + 4vw, 6rem);
+  --page-gutter: clamp(1.5rem, 5.55vw, 5rem);
+  --content-width: 80rem;
+  --prose-width: 65ch;
+
+  --radius-control: 0.3125rem;
+  --radius-close: 0.75rem;
+  --radius-card: 1.875rem;
+  --radius-pill: 100vw;
+  --target-size: 2.75rem;
+  --header-offset: 0rem;
+  --header-row: 4.25rem;
+  --woven-height: 1.375rem;
+  --woven-border: url("../assets/ornaments/vaevet-kant-mobil.svg");
+}
+
+@media (min-width: 64rem) {
+  :root {
+    --header-row: 4.625rem;
+    --woven-height: 1.625rem;
+    --woven-border: url("../assets/ornaments/vaevet-kant-desktop.svg");
+  }
+}
