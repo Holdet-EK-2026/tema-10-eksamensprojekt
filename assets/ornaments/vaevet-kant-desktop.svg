@@ -1,0 +1,354 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="26" viewBox="0 0 1440 26" fill="none">
+  <g id="Vævet kant" clip-path="url(#clip0_1_5)">
+    <rect id="Tråd · mørkegrøn" width="1440" height="26" fill="#203D32" />
+    <rect id="Indvævet chilirød" y="5" width="1440" height="16" fill="#8F302C" fill-opacity="0.658824" />
+    <rect id="Øvre kant" y="4" width="1440" height="1" fill="#C49A4A" fill-opacity="0.623529" />
+    <rect id="Nedre kant" y="21" width="1440" height="1" fill="#C49A4A" fill-opacity="0.623529" />
+    <g id="Vævemotiv" clip-path="url(#clip1_1_5)">
+      <rect id="Kantsting" x="38.75" y="4.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_2" x="36.25" y="6.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_3" x="41.25" y="6.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_4" x="33.75" y="9.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_5" x="43.75" y="9.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_6" x="31.25" y="11.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_7" x="46.25" y="11.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_8" x="33.75" y="14.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_9" x="43.75" y="14.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_10" x="36.25" y="16.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_11" x="41.25" y="16.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_12" x="38.75" y="19.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Midtersting" x="38.75" y="11.75" width="2.5" height="2.5" fill="#F5EBDD" fill-opacity="0.760784" />
+    </g>
+    <rect id="Mellemsting" x="75" y="12.5" width="14" height="1" fill="#C49A4A" fill-opacity="0.533333" />
+    <g id="Vævemotiv_2" clip-path="url(#clip2_1_5)">
+      <rect id="Kantsting_13" x="118.75" y="4.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_14" x="116.25" y="6.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_15" x="121.25" y="6.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_16" x="113.75" y="9.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_17" x="123.75" y="9.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_18" x="111.25" y="11.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_19" x="126.25" y="11.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_20" x="113.75" y="14.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_21" x="123.75" y="14.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_22" x="116.25" y="16.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_23" x="121.25" y="16.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_24" x="118.75" y="19.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Midtersting_2" x="118.75" y="11.75" width="2.5" height="2.5" fill="#F5EBDD" fill-opacity="0.760784" />
+    </g>
+    <rect id="Mellemsting_2" x="155" y="12.5" width="14" height="1" fill="#C49A4A" fill-opacity="0.533333" />
+    <g id="Vævemotiv_3" clip-path="url(#clip3_1_5)">
+      <rect id="Kantsting_25" x="198.75" y="4.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_26" x="196.25" y="6.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_27" x="201.25" y="6.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_28" x="193.75" y="9.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_29" x="203.75" y="9.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_30" x="191.25" y="11.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_31" x="206.25" y="11.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_32" x="193.75" y="14.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_33" x="203.75" y="14.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_34" x="196.25" y="16.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_35" x="201.25" y="16.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_36" x="198.75" y="19.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Midtersting_3" x="198.75" y="11.75" width="2.5" height="2.5" fill="#F5EBDD" fill-opacity="0.760784" />
+    </g>
+    <rect id="Mellemsting_3" x="235" y="12.5" width="14" height="1" fill="#C49A4A" fill-opacity="0.533333" />
+    <g id="Vævemotiv_4" clip-path="url(#clip4_1_5)">
+      <rect id="Kantsting_37" x="278.75" y="4.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_38" x="276.25" y="6.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_39" x="281.25" y="6.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_40" x="273.75" y="9.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_41" x="283.75" y="9.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_42" x="271.25" y="11.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_43" x="286.25" y="11.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_44" x="273.75" y="14.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_45" x="283.75" y="14.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_46" x="276.25" y="16.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_47" x="281.25" y="16.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_48" x="278.75" y="19.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Midtersting_4" x="278.75" y="11.75" width="2.5" height="2.5" fill="#F5EBDD" fill-opacity="0.760784" />
+    </g>
+    <rect id="Mellemsting_4" x="315" y="12.5" width="14" height="1" fill="#C49A4A" fill-opacity="0.533333" />
+    <g id="Vævemotiv_5" clip-path="url(#clip5_1_5)">
+      <rect id="Kantsting_49" x="358.75" y="4.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_50" x="356.25" y="6.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_51" x="361.25" y="6.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_52" x="353.75" y="9.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_53" x="363.75" y="9.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_54" x="351.25" y="11.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_55" x="366.25" y="11.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_56" x="353.75" y="14.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_57" x="363.75" y="14.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_58" x="356.25" y="16.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_59" x="361.25" y="16.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_60" x="358.75" y="19.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Midtersting_5" x="358.75" y="11.75" width="2.5" height="2.5" fill="#F5EBDD" fill-opacity="0.760784" />
+    </g>
+    <rect id="Mellemsting_5" x="395" y="12.5" width="14" height="1" fill="#C49A4A" fill-opacity="0.533333" />
+    <g id="Vævemotiv_6" clip-path="url(#clip6_1_5)">
+      <rect id="Kantsting_61" x="438.75" y="4.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_62" x="436.25" y="6.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_63" x="441.25" y="6.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_64" x="433.75" y="9.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_65" x="443.75" y="9.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_66" x="431.25" y="11.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_67" x="446.25" y="11.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_68" x="433.75" y="14.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_69" x="443.75" y="14.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_70" x="436.25" y="16.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_71" x="441.25" y="16.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_72" x="438.75" y="19.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Midtersting_6" x="438.75" y="11.75" width="2.5" height="2.5" fill="#F5EBDD" fill-opacity="0.760784" />
+    </g>
+    <rect id="Mellemsting_6" x="475" y="12.5" width="14" height="1" fill="#C49A4A" fill-opacity="0.533333" />
+    <g id="Vævemotiv_7" clip-path="url(#clip7_1_5)">
+      <rect id="Kantsting_73" x="518.75" y="4.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_74" x="516.25" y="6.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_75" x="521.25" y="6.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_76" x="513.75" y="9.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_77" x="523.75" y="9.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_78" x="511.25" y="11.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_79" x="526.25" y="11.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_80" x="513.75" y="14.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_81" x="523.75" y="14.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_82" x="516.25" y="16.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_83" x="521.25" y="16.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_84" x="518.75" y="19.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Midtersting_7" x="518.75" y="11.75" width="2.5" height="2.5" fill="#F5EBDD" fill-opacity="0.760784" />
+    </g>
+    <rect id="Mellemsting_7" x="555" y="12.5" width="14" height="1" fill="#C49A4A" fill-opacity="0.533333" />
+    <g id="Vævemotiv_8" clip-path="url(#clip8_1_5)">
+      <rect id="Kantsting_85" x="598.75" y="4.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_86" x="596.25" y="6.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_87" x="601.25" y="6.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_88" x="593.75" y="9.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_89" x="603.75" y="9.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_90" x="591.25" y="11.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_91" x="606.25" y="11.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_92" x="593.75" y="14.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_93" x="603.75" y="14.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_94" x="596.25" y="16.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_95" x="601.25" y="16.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_96" x="598.75" y="19.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Midtersting_8" x="598.75" y="11.75" width="2.5" height="2.5" fill="#F5EBDD" fill-opacity="0.760784" />
+    </g>
+    <rect id="Mellemsting_8" x="635" y="12.5" width="14" height="1" fill="#C49A4A" fill-opacity="0.533333" />
+    <g id="Vævemotiv_9" clip-path="url(#clip9_1_5)">
+      <rect id="Kantsting_97" x="678.75" y="4.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_98" x="676.25" y="6.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_99" x="681.25" y="6.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_100" x="673.75" y="9.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_101" x="683.75" y="9.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_102" x="671.25" y="11.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_103" x="686.25" y="11.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_104" x="673.75" y="14.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_105" x="683.75" y="14.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_106" x="676.25" y="16.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_107" x="681.25" y="16.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_108" x="678.75" y="19.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Midtersting_9" x="678.75" y="11.75" width="2.5" height="2.5" fill="#F5EBDD" fill-opacity="0.760784" />
+    </g>
+    <rect id="Mellemsting_9" x="715" y="12.5" width="14" height="1" fill="#C49A4A" fill-opacity="0.533333" />
+    <g id="Vævemotiv_10" clip-path="url(#clip10_1_5)">
+      <rect id="Kantsting_109" x="758.75" y="4.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_110" x="756.25" y="6.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_111" x="761.25" y="6.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_112" x="753.75" y="9.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_113" x="763.75" y="9.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_114" x="751.25" y="11.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_115" x="766.25" y="11.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_116" x="753.75" y="14.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_117" x="763.75" y="14.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_118" x="756.25" y="16.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_119" x="761.25" y="16.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_120" x="758.75" y="19.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Midtersting_10" x="758.75" y="11.75" width="2.5" height="2.5" fill="#F5EBDD" fill-opacity="0.760784" />
+    </g>
+    <rect id="Mellemsting_10" x="795" y="12.5" width="14" height="1" fill="#C49A4A" fill-opacity="0.533333" />
+    <g id="Vævemotiv_11" clip-path="url(#clip11_1_5)">
+      <rect id="Kantsting_121" x="838.75" y="4.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_122" x="836.25" y="6.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_123" x="841.25" y="6.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_124" x="833.75" y="9.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_125" x="843.75" y="9.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_126" x="831.25" y="11.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_127" x="846.25" y="11.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_128" x="833.75" y="14.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_129" x="843.75" y="14.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_130" x="836.25" y="16.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_131" x="841.25" y="16.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_132" x="838.75" y="19.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Midtersting_11" x="838.75" y="11.75" width="2.5" height="2.5" fill="#F5EBDD" fill-opacity="0.760784" />
+    </g>
+    <rect id="Mellemsting_11" x="875" y="12.5" width="14" height="1" fill="#C49A4A" fill-opacity="0.533333" />
+    <g id="Vævemotiv_12" clip-path="url(#clip12_1_5)">
+      <rect id="Kantsting_133" x="918.75" y="4.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_134" x="916.25" y="6.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_135" x="921.25" y="6.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_136" x="913.75" y="9.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_137" x="923.75" y="9.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_138" x="911.25" y="11.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_139" x="926.25" y="11.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_140" x="913.75" y="14.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_141" x="923.75" y="14.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_142" x="916.25" y="16.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_143" x="921.25" y="16.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_144" x="918.75" y="19.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Midtersting_12" x="918.75" y="11.75" width="2.5" height="2.5" fill="#F5EBDD" fill-opacity="0.760784" />
+    </g>
+    <rect id="Mellemsting_12" x="955" y="12.5" width="14" height="1" fill="#C49A4A" fill-opacity="0.533333" />
+    <g id="Vævemotiv_13" clip-path="url(#clip13_1_5)">
+      <rect id="Kantsting_145" x="998.75" y="4.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_146" x="996.25" y="6.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_147" x="1001.25" y="6.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_148" x="993.75" y="9.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_149" x="1003.75" y="9.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_150" x="991.25" y="11.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_151" x="1006.25" y="11.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_152" x="993.75" y="14.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_153" x="1003.75" y="14.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_154" x="996.25" y="16.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_155" x="1001.25" y="16.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_156" x="998.75" y="19.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Midtersting_13" x="998.75" y="11.75" width="2.5" height="2.5" fill="#F5EBDD" fill-opacity="0.760784" />
+    </g>
+    <rect id="Mellemsting_13" x="1035" y="12.5" width="14" height="1" fill="#C49A4A" fill-opacity="0.533333" />
+    <g id="Vævemotiv_14" clip-path="url(#clip14_1_5)">
+      <rect id="Kantsting_157" x="1078.75" y="4.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_158" x="1076.25" y="6.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_159" x="1081.25" y="6.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_160" x="1073.75" y="9.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_161" x="1083.75" y="9.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_162" x="1071.25" y="11.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_163" x="1086.25" y="11.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_164" x="1073.75" y="14.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_165" x="1083.75" y="14.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_166" x="1076.25" y="16.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_167" x="1081.25" y="16.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_168" x="1078.75" y="19.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Midtersting_14" x="1078.75" y="11.75" width="2.5" height="2.5" fill="#F5EBDD" fill-opacity="0.760784" />
+    </g>
+    <rect id="Mellemsting_14" x="1115" y="12.5" width="14" height="1" fill="#C49A4A" fill-opacity="0.533333" />
+    <g id="Vævemotiv_15" clip-path="url(#clip15_1_5)">
+      <rect id="Kantsting_169" x="1158.75" y="4.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_170" x="1156.25" y="6.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_171" x="1161.25" y="6.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_172" x="1153.75" y="9.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_173" x="1163.75" y="9.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_174" x="1151.25" y="11.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_175" x="1166.25" y="11.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_176" x="1153.75" y="14.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_177" x="1163.75" y="14.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_178" x="1156.25" y="16.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_179" x="1161.25" y="16.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_180" x="1158.75" y="19.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Midtersting_15" x="1158.75" y="11.75" width="2.5" height="2.5" fill="#F5EBDD" fill-opacity="0.760784" />
+    </g>
+    <rect id="Mellemsting_15" x="1195" y="12.5" width="14" height="1" fill="#C49A4A" fill-opacity="0.533333" />
+    <g id="Vævemotiv_16" clip-path="url(#clip16_1_5)">
+      <rect id="Kantsting_181" x="1238.75" y="4.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_182" x="1236.25" y="6.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_183" x="1241.25" y="6.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_184" x="1233.75" y="9.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_185" x="1243.75" y="9.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_186" x="1231.25" y="11.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_187" x="1246.25" y="11.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_188" x="1233.75" y="14.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_189" x="1243.75" y="14.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_190" x="1236.25" y="16.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_191" x="1241.25" y="16.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_192" x="1238.75" y="19.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Midtersting_16" x="1238.75" y="11.75" width="2.5" height="2.5" fill="#F5EBDD" fill-opacity="0.760784" />
+    </g>
+    <rect id="Mellemsting_16" x="1275" y="12.5" width="14" height="1" fill="#C49A4A" fill-opacity="0.533333" />
+    <g id="Vævemotiv_17" clip-path="url(#clip17_1_5)">
+      <rect id="Kantsting_193" x="1318.75" y="4.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_194" x="1316.25" y="6.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_195" x="1321.25" y="6.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_196" x="1313.75" y="9.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_197" x="1323.75" y="9.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_198" x="1311.25" y="11.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_199" x="1326.25" y="11.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_200" x="1313.75" y="14.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_201" x="1323.75" y="14.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_202" x="1316.25" y="16.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_203" x="1321.25" y="16.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_204" x="1318.75" y="19.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Midtersting_17" x="1318.75" y="11.75" width="2.5" height="2.5" fill="#F5EBDD" fill-opacity="0.760784" />
+    </g>
+    <rect id="Mellemsting_17" x="1355" y="12.5" width="14" height="1" fill="#C49A4A" fill-opacity="0.533333" />
+    <g id="Vævemotiv_18" clip-path="url(#clip18_1_5)">
+      <rect id="Kantsting_205" x="1398.75" y="4.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_206" x="1396.25" y="6.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_207" x="1401.25" y="6.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_208" x="1393.75" y="9.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_209" x="1403.75" y="9.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_210" x="1391.25" y="11.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_211" x="1406.25" y="11.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_212" x="1393.75" y="14.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_213" x="1403.75" y="14.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_214" x="1396.25" y="16.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_215" x="1401.25" y="16.75" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Kantsting_216" x="1398.75" y="19.25" width="2.5" height="2.5" fill="#C49A4A" fill-opacity="0.839216" />
+      <rect id="Midtersting_18" x="1398.75" y="11.75" width="2.5" height="2.5" fill="#F5EBDD" fill-opacity="0.760784" />
+    </g>
+  </g>
+  <defs>
+    <clipPath id="clip0_1_5">
+      <rect width="1440" height="26" fill="white" />
+    </clipPath>
+    <clipPath id="clip10_1_5">
+      <rect width="17.5" height="17.5" fill="white" transform="translate(751.25 4.25)" />
+    </clipPath>
+    <clipPath id="clip11_1_5">
+      <rect width="17.5" height="17.5" fill="white" transform="translate(831.25 4.25)" />
+    </clipPath>
+    <clipPath id="clip12_1_5">
+      <rect width="17.5" height="17.5" fill="white" transform="translate(911.25 4.25)" />
+    </clipPath>
+    <clipPath id="clip13_1_5">
+      <rect width="17.5" height="17.5" fill="white" transform="translate(991.25 4.25)" />
+    </clipPath>
+    <clipPath id="clip14_1_5">
+      <rect width="17.5" height="17.5" fill="white" transform="translate(1071.25 4.25)" />
+    </clipPath>
+    <clipPath id="clip15_1_5">
+      <rect width="17.5" height="17.5" fill="white" transform="translate(1151.25 4.25)" />
+    </clipPath>
+    <clipPath id="clip16_1_5">
+      <rect width="17.5" height="17.5" fill="white" transform="translate(1231.25 4.25)" />
+    </clipPath>
+    <clipPath id="clip17_1_5">
+      <rect width="17.5" height="17.5" fill="white" transform="translate(1311.25 4.25)" />
+    </clipPath>
+    <clipPath id="clip18_1_5">
+      <rect width="17.5" height="17.5" fill="white" transform="translate(1391.25 4.25)" />
+    </clipPath>
+    <clipPath id="clip1_1_5">
+      <rect width="17.5" height="17.5" fill="white" transform="translate(31.25 4.25)" />
+    </clipPath>
+    <clipPath id="clip2_1_5">
+      <rect width="17.5" height="17.5" fill="white" transform="translate(111.25 4.25)" />
+    </clipPath>
+    <clipPath id="clip3_1_5">
+      <rect width="17.5" height="17.5" fill="white" transform="translate(191.25 4.25)" />
+    </clipPath>
+    <clipPath id="clip4_1_5">
+      <rect width="17.5" height="17.5" fill="white" transform="translate(271.25 4.25)" />
+    </clipPath>
+    <clipPath id="clip5_1_5">
+      <rect width="17.5" height="17.5" fill="white" transform="translate(351.25 4.25)" />
+    </clipPath>
+    <clipPath id="clip6_1_5">
+      <rect width="17.5" height="17.5" fill="white" transform="translate(431.25 4.25)" />
+    </clipPath>
+    <clipPath id="clip7_1_5">
+      <rect width="17.5" height="17.5" fill="white" transform="translate(511.25 4.25)" />
+    </clipPath>
+    <clipPath id="clip8_1_5">
+      <rect width="17.5" height="17.5" fill="white" transform="translate(591.25 4.25)" />
+    </clipPath>
+    <clipPath id="clip9_1_5">
+      <rect width="17.5" height="17.5" fill="white" transform="translate(671.25 4.25)" />
+    </clipPath>
+  </defs>
+</svg>

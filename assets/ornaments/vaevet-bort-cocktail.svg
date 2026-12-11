@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="28" viewBox="0 0 240 28" fill="none">
+  <g id="Kinzo / Vævet kant / Cocktail" clip-path="url(#clip0_1_5)">
+    <g id="Clip path group">
+      <mask id="mask0_1_5" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="240" height="28">
+        <g id="strip-bounds">
+          <path id="Vector" d="M240 0H0V28H240V0Z" fill="white" />
+        </g>
+      </mask>
+      <g mask="url(#mask0_1_5)">
+        <g id="seamless-strip">
+          <path id="Vector_2" d="M240 0H0V28H240V0Z" fill="#8F302C" />
+          <g id="pair-one">
+            <g id="woven-pair">
+              <g id="green-lozenge">
+                <path id="Vector_3" d="M16 2H24L28 6H36L44 14L36 22H28L24 26H16L12 22H4L-4 14L4 6H12L16 2Z" fill="#203D32" stroke-width="0.8" stroke="#C49A4A" />
+                <path id="Vector_4" d="M16 6H24L28 10H32L36 14L32 18H28L24 22H16L12 18H8L4 14L8 10H12L16 6Z" stroke-width="0.6" stroke="#C49A4A" />
+                <path id="Vector_5" d="M12 14L20 6L28 14L20 22L12 14ZM16 14L20 10L24 14L20 18L16 14Z" stroke-width="0.65" stroke="#C49A4A" />
+                <path id="Vector_6" d="M18.5 14L20 12.5L21.5 14" stroke-width="0.8" stroke="#F5EBDD" />
+              </g>
+              <g id="red-lozenge">
+                <path id="Vector_7" d="M56 2H64L68 6H76L84 14L76 22H68L64 26H56L52 22H44L36 14L44 6H52L56 2Z" fill="#8F302C" stroke-width="0.8" stroke="#C49A4A" />
+                <path id="Vector_8" d="M56 6H64L68 10H72L76 14L72 18H68L64 22H56L52 18H48L44 14L48 10H52L56 6Z" stroke-width="0.6" stroke="#C49A4A" />
+                <path id="Vector_9" d="M52 14L60 6L68 14L60 22L52 14ZM56 14L60 10L64 14L60 18L56 14Z" stroke-width="0.65" stroke="#C49A4A" />
+              </g>
+              <g id="interlocking-stitches">
+                <path id="Vector_10" d="M36 14L40 10L44 14L40 18L36 14Z" fill="#203D32" stroke-width="0.7" stroke="#C49A4A" />
+                <path id="Vector_11" d="M28 0L32 4L36 0M36 4L40 8L44 4M44 0L48 4L52 0M28 28L32 24L36 28M36 24L40 20L44 24M44 28L48 24L52 28M68 0L72 4L76 0M76 4L80 8L84 4M68 28L72 24L76 28M76 24L80 20L84 24M4 0L8 4L12 0M4 28L8 24L12 28" stroke-width="0.55" stroke="#C49A4A" />
+              </g>
+            </g>
+          </g>
+          <g id="pair-two">
+            <g id="woven-pair_2">
+              <g id="green-lozenge_2">
+                <path id="Vector_12" d="M96 2H104L108 6H116L124 14L116 22H108L104 26H96L92 22H84L76 14L84 6H92L96 2Z" fill="#203D32" stroke-width="0.8" stroke="#C49A4A" />
+                <path id="Vector_13" d="M96 6H104L108 10H112L116 14L112 18H108L104 22H96L92 18H88L84 14L88 10H92L96 6Z" stroke-width="0.6" stroke="#C49A4A" />
+                <path id="Vector_14" d="M92 14L100 6L108 14L100 22L92 14ZM96 14L100 10L104 14L100 18L96 14Z" stroke-width="0.65" stroke="#C49A4A" />
+                <path id="Vector_15" d="M98.5 14L100 12.5L101.5 14" stroke-width="0.8" stroke="#F5EBDD" />
+              </g>
+              <g id="red-lozenge_2">
+                <path id="Vector_16" d="M136 2H144L148 6H156L164 14L156 22H148L144 26H136L132 22H124L116 14L124 6H132L136 2Z" fill="#8F302C" stroke-width="0.8" stroke="#C49A4A" />
+                <path id="Vector_17" d="M136 6H144L148 10H152L156 14L152 18H148L144 22H136L132 18H128L124 14L128 10H132L136 6Z" stroke-width="0.6" stroke="#C49A4A" />
+                <path id="Vector_18" d="M132 14L140 6L148 14L140 22L132 14ZM136 14L140 10L144 14L140 18L136 14Z" stroke-width="0.65" stroke="#C49A4A" />
+              </g>
+              <g id="interlocking-stitches_2">
+                <path id="Vector_19" d="M116 14L120 10L124 14L120 18L116 14Z" fill="#203D32" stroke-width="0.7" stroke="#C49A4A" />
+                <path id="Vector_20" d="M108 0L112 4L116 0M116 4L120 8L124 4M124 0L128 4L132 0M108 28L112 24L116 28M116 24L120 20L124 24M124 28L128 24L132 28M148 0L152 4L156 0M156 4L160 8L164 4M148 28L152 24L156 28M156 24L160 20L164 24M84 0L88 4L92 0M84 28L88 24L92 28" stroke-width="0.55" stroke="#C49A4A" />
+              </g>
+            </g>
+          </g>
+          <g id="pair-three">
+            <g id="woven-pair_3">
+              <g id="green-lozenge_3">
+                <path id="Vector_21" d="M176 2H184L188 6H196L204 14L196 22H188L184 26H176L172 22H164L156 14L164 6H172L176 2Z" fill="#203D32" stroke-width="0.8" stroke="#C49A4A" />
+                <path id="Vector_22" d="M176 6H184L188 10H192L196 14L192 18H188L184 22H176L172 18H168L164 14L168 10H172L176 6Z" stroke-width="0.6" stroke="#C49A4A" />
+                <path id="Vector_23" d="M172 14L180 6L188 14L180 22L172 14ZM176 14L180 10L184 14L180 18L176 14Z" stroke-width="0.65" stroke="#C49A4A" />
+                <path id="Vector_24" d="M178.5 14L180 12.5L181.5 14" stroke-width="0.8" stroke="#F5EBDD" />
+              </g>
+              <g id="red-lozenge_3">
+                <path id="Vector_25" d="M216 2H224L228 6H236L244 14L236 22H228L224 26H216L212 22H204L196 14L204 6H212L216 2Z" fill="#8F302C" stroke-width="0.8" stroke="#C49A4A" />
+                <path id="Vector_26" d="M216 6H224L228 10H232L236 14L232 18H228L224 22H216L212 18H208L204 14L208 10H212L216 6Z" stroke-width="0.6" stroke="#C49A4A" />
+                <path id="Vector_27" d="M212 14L220 6L228 14L220 22L212 14ZM216 14L220 10L224 14L220 18L216 14Z" stroke-width="0.65" stroke="#C49A4A" />
+              </g>
+              <g id="interlocking-stitches_3">
+                <path id="Vector_28" d="M196 14L200 10L204 14L200 18L196 14Z" fill="#203D32" stroke-width="0.7" stroke="#C49A4A" />
+                <path id="Vector_29" d="M188 0L192 4L196 0M196 4L200 8L204 4M204 0L208 4L212 0M188 28L192 24L196 28M196 24L200 20L204 24M204 28L208 24L212 28M228 0L232 4L236 0M236 4L240 8L244 4M228 28L232 24L236 28M236 24L240 20L244 24M164 0L168 4L172 0M164 28L168 24L172 28" stroke-width="0.55" stroke="#C49A4A" />
+              </g>
+            </g>
+          </g>
+          <g id="seam-continuation">
+            <path id="Vector_30" d="M-4 14L0 10L4 14L0 18L-4 14ZM76 14L80 10L84 14L80 18L76 14ZM156 14L160 10L164 14L160 18L156 14ZM236 14L240 10L244 14L240 18L236 14Z" fill="#203D32" stroke-width="0.7" stroke="#C49A4A" />
+            <path id="Vector_31" d="M-4 4L0 8L4 4M-4 24L0 20L4 24" stroke-width="0.55" stroke="#C49A4A" />
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <defs>
+    <clipPath id="clip0_1_5">
+      <rect width="240" height="28" fill="white" />
+    </clipPath>
+  </defs>
+</svg>
