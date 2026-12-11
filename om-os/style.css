@@ -1,0 +1,178 @@
+@font-face {
+  font-family: "Chonburi";
+  src: url("media/chonburi.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Sarabun";
+  src: url("media/sarabun.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Sarabun";
+  src: url("media/sarabun-semibold.woff2") format("woff2");
+  font-weight: 600;
+  font-display: swap;
+}
+
+:root {
+  --green: #203d32;
+  --cream: #f5ebdd;
+  --gold: #c49a4a;
+  --chili: #8f302c;
+  --gutter: clamp(1.5rem, 5.55vw, 5rem);
+  color: var(--green);
+  background: var(--cream);
+  font: 1rem/1.45 "Sarabun", Arial, sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; }
+img { display: block; max-width: 100%; }
+a { color: inherit; text-underline-offset: .2em; }
+button { font: inherit; }
+:where(a, button):focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 4px;
+}
+
+h1, h2 {
+  margin: 0;
+  font-family: "Chonburi", Georgia, serif;
+  font-weight: 400;
+  line-height: 1.08;
+}
+
+p { margin: .7em 0 0; }
+.content-width { width: min(80rem, 100% - var(--gutter) * 2); margin-inline: auto; }
+.skip-link {
+  position: absolute;
+  z-index: 1;
+  inset: .5rem auto auto .5rem;
+  padding: .6rem 1rem;
+  background: var(--cream);
+  transform: translateY(-150%);
+}
+.skip-link:focus { transform: none; }
+
+.site-header, .site-footer { color: var(--cream); background: var(--green); }
+.site-header { border-top: .35rem solid var(--chili); }
+.site-footer { border-bottom: .35rem solid var(--chili); }
+.navigation {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem;
+  padding: .75rem clamp(1.5rem, 2.5vw, 2.25rem);
+}
+.brand { display: flex; align-items: center; min-height: 44px; }
+.brand img { width: clamp(8rem, 13vw, 12rem); }
+.menu-button {
+  min-height: 44px;
+  padding: 0 1rem;
+  border: 1px solid var(--gold);
+  border-radius: .35rem;
+  color: inherit;
+  background: transparent;
+  cursor: pointer;
+}
+.site-nav { display: grid; width: 100%; gap: .25rem; }
+.site-nav a { display: flex; align-items: center; min-height: 44px; padding: 0 .65rem; }
+.site-nav a:not(.button) { text-decoration: none; }
+.site-nav a:not(.button):hover,
+.site-nav a[aria-current="page"] { text-decoration: underline; }
+.button {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  padding: .5rem 1.25rem;
+  border: 1px solid transparent;
+  border-radius: 2rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+.site-nav .button { padding-inline: 1rem; }
+.button:hover { text-decoration: underline; }
+.button-gold { background: var(--gold); color: #172e26; }
+.button-gold:focus-visible { outline-color: var(--chili); }
+.site-nav .button-gold:focus-visible { outline-color: var(--cream); }
+.button-outline { border-color: var(--gold); }
+.button-green { background: var(--green); color: var(--cream); }
+.button-green:focus-visible { outline-color: var(--green); }
+
+.hero {
+  display: grid;
+  align-items: end;
+  min-height: 28rem;
+  padding: 2rem clamp(1.5rem, 2.5vw, 2.25rem);
+  color: var(--cream);
+  background: linear-gradient(0deg, #10271ef5, #10271e99 55%, #10271e22 95%),
+    var(--green) url("media/morter.jpg") center / cover no-repeat;
+}
+.hero-content { max-width: 36rem; }
+.hero h1 { font-size: clamp(2.4rem, 5.3vw, 4.75rem); margin-bottom: 1em; }
+.hero h1 span { display: block; }
+.hero p { max-width: 44ch; }
+
+.content-row { display: grid; gap: 1.6rem; padding-block: 2.5rem; }
+.content-row + .content-row, .page-actions { border-top: 1px solid var(--gold); }
+.content-row h2 { font-size: clamp(1.8rem, 3.9vw, 3.5rem); }
+.framed-photo img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: .8rem; }
+.values .framed-photo img { aspect-ratio: 1.27; }
+.values h2 { font-size: clamp(1.55rem, 2.65vw, 2.375rem); color: var(--chili); }
+.values-text { display: grid; gap: 1.25rem; }
+.page-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: .75rem; padding-block: 1.75rem; }
+
+.footer-layout { display: grid; align-items: start; gap: 1.5rem; padding-block: 2.5rem; }
+.footer-logo { width: 9.5rem; margin-bottom: 1.5rem; }
+.footer-info h2 {
+  font-size: clamp(2rem, 4vw, 3.625rem);
+  border-bottom: 1px solid var(--gold);
+  padding-bottom: .75rem;
+}
+.footer-details { display: grid; gap: 1.25rem; }
+.footer-details h3 {
+  margin: 1.25rem 0 .35rem;
+  font-size: .85rem;
+  text-transform: uppercase;
+  letter-spacing: .07em;
+  color: var(--gold);
+}
+address { font-style: normal; }
+.opening-hours { display: grid; grid-template-columns: max-content auto; gap: .15rem 1rem; margin: 0; }
+.opening-hours dd { margin: 0; }
+.map-link { display: block; }
+.map-link img { width: 100%; max-width: 28rem; border-radius: 1rem; }
+.footer-takeaway { justify-self: start; }
+
+@media (min-width: 48rem) {
+  .hero {
+    min-height: clamp(32rem, 53vw, 47.75rem);
+    align-items: center;
+    background-image: linear-gradient(90deg, #10271ee8, #10271e70 48%, #10271e00 95%), url("media/morter.jpg");
+  }
+  .hero h1 { margin-bottom: .3em; }
+  .hero h1 span { color: var(--gold); font-size: 1.65em; }
+  .hero p, .content-row { font-size: clamp(1rem, 1.52vw, 1.375rem); }
+  .content-row { grid-template-columns: 1.25fr 1fr; align-items: center; gap: clamp(2rem, 3.6vw, 3.25rem); padding-block: clamp(3rem, 5vw, 4.5rem); }
+  .framed-photo img { box-shadow: .9rem .9rem 0 -.16rem var(--cream), .9rem .9rem 0 0 var(--gold); }
+  .values { grid-template-columns: 1fr 1.16fr; }
+  .values .framed-photo { order: 1; }
+  .footer-layout { grid-template-columns: 1fr 1.95fr; column-gap: clamp(2rem, 5.4vw, 5rem); }
+  .footer-info, .footer-takeaway { grid-column: 2; }
+  .map-link { grid-column: 1; grid-row: 1 / span 2; }
+  .footer-details { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (min-width: 62rem) {
+  .site-nav { display: flex; align-items: center; width: auto; gap: clamp(.15rem, 1vw, 1rem); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
