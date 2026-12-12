@@ -100,7 +100,9 @@
     <template id="cocktail-section-template">
       <section class="cocktail-section" tabindex="-1">
         <h3>Drikkevarer</h3>
+        <p class="cocktail-section__notice" hidden></p>
         <div class="cocktail-section__groups"></div>
+        <p class="cocktail-note" hidden></p>
       </section>
     </template>
 
@@ -113,7 +115,6 @@
         <!-- Retain list semantics in Safari when CSS removes the markers. -->
         <!-- [html-validate-disable-next no-redundant-role] -->
         <ul class="cocktail-list" role="list"></ul>
-        <p class="cocktail-note"></p>
       </div>
     </template>
 
@@ -121,6 +122,7 @@
       <li class="cocktail-item">
         <p class="cocktail-item__name"></p>
         <p class="cocktail-item__price"></p>
+        <p class="cocktail-item__label" hidden></p>
         <p class="cocktail-item__description"></p>
       </li>
     </template>
@@ -164,8 +166,10 @@
             <p data-footer-field="kitchen">Køkkenet lukker kl. <time datetime="21:00">21.00</time>.</p>
           </section>
           <section>
-            <h3 class="site-footer__label">Transport og parkering</h3>
-            <p data-footer-field="transport">Kort gåtur fra Vestamager Metro. Der er gadeparkering i området og p-hus på Richard Mortensens Vej 84.</p>
+            <h3 class="site-footer__label">Transport</h3>
+            <p data-footer-field="transport">Kort gåtur fra Vestamager Metro.</p>
+            <h3 class="site-footer__label">Parkering</h3>
+            <p>Gadeparkering og p-hus på Richard Mortensens Vej 84.</p>
           </section>
           <section>
             <h3 class="site-footer__label">Kontakt</h3>
@@ -173,7 +177,6 @@
               <a href="tel:+4560795381" data-footer-field="phone" data-footer-link="tel">+45&nbsp;60&nbsp;79&nbsp;53&nbsp;81</a><br>
               <a href="mailto:info@kinzo.dk" data-footer-field="email" data-footer-link="mailto">info@kinzo.dk</a>
             </address>
-            <a href="https://order.weorder.com/restaurant/25435">Bestil takeaway</a>
           </section>
         </div>
         <a class="cocktail-map-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=Richard+Mortensens+Vej+81A%2C+2300+K%C3%B8benhavn+S">
@@ -184,6 +187,7 @@
             Vejledende oversigtskort
           </span>
         </a>
+        <a class="cocktail-takeaway" href="https://order.weorder.com/restaurant/25435">Bestil takeaway</a>
       </div>
     </footer>
   </body>

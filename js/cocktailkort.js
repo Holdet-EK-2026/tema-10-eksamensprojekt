@@ -48,8 +48,15 @@ function byOrder(first, second) {
 
 function renderItem(item) {
   const row = cloneTemplate("cocktail-item-template");
-  row.querySelector(".cocktail-item__name").textContent =
-    item.name + (item.is_alcohol_free ? " · alkoholfri" : "");
+  row.querySelector(".cocktail-item__name").textContent = item.name;
+  if (item.is_alcohol_free && item.category_id === "cocktails-1") {
+    const label = row.querySelector(".cocktail-item__label");
+    label.textContent = item.name + " · alkoholfri";
+    label.hidden = false;
+    const suffix = document.createElement("span");
+    suffix.textContent = " · alkoholfri";
+    row.querySelector(".cocktail-item__name").append(suffix);
+  }
   const price = row.querySelector(".cocktail-item__price");
   price.hidden = item.price_dkk == null;
   if (!price.hidden) {
@@ -66,9 +73,6 @@ function renderCategory(category, items, showHeading) {
   group.querySelector(".cocktail-category__heading").hidden = !showHeading;
   group.querySelector("h4").textContent = category.name;
   group.querySelector("[data-portion]").textContent = category.portion ?? "";
-  const note = group.querySelector(".cocktail-note");
-  note.textContent = category.note ?? "";
-  note.hidden = !category.note;
 
   const list = group.querySelector("ul");
   list.classList.toggle("cocktail-list--columns", !showHeading);
@@ -111,17 +115,32 @@ export async function loadCocktailMenu(getRows, { preview = false } = {}) {
       const element = cloneTemplate("cocktail-section-template");
       const groups = element.querySelector(".cocktail-section__groups");
       const showHeading = section.categories.length > 1;
+      let sectionNote = "";
 
       for (const category of sortedCategories) {
         if (!section.categories.includes(category.id)) continue;
         const matchingItems = sortedItems.filter((item) => item.category_id === category.id);
         if (!matchingItems.length) continue;
+        sectionNote ||= category.note ?? "";
         groups.append(renderCategory(category, matchingItems, showHeading));
       }
 
       if (!groups.children.length) continue;
       element.id = section.id;
       element.querySelector("h3").textContent = section.title;
+      const notice = element.querySelector(".cocktail-section__notice");
+      const note = element.querySelector(".cocktail-note");
+      const exampleText = sectionNote.match(/^(Priserne er eksempler|Udvalg og priser er eksempler)\.?/);
+      if (exampleText) {
+        notice.textContent = exampleText[1];
+        notice.hidden = false;
+        sectionNote = sectionNote.slice(exampleText[0].length).trim();
+        if (!sectionNote && showHeading) {
+          note.textContent = notice.textContent;
+        }
+      }
+      note.textContent ||= sectionNote;
+      note.hidden = !note.textContent;
       groups.classList.toggle("cocktail-section__groups--columns", showHeading);
       menu.append(element);
 
