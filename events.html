@@ -74,80 +74,78 @@
         </div>
       </header>
 
-      <!-- Eksempelindhold fra Figma, indtil kalenderen får data -->
-      <section class="events-featured content-width split-layout" aria-labelledby="naeste-event" data-featured-event>
+      <!-- Eventfelterne udfyldes senere med data fra Supabase -->
+      <section class="events-featured content-width split-layout" aria-label="Kommende arrangement" data-featured-event>
         <img src="assets/images/kinzo/jule-happy-hour.webp" alt="" />
         <div>
           <p class="event-label">Kommende arrangement</p>
-          <h2 id="naeste-event">Julefest med Fenjiu</h2>
-          <time datetime="2026-12-18">18. december 2026</time>
+          <h2 id="naeste-event"></h2>
+          <time data-event-date></time>
           <h3>Aftenens program</h3>
-          <h4>Jule-happy hour</h4>
-          <p class="event-time">15.30–17.30 · Cocktails</p>
-          <p>To udvalgte cocktails til prisen for én. Kom forbi og start julefesten med venner eller kolleger.</p>
-          <button class="button" commandfor="program" command="show-modal">Se aftenens program</button>
+          <h4></h4>
+          <p class="event-time"></p>
+          <p data-event-description></p>
+          <button class="button" disabled commandfor="program" command="show-modal">Se aftenens program</button>
         </div>
       </section>
-      <dialog class="event-dialog" id="program" aria-labelledby="program-titel">
+      <dialog class="event-dialog" id="program" aria-label="Aftenens program">
         <form method="dialog"><button class="button button--compact">Luk</button></form>
-        <h2 id="program-titel">Julefest med Fenjiu</h2>
-        <p>18. december 2026</p>
-        <p><strong>15.30–17.30</strong> · Jule-happy hour</p>
-        <p><strong>17.30–20.30</strong> · Thailandsk julemiddag</p>
-        <p><strong>20.30–02.00</strong> · Julefest med DJ</p>
+        <h2 id="program-titel"></h2>
+        <p data-event-date></p>
+        <div data-event-program></div>
       </dialog>
 
       <section class="events-upcoming" aria-labelledby="kommende-arrangementer">
         <div class="content-width">
           <h2 id="kommende-arrangementer">Flere arrangementer</h2>
-          <p>Datoer er endnu ikke offentliggjort</p>
+          <p data-event-status></p>
           <div class="events-grid" data-event-list>
             <article class="event-card">
               <img src="assets/images/kinzo/fenjiu-smagning.webp" alt="" loading="lazy" />
-              <p class="event-label">Dato følger · Smagning</p>
-              <h3>Fenjiu-smagning</h3>
-              <p>Guidet smagning af forskellige Fenjiu-varianter med mad til.</p>
-              <button commandfor="fenjiu-smagning" command="show-modal" aria-label="Se detaljer om Fenjiu-smagning">
+              <p class="event-label"></p>
+              <h3 data-event-title></h3>
+              <p data-event-description></p>
+              <button commandfor="fenjiu-smagning" command="show-modal" aria-label="Se detaljer">
                 Se detaljer <img src="assets/icons/event-cirkelpil.svg" alt="" width="44" height="44" />
               </button>
-              <dialog class="event-dialog" id="fenjiu-smagning" aria-labelledby="fenjiu-smagning-titel">
+              <dialog class="event-dialog" id="fenjiu-smagning" aria-label="Eventdetaljer">
                 <form method="dialog"><button class="button button--compact">Luk</button></form>
                 <img src="assets/images/kinzo/fenjiu-smagning.webp" alt="" loading="lazy" />
-                <h2 id="fenjiu-smagning-titel">Fenjiu-smagning</h2>
-                <p>En guidet smagning i den kinesiske spiritus Fenjiu med mad til. Oplevelsen arrangeres for små grupper efter aftale.</p>
-                <a class="button" href="mailto:info@kinzo.dk?subject=Fenjiu-smagning">Spørg om smagning</a>
+                <h2 id="fenjiu-smagning-titel"></h2>
+                <p data-event-description></p>
+                <a class="button" href="mailto:info@kinzo.dk?subject=Arrangement">Spørg om arrangementet</a>
               </dialog>
             </article>
             <article class="event-card">
               <img src="assets/images/kinzo/thai-brunch.webp" alt="" loading="lazy" />
-              <p class="event-label">Dato følger · Brunch</p>
-              <h3>Thai Brunch</h3>
-              <p>Weekendbrunch med thailandske smage.</p>
-              <button commandfor="thai-brunch" command="show-modal" aria-label="Se detaljer om Thai Brunch">
+              <p class="event-label"></p>
+              <h3 data-event-title></h3>
+              <p data-event-description></p>
+              <button commandfor="thai-brunch" command="show-modal" aria-label="Se detaljer">
                 Se detaljer <img src="assets/icons/event-cirkelpil.svg" alt="" width="44" height="44" />
               </button>
-              <dialog class="event-dialog" id="thai-brunch" aria-labelledby="thai-brunch-titel">
+              <dialog class="event-dialog" id="thai-brunch" aria-label="Eventdetaljer">
                 <form method="dialog"><button class="button button--compact">Luk</button></form>
                 <img src="assets/images/kinzo/thai-brunch.webp" alt="" loading="lazy" />
-                <h2 id="thai-brunch-titel">Thai Brunch</h2>
-                <p>Kinzo serverer brunch med thailandske smage i weekenden. Spørg om den aktuelle brunchmenu, pris og serveringstid.</p>
-                <a class="button" href="mailto:info@kinzo.dk?subject=Thai%20Brunch">Spørg om brunch</a>
+                <h2 id="thai-brunch-titel"></h2>
+                <p data-event-description></p>
+                <a class="button" href="mailto:info@kinzo.dk?subject=Arrangement">Spørg om arrangementet</a>
               </dialog>
             </article>
             <article class="event-card">
               <img src="assets/images/kinzo/cocktailaften.webp" alt="" loading="lazy" />
-              <p class="event-label">Dato følger · Cocktails</p>
-              <h3>Cocktailaften</h3>
-              <p>Livebartending og et udvalg af eksperimenterende cocktails.</p>
-              <button commandfor="cocktailaften" command="show-modal" aria-label="Se detaljer om Cocktailaften">
+              <p class="event-label"></p>
+              <h3 data-event-title></h3>
+              <p data-event-description></p>
+              <button commandfor="cocktailaften" command="show-modal" aria-label="Se detaljer">
                 Se detaljer <img src="assets/icons/event-cirkelpil.svg" alt="" width="44" height="44" />
               </button>
-              <dialog class="event-dialog" id="cocktailaften" aria-labelledby="cocktailaften-titel">
+              <dialog class="event-dialog" id="cocktailaften" aria-label="Eventdetaljer">
                 <form method="dialog"><button class="button button--compact">Luk</button></form>
                 <img src="assets/images/kinzo/cocktailaften.webp" alt="" loading="lazy" />
-                <h2 id="cocktailaften-titel">Cocktailaften</h2>
-                <p>Oplev livebartending og et udvalg af eksperimenterende cocktails på Kinzos cocktailaften. Spørg Kinzo om næste cocktailaften.</p>
-                <a class="button" href="mailto:info@kinzo.dk?subject=Cocktailaften">Spørg om cocktailaften</a>
+                <h2 id="cocktailaften-titel"></h2>
+                <p data-event-description></p>
+                <a class="button" href="mailto:info@kinzo.dk?subject=Arrangement">Spørg om arrangementet</a>
               </dialog>
             </article>
           </div>
