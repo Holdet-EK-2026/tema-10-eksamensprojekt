@@ -341,7 +341,22 @@ main h2 {
 }
 
 .site-footer__map {
+  aspect-ratio: 540 / 706;
+  object-fit: cover;
+  object-position: top;
   border-radius: var(--radius-card);
+}
+
+.home-map-link {
+  text-decoration: none;
+}
+
+.home-map-caption {
+  display: block;
+  margin: var(--space-3) var(--space-5) 0;
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--color-gold);
+  font-size: var(--text-small);
 }
 
 @media (min-width: 24rem) and (max-width: 47.99rem) {
