@@ -160,9 +160,14 @@
 
 .woven-border::after {
   display: block;
-  block-size: var(--woven-height);
-  background: var(--color-green) var(--woven-border) center / 100% 100% no-repeat;
+  /* Begge SVG-filer har 4 px grøn kant foroven og forneden ved standardstørrelse. */
+  block-size: calc(var(--woven-height) - 0.5rem);
+  background: var(--woven-border) center / auto var(--woven-height) repeat-x;
   content: "";
+}
+
+.site-header.woven-border::after {
+  box-shadow: inset 0 1px var(--color-gold);
 }
 
 /* Mobilnavigationen forbedrer den almindelige linkliste. */
