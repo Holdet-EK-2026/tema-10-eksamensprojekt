@@ -229,7 +229,9 @@
 
   .events-hero__content {
     padding-top: 0;
-    width: min(95%, 85.5rem);
+    @media (width < 64rem) {
+      width: min(95%, 85.5rem);
+    }
   }
 
   .events-featured {
@@ -262,17 +264,8 @@
 }
 
 @media (min-width: 64rem) {
-  /* Mere plads på desktop uden at ændre fælles navigation og footer. */
-  main {
-    --content-width: 71.25rem;
-  }
-
   .events-hero {
     min-height: clamp(20rem, 29.2vw, 26.25rem);
-  }
-
-  .events-hero__content {
-    width: min(var(--content-width), 89%);
   }
 
   .events-hero h1 {
