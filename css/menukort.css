@@ -1,0 +1,190 @@
+/* Menukortets hero */
+.food-hero {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  align-items: end;
+  min-height: 23.25rem;
+  padding-block: 3rem;
+  background: #101d17;
+  color: var(--color-cream);
+}
+
+.food-hero img,
+.food-hero::before {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 60%;
+  z-index: -2;
+}
+
+.food-hero::before {
+  content: "";
+  background: linear-gradient(transparent, #142820e6 65%, #142820);
+  z-index: -1;
+}
+
+.food-hero h1::before {
+  content: "";
+  display: block;
+  width: 3.375rem;
+  height: 2px;
+  margin-bottom: var(--space-4);
+  background: var(--color-gold);
+}
+
+.food-tasting,
+.food-season,
+.food-list {
+  margin-block: var(--space-section);
+  text-align: center;
+}
+
+.food-tasting,
+.food-season {
+  width: min(63.5rem, 100%);
+  margin-inline: auto;
+  position: relative;
+}
+
+/* Smagemenu og de to sæsonmenuer */
+.food-frame {
+  padding: 2.25rem 1.25rem 2rem;
+  border: 2px solid var(--color-gold);
+  border-radius: var(--radius-card);
+  position: relative;
+}
+
+.food-frame > :first-child {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  min-width: 10.75rem;
+  padding: 0.5rem 1rem;
+  background: var(--color-chili);
+  color: var(--color-cream);
+  border-radius: var(--radius-pill);
+  font: 600 0.875rem/1.4 var(--font-body);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.food-season h2 {
+  margin-bottom: var(--space-3);
+}
+
+.food-season .split-layout {
+  margin-top: var(--space-12);
+  align-items: stretch;
+  row-gap: 2.5rem;
+}
+
+.food-season .food-frame {
+  background: var(--color-gold);
+}
+
+.food-season .food-frame p {
+  font-weight: 700;
+}
+
+/* Kategorier */
+.food-list {
+  max-width: 77.5rem;
+}
+
+.food-categories {
+  margin-top: var(--space-8);
+  text-align: left;
+}
+
+.food-categories h3 {
+  font-size: clamp(1.125rem, 5.8vw, 1.5rem);
+}
+
+.food-categories h4 {
+  font: 600 1.125rem var(--font-body);
+  margin-top: var(--space-3);
+}
+
+.food-actions {
+  justify-content: center;
+  margin-block: var(--space-8);
+}
+
+.food-actions .button {
+  border-radius: var(--radius-pill);
+}
+
+@media (max-width: 30rem) {
+  .food-actions {
+    gap: 0.5rem;
+  }
+
+  .food-actions .button {
+    padding-inline: 0.625rem;
+    font-size: 0.875rem;
+  }
+}
+
+@media (min-width: 48rem) {
+  .food-hero {
+    align-items: center;
+    min-height: clamp(23.25rem, 33.33vw, 30rem);
+  }
+
+  .food-hero img {
+    left: auto;
+    width: 54%;
+  }
+
+  .food-hero::before {
+    background: linear-gradient(90deg, #101d17 46%, transparent 76%);
+  }
+}
+
+/* Faste kategorier på tablet og desktop */
+@media (min-width: 48rem) {
+  .food-categories > section {
+    border-top: 2px solid var(--color-gold);
+  }
+
+  .food-categories > section > h3 {
+    margin-top: var(--space-3);
+    padding: var(--space-2) var(--space-3);
+    border-left: 3px solid var(--color-gold);
+  }
+
+  .food-categories {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2rem;
+    align-items: start;
+  }
+
+  .food-categories h3 {
+    font-size: clamp(1.625rem, 2.3vw, 2.0625rem);
+  }
+
+  /* Tilbehør står ved siden af både desserter og drikkevarer. */
+  #tilbehoer {
+    grid-row: span 2;
+  }
+
+  #drikkevarer > div {
+    display: inline-block;
+    width: 48%;
+    vertical-align: top;
+  }
+
+  #drikkevarer > div + div {
+    margin-left: 2%;
+  }
+}
+
+.food-tasting {
+  min-height: 15rem;
+}
