@@ -1,0 +1,349 @@
+.site-header {
+  --woven-border: url("../assets/ornaments/vaevet-bort-cocktail.svg");
+  display: flex;
+  flex-direction: column;
+}
+
+.site-header.woven-border::after {
+  order: -1;
+  background-repeat: repeat-x;
+  background-size: auto 100%;
+}
+
+.cocktail-hero {
+  display: grid;
+  align-items: end;
+  min-block-size: clamp(22rem, 96vw, 33rem);
+  background: linear-gradient(0deg, #210d08 4%, transparent 64%),
+    url("../assets/images/kinzo/cocktailkort-hero.webp") 83% center / cover no-repeat #210d08;
+  color: var(--color-cream);
+}
+
+.cocktail-hero__content {
+  padding-block: var(--space-8) var(--space-12);
+}
+
+.cocktail-hero__content h1 {
+  margin-block-end: var(--space-3);
+}
+
+.cocktail-hero__content > p:last-child {
+  max-inline-size: 41ch;
+  font-size: var(--text-lead);
+}
+
+.cocktail-hero__desktop,
+.cocktail-hero__eyebrow {
+  display: none;
+}
+
+.cocktail-hero__mobile::before {
+  display: block;
+  inline-size: 2rem;
+  margin-block-end: var(--space-4);
+  border-block-start: 2px solid var(--color-gold);
+  content: "";
+}
+
+.cocktail-card {
+  position: relative;
+  inline-size: min(calc(100% - 2rem), 82rem);
+  margin: clamp(1rem, 3vw, 2.625rem) auto 0;
+  padding: clamp(0.875rem, 2.6vw, 2.25rem);
+  border: 2px solid var(--color-gold);
+  border-radius: var(--radius-card);
+}
+
+.cocktail-card::before {
+  position: absolute;
+  inset: 4px;
+  border: 1px solid var(--color-gold);
+  border-radius: calc(var(--radius-card) - 5px);
+  pointer-events: none;
+  content: "";
+}
+
+.cocktail-card h2,
+.cocktail-section h3 {
+  color: var(--color-chili);
+  text-align: center;
+}
+
+.cocktail-card h2 {
+  padding-inline: clamp(1rem, 7vw, 6rem);
+  background: url("../assets/images/kinzo/illustration-forside-og-cocktailkort.webp") left center / clamp(1rem, 6vw, 5rem) auto no-repeat,
+    url("../assets/images/kinzo/illustration-cocktailkort.webp") right center / clamp(1rem, 6vw, 5rem) auto no-repeat;
+  font-family: var(--font-lora);
+}
+
+.cocktail-card__intro,
+.cocktail-status {
+  margin-block: var(--space-3);
+  text-align: center;
+}
+
+.cocktail-status {
+  font-size: var(--text-small);
+}
+
+.cocktail-nav {
+  margin-block: var(--space-6);
+}
+
+.cocktail-nav ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-2);
+}
+
+.cocktail-nav a {
+  justify-content: center;
+  inline-size: 100%;
+  padding-inline: var(--space-2);
+  border-color: var(--color-gold);
+  background: transparent;
+  text-align: center;
+}
+
+.cocktail-section {
+  --menu-rule: color-mix(in srgb, var(--color-gold) 48%, transparent);
+  padding-block: var(--space-6);
+}
+
+.cocktail-section + .cocktail-section {
+  border-block-start: 1px solid var(--menu-rule);
+}
+
+.cocktail-section h3 {
+  margin-block-end: var(--space-4);
+  font-size: clamp(1.375rem, 3.2vw, 2.75rem);
+}
+
+.cocktail-section__groups {
+  display: grid;
+  gap: var(--space-6);
+}
+
+.cocktail-category__heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-2);
+  padding-block-end: var(--space-2);
+  color: var(--color-chili);
+}
+
+.cocktail-category__heading h4 {
+  font-family: var(--font-lora);
+  font-size: var(--text-subheading);
+  font-weight: 600;
+}
+
+.cocktail-category__heading span {
+  white-space: nowrap;
+}
+
+.cocktail-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cocktail-item {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: 0 var(--space-3);
+  padding-block: var(--space-3);
+  border-block-end: 1px solid var(--menu-rule);
+  break-inside: avoid;
+}
+
+.cocktail-item__name {
+  overflow-wrap: anywhere;
+}
+
+.cocktail-item__price {
+  color: var(--color-chili);
+  white-space: nowrap;
+}
+
+.cocktail-item__description {
+  grid-column: 1 / -1;
+  font-size: var(--text-small);
+}
+
+.cocktail-note {
+  margin-block-start: var(--space-3);
+  font-size: var(--text-small);
+}
+
+.cocktail-actions {
+  justify-content: center;
+  margin-block: var(--space-8);
+}
+
+.cocktail-actions .button {
+  padding-inline: var(--space-3);
+}
+
+.site-footer__details {
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: var(--space-6) var(--space-3);
+}
+
+.site-footer__heading,
+.site-footer__details > section {
+  grid-column: 1 / -1;
+}
+
+.site-footer__label {
+  margin-block-end: var(--space-2);
+  text-transform: uppercase;
+}
+
+.site-footer__details section a {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: var(--target-size);
+}
+
+.cocktail-hours {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: var(--space-1) var(--space-3);
+  margin-block-end: var(--space-3);
+}
+
+.site-footer__map {
+  aspect-ratio: 540 / 706;
+  object-fit: cover;
+  object-position: top;
+}
+
+.cocktail-map-link {
+  align-self: start;
+  text-decoration: none;
+}
+
+.cocktail-map-caption {
+  display: block;
+  margin: var(--space-3) var(--space-5) 0;
+  padding-block-start: var(--space-3);
+  border-block-start: 1px solid var(--color-gold);
+  font-size: var(--text-small);
+}
+
+@media (min-width: 48rem) {
+  .cocktail-hero {
+    align-items: start;
+    min-block-size: clamp(22rem, 34.4vw, 36rem);
+    background-image: linear-gradient(90deg, #210d08c9, transparent 78%),
+      url("../assets/images/kinzo/cocktailkort-hero.webp");
+  }
+
+  .cocktail-hero__content {
+    inline-size: min(calc(100% - 2 * clamp(1.5rem, 2.5vw, 3rem)), 90rem);
+    padding-block: var(--space-12);
+  }
+
+  .cocktail-hero__mobile {
+    display: none;
+  }
+
+  .cocktail-hero__eyebrow {
+    display: block;
+    margin-block-end: var(--space-4);
+    text-transform: uppercase;
+  }
+
+  .cocktail-hero__desktop {
+    display: inline;
+  }
+
+  .cocktail-hero h1 {
+    font-size: clamp(2.5rem, 4vw, 4.375rem);
+  }
+
+  .cocktail-hero h1 strong {
+    display: block;
+    color: var(--color-gold);
+    font-size: clamp(3.75rem, 7vw, 7rem);
+    font-weight: inherit;
+  }
+
+  .cocktail-hero__content h1 {
+    margin-block-end: var(--space-8);
+  }
+
+  .cocktail-card {
+    inline-size: min(91%, 82rem);
+  }
+
+  .cocktail-nav ul {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .cocktail-nav a {
+    padding-inline: var(--space-6);
+  }
+
+  .cocktail-section__groups--columns {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: clamp(2rem, 6vw, 6rem);
+  }
+
+  .cocktail-list--columns {
+    columns: 2;
+    column-gap: clamp(2rem, 6vw, 6rem);
+    column-rule: 1px solid var(--menu-rule);
+  }
+
+  .cocktail-item__name {
+    font-family: var(--font-lora);
+    font-weight: 700;
+  }
+
+  .cocktail-note {
+    text-align: center;
+  }
+
+  .cocktail-section__groups--columns .cocktail-note {
+    text-align: start;
+  }
+
+  .site-footer__grid {
+    grid-template-columns: 32% minmax(0, 1fr);
+    gap: 6%;
+  }
+
+  .cocktail-map-link {
+    grid-area: 1 / 1;
+  }
+
+  .site-footer__details {
+    grid-column: 2;
+  }
+}
+
+@media (min-width: 64rem) {
+  .site-footer__details {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: var(--space-8);
+  }
+
+  .site-footer__details > section {
+    grid-column: auto;
+  }
+
+  .site-footer__details > section:has(.cocktail-hours) {
+    grid-column: 2;
+    grid-row: span 2;
+  }
+
+  .site-footer__socials {
+    justify-self: end;
+  }
+}
