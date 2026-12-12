@@ -44,8 +44,30 @@
   margin-bottom: var(--space-3);
 }
 
-.site-footer__map {
-  border-radius: var(--radius-card);
+/* Kortet fylder de første 706 af billedets 800 px. Vis teksten separat. */
+.map-link {
+  align-self: start;
+  text-decoration: none;
+}
+
+.map-link .site-footer__map {
+  height: auto;
+  aspect-ratio: 540 / 705;
+  object-fit: cover;
+  object-position: top;
+}
+
+.map-caption {
+  display: block;
+  margin: 0.75rem 5% 0;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--color-gold);
+  font-size: var(--text-small);
+}
+
+.map-caption strong {
+  display: block;
+  font-size: 1rem;
 }
 
 @media (min-width: 24rem) and (max-width: 47.99rem) {
