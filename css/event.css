@@ -100,30 +100,16 @@
   letter-spacing: 0.08em;
 }
 
-.events-featured h2,
 .events-upcoming h2 {
   font-size: clamp(2rem, 4vw, 3.5rem);
   line-height: 1.1;
   margin-block: 0.375rem;
 }
 
-.events-featured time {
-  font-size: 1.15em;
-}
-
-.events-featured h3,
-.event-time {
-  font: 700 0.9375rem var(--font-inter);
-  margin-block: 0.5rem;
-}
-
 .events-featured h3 {
-  margin-top: 1.5em;
+  font: 700 0.9375rem var(--font-inter);
+  margin-block: 1.5em 0.5rem;
   font-size: 1.05em;
-}
-
-.events-featured h4 {
-  font-size: 1.375em;
 }
 
 .events-featured .button,
@@ -168,21 +154,6 @@
   object-fit: cover;
 }
 
-.event-card .event-label {
-  font-size: 0.75rem;
-  color: inherit;
-  letter-spacing: 0.12em;
-}
-
-.event-card h3 {
-  font-size: clamp(1.125rem, 2.35vw, 1.5rem);
-  margin-block: 0.5rem;
-}
-
-.event-card > p:last-of-type {
-  min-height: 3.5rem;
-}
-
 .event-card > button {
   display: flex;
   align-items: center;
@@ -217,11 +188,6 @@
 .event-dialog form {
   text-align: right;
   margin-bottom: 1rem;
-}
-
-.event-dialog h2 {
-  margin-block: 1rem;
-  font-size: 1.5rem;
 }
 
 /* På mobil står billedet mellem teksten og kontaktknappen. */
@@ -318,23 +284,20 @@
     font-size: 1rem;
   }
 
-  .events-featured h2,
   .events-upcoming h2,
   .events-private h2 {
     font-size: clamp(2rem, 3vw, 2.5rem);
   }
 
-  .event-card h3 {
-    font-size: 1.375rem;
+  .event-card {
+    min-height: 31.25rem;
+  }
+
+  .event-card > img {
+    height: 18.125rem;
   }
 
   .events-featured {
     grid-template-columns: 53.125% 1fr;
-  }
-}
-
-@media (width < 48rem) {
-  .event-card h3 {
-    font-size: 1.5rem;
   }
 }

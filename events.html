@@ -9,7 +9,7 @@
     <link rel="stylesheet" href="css/variables.css" />
     <link rel="stylesheet" href="css/global.css" />
     <link rel="stylesheet" href="css/components.css" />
-    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/footer.css" />
     <link rel="stylesheet" href="css/event.css" />
     <script src="js/event.js" defer></script>
   </head>
@@ -74,77 +74,43 @@
         </div>
       </header>
 
-      <!-- Eventfelterne udfyldes senere med data fra Supabase -->
+      <!-- Kommende arrangement -->
       <section class="events-featured content-width split-layout" aria-label="Kommende arrangement" data-featured-event>
         <img src="assets/images/kinzo/jule-happy-hour.webp" alt="" />
         <div>
           <p class="event-label">Kommende arrangement</p>
-          <h2 id="naeste-event"></h2>
-          <time data-event-date></time>
           <h3>Aftenens program</h3>
-          <h4></h4>
-          <p class="event-time"></p>
-          <p data-event-description></p>
-          <button class="button" disabled commandfor="program" command="show-modal">Se aftenens program</button>
+          <button class="button" disabled>Se aftenens program</button>
         </div>
       </section>
-      <dialog class="event-dialog" id="program" aria-label="Aftenens program">
-        <form method="dialog"><button class="button button--compact">Luk</button></form>
-        <h2 id="program-titel"></h2>
-        <p data-event-date></p>
-        <div data-event-program></div>
-      </dialog>
-
       <section class="events-upcoming" aria-labelledby="kommende-arrangementer">
         <div class="content-width">
           <h2 id="kommende-arrangementer">Flere arrangementer</h2>
-          <p data-event-status></p>
           <div class="events-grid" data-event-list>
             <article class="event-card">
               <img src="assets/images/kinzo/fenjiu-smagning.webp" alt="" loading="lazy" />
-              <p class="event-label"></p>
-              <h3 data-event-title></h3>
-              <p data-event-description></p>
-              <button commandfor="fenjiu-smagning" command="show-modal" aria-label="Se detaljer">
-                Se detaljer <img src="assets/icons/event-cirkelpil.svg" alt="" width="44" height="44" />
-              </button>
+              <button commandfor="fenjiu-smagning" command="show-modal" aria-label="Se detaljer">Se detaljer <img src="assets/icons/event-cirkelpil.svg" alt="" width="44" height="44" /></button>
               <dialog class="event-dialog" id="fenjiu-smagning" aria-label="Eventdetaljer">
                 <form method="dialog"><button class="button button--compact">Luk</button></form>
                 <img src="assets/images/kinzo/fenjiu-smagning.webp" alt="" loading="lazy" />
-                <h2 id="fenjiu-smagning-titel"></h2>
-                <p data-event-description></p>
                 <a class="button" href="mailto:info@kinzo.dk?subject=Arrangement">Spørg om arrangementet</a>
               </dialog>
             </article>
             <article class="event-card">
               <img src="assets/images/kinzo/thai-brunch.webp" alt="" loading="lazy" />
-              <p class="event-label"></p>
-              <h3 data-event-title></h3>
-              <p data-event-description></p>
-              <button commandfor="thai-brunch" command="show-modal" aria-label="Se detaljer">
-                Se detaljer <img src="assets/icons/event-cirkelpil.svg" alt="" width="44" height="44" />
-              </button>
+              <button commandfor="thai-brunch" command="show-modal" aria-label="Se detaljer">Se detaljer <img src="assets/icons/event-cirkelpil.svg" alt="" width="44" height="44" /></button>
               <dialog class="event-dialog" id="thai-brunch" aria-label="Eventdetaljer">
                 <form method="dialog"><button class="button button--compact">Luk</button></form>
                 <img src="assets/images/kinzo/thai-brunch.webp" alt="" loading="lazy" />
-                <h2 id="thai-brunch-titel"></h2>
-                <p data-event-description></p>
                 <a class="button" href="mailto:info@kinzo.dk?subject=Arrangement">Spørg om arrangementet</a>
               </dialog>
             </article>
             <article class="event-card">
               <img src="assets/images/kinzo/cocktailaften.webp" alt="" loading="lazy" />
-              <p class="event-label"></p>
-              <h3 data-event-title></h3>
-              <p data-event-description></p>
-              <button commandfor="cocktailaften" command="show-modal" aria-label="Se detaljer">
-                Se detaljer <img src="assets/icons/event-cirkelpil.svg" alt="" width="44" height="44" />
-              </button>
+              <button commandfor="cocktailaften" command="show-modal" aria-label="Se detaljer">Se detaljer <img src="assets/icons/event-cirkelpil.svg" alt="" width="44" height="44" /></button>
               <dialog class="event-dialog" id="cocktailaften" aria-label="Eventdetaljer">
                 <form method="dialog"><button class="button button--compact">Luk</button></form>
                 <img src="assets/images/kinzo/cocktailaften.webp" alt="" loading="lazy" />
-                <h2 id="cocktailaften-titel"></h2>
-                <p data-event-description></p>
                 <a class="button" href="mailto:info@kinzo.dk?subject=Arrangement">Spørg om arrangementet</a>
               </dialog>
             </article>
@@ -166,7 +132,6 @@
         <a class="button button--gold button--compact" href="https://booking.quickorder.io/book/2edd38b5-d82d-4437-96b6-31bb56a96d02">Book bord</a>
         <a class="button button--green button--compact" href="#top">Til toppen</a>
       </div>
-
     </main>
 
     <!-- Adresse, åbningstider og kontakt -->
