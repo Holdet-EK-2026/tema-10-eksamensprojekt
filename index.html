@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Kinzo – Thairestaurant og cocktailbar i Ørestad</title>
+    <meta name="description" content="Del thailandske retter og cocktails hos Kinzo i 8-Tallet i Ørestad. Se menukortet, find kommende events og book bord før koncerten i Royal Arena.">
+    <link rel="icon" type="image/png" sizes="64x64" href="assets/logos/kinzo-knz-favicon.png">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/forside.css">
+    <script type="module" src="js/navigation.js"></script>
+    <script type="module" src="js/scroll-to-top.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#indhold">Spring til indhold</a>
+
+    <!-- Hovednavigation og mobilmenu -->
+    <header id="top" class="site-header woven-border" data-navigation data-page-top tabindex="-1">
+      <div class="site-header__inner content-width">
+        <a class="brand" href="index.html">
+          <img src="assets/images/kinzo/kinzo-logo.webp" alt="Kinzo – forsiden" width="190" height="65">
+        </a>
+        <button class="menu-button" type="button" data-menu-toggle aria-controls="mobilmenu"
+                aria-expanded="false" aria-haspopup="dialog" hidden>
+          <img src="assets/icons/mobilmenu-aabn.svg" alt="Åbn hovedmenu" width="62" height="48">
+        </button>
+        <nav class="site-nav" data-site-nav aria-label="Hovedmenu">
+          <ul>
+            <li><a href="index.html" aria-current="page">Forside</a></li>
+            <li><a href="menukort.html">Menukort</a></li>
+            <li><a href="cocktailkort.html">Cocktails</a></li>
+            <li><a href="royal-arena.html">Royal Arena</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="om-os.html">Om os</a></li>
+            <li><a class="button button--gold" href="https://booking.quickorder.io/book/2edd38b5-d82d-4437-96b6-31bb56a96d02">Book bord</a></li>
+            <li><a class="button button--outline" href="https://order.weorder.com/restaurant/25435">Takeaway</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <dialog id="mobilmenu" class="dialog mobile-menu" data-mobile-menu aria-labelledby="menutitel">
+        <div class="dialog__body">
+          <div class="dialog__head">
+            <p class="dialog__title" id="menutitel">Menu · Forside</p>
+            <button type="button" class="menu-button" data-dialog-close autofocus>
+              <img src="assets/icons/mobilmenu-luk.svg" alt="Luk hovedmenu" width="62" height="48">
+            </button>
+          </div>
+          <nav data-site-nav aria-label="Mobilmenu">
+            <ul>
+              <li><a href="index.html" aria-current="page">Til forsiden</a></li>
+              <li><a href="om-os.html">Om os</a></li>
+              <li><a href="menukort.html">Menukort</a></li>
+              <li><a href="cocktailkort.html">Cocktails</a></li>
+              <li><a href="royal-arena.html">Før koncerten</a></li>
+              <li><a href="events.html">Events</a></li>
+              <li><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Richard+Mortensens+Vej+81A%2C+2300+K%C3%B8benhavn+S">Find vej</a></li>
+              <li><a class="button button--gold" href="https://booking.quickorder.io/book/2edd38b5-d82d-4437-96b6-31bb56a96d02">Book bord</a></li>
+              <li><a class="button button--outline" href="https://order.weorder.com/restaurant/25435">Takeaway</a></li>
+            </ul>
+          </nav>
+        </div>
+      </dialog>
+    </header>
+
+    <main id="indhold" tabindex="-1">
+      <!-- Hero -->
+      <header class="home-hero">
+        <video class="home-hero__video" autoplay muted loop playsinline
+               width="1920" height="1080" aria-label="Tilberedning af thailandske retter">
+          <source src="assets/videos/kinzo-forside-mad-loop.mp4" type="video/mp4">
+          <a href="assets/videos/kinzo-forside-mad-loop.mp4">Åbn videoen om tilberedning af thaimad</a>
+        </video>
+        <div class="home-hero__content content-width">
+          <p class="eyebrow">THAI RESTAURANT &amp; COCKTAILBAR</p>
+          <h1>En bid af <span class="home-hero__highlight">Thailand</span></h1>
+          <p>Kom forbi til thaimad og cocktails i Ørestad.</p>
+          <div class="button-group">
+            <a class="button" href="menukort.html">Se menukort</a>
+            <a class="button button--gold" href="https://booking.quickorder.io/book/2edd38b5-d82d-4437-96b6-31bb56a96d02">Book bord</a>
+          </div>
+        </div>
+      </header>
+
+      <!-- Vores historie -->
+      <section class="home-intro section content-width split-layout" aria-labelledby="historie">
+        <div class="prose">
+          <p class="eyebrow">VORES HISTORIE</p>
+          <h2 id="historie">Mad, der samler om bordet</h2>
+          <p>Hos Kinzo er der god grund til at dele. Bestil et par thailandske retter til midten af bordet, smag lidt af hvert, og nyd en cocktail til maden.</p>
+          <p>I 8-Tallet i Ørestad møder det thailandske køkken en afslappet københavnsk spisestue. Her er plads til en hurtig pad thai og til en middag, der får lov at trække ud.</p>
+          <a class="button button--green button--compact" href="om-os.html">Læs om køkkenet</a>
+        </div>
+        <div class="home-intro__media">
+          <img src="assets/images/kinzo/kinzos-deleretter.webp" alt="Et udvalg af thailandske retter til deling på bordet" width="960" height="640">
+          <img class="home-intro__ornament" src="assets/images/kinzo/illustration-forside-og-cocktailkort.webp" alt="" width="104" height="72" loading="lazy">
+        </div>
+      </section>
+
+      <!-- Royal Arena og koncertmenu -->
+      <section class="home-concert section content-width split-layout" aria-labelledby="koncert">
+        <div class="prose">
+          <p class="eyebrow">ROYAL ARENA</p>
+          <h2 id="koncert">Middag før koncerten</h2>
+          <p>Skal du til koncert? Læg vejen forbi Kinzo i Ørestad, en kort gåtur fra Royal Arena. Køkkenet vælger en forret og en hovedret til koncertmenuen.</p>
+          <dl class="home-concert__facts">
+            <dt>To retter · køkkenets valg</dt>
+            <dd data-concert-price>275 kr. pr. person</dd>
+            <dt>Fra Kinzo til Royal Arena</dt>
+            <dd>Ca. 15 min. til fods</dd>
+          </dl>
+          <div class="button-group">
+            <button type="button" class="button" data-dialog-open="koncertmenu" aria-haspopup="dialog" aria-controls="koncertmenu">Se koncertmenu</button>
+            <a class="button button--gold" href="https://booking.quickorder.io/book/2edd38b5-d82d-4437-96b6-31bb56a96d02">Book bord</a>
+          </div>
+          <p>Via Quickorder</p>
+        </div>
+        <img src="assets/images/kinzo/gaester-deler-en-ret.webp" alt="Stegte nudler med lime, bønnespirer og hakkede peanuts" width="960" height="640" loading="lazy">
+
+        <dialog class="dialog" id="koncertmenu" aria-labelledby="koncertmenu-titel">
+          <div class="dialog__body">
+            <div class="dialog__head">
+              <p class="dialog__label">ROYAL ARENA</p>
+              <button type="button" class="button button--outline button--compact dialog__close" data-dialog-close autofocus>Luk</button>
+            </div>
+            <h3 class="dialog__title dialog__title--large" id="koncertmenu-titel">Koncertmenu</h3>
+            <p data-concert-price>275 kr. pr. person</p>
+            <p>To retter efter køkkenets valg – en forret og en hovedret. Menuen serveres på udvalgte koncertdage.</p>
+            <p>Ca. 15 minutters gang til Royal Arena.</p>
+            <a class="button button--gold" href="https://booking.quickorder.io/book/2edd38b5-d82d-4437-96b6-31bb56a96d02">Book bord</a>
+            <p>Via Quickorder</p>
+          </div>
+        </dialog>
+      </section>
+
+      <!-- Næste event -->
+      <article class="home-event section content-width split-layout" data-next-event aria-labelledby="eventtitel">
+        <div class="prose">
+          <p class="eyebrow">Næste event</p>
+          <h2 id="eventtitel" data-event-title>Julefest med Fenjiu</h2>
+          <time datetime="2026-12-18" data-event-date>18. december 2026</time>
+          <h3>Aftenens program</h3>
+          <div data-event-program>
+            <p><strong>Jule-happy hour</strong></p>
+            <p><time datetime="15:30">15.30</time>–<time datetime="17:30">17.30</time> · Cocktails</p>
+            <p>To udvalgte cocktails til prisen for én. Kom forbi og start julefesten med venner eller kolleger.</p>
+          </div>
+          <a class="button" href="events.html">Se alle events</a>
+        </div>
+        <img src="assets/images/kinzo/signaturcocktail.webp" alt="Farverige cocktails blandt grangrene og kogler" width="960" height="720" loading="lazy" data-event-image>
+      </article>
+
+      <!-- Sidehandlinger -->
+      <div class="home-actions content-width button-group">
+        <a class="button button--gold button--compact" href="https://booking.quickorder.io/book/2edd38b5-d82d-4437-96b6-31bb56a96d02">Book bord</a>
+        <a class="button button--green button--compact" href="#top" data-scroll-top>Til toppen</a>
+      </div>
+    </main>
+
+    <!-- Adresse, åbningstider og kontakt -->
+    <footer class="site-footer woven-border" data-site-footer>
+      <div class="site-footer__grid content-width">
+        <div class="site-footer__details" data-footer-content>
+          <a href="index.html"><img src="assets/images/kinzo/kinzo-logo.webp" alt="Kinzo – forsiden" width="153" height="52" loading="lazy"></a>
+          <div class="site-footer__socials">
+            <span class="icon-button"><img src="assets/icons/instagram.svg" alt="Instagram" width="30" height="30" loading="lazy"></span>
+            <span class="icon-button"><img src="assets/icons/tiktok.svg" alt="TikTok" width="26" height="30" loading="lazy"></span>
+          </div>
+          <h2 class="site-footer__heading" id="find-vej">Find vej til Kinzo</h2>
+          <section>
+            <h3 class="site-footer__label">Adresse</h3>
+            <address data-footer-field="address">8-Tallet · Richard Mortensens Vej 81A<br>2300 København S</address>
+            <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Richard+Mortensens+Vej+81A%2C+2300+K%C3%B8benhavn+S">Se rute i Google Maps</a>
+          </section>
+          <section>
+            <h3 class="site-footer__label">Åbningstider</h3>
+            <dl class="home-hours">
+              <dt>Mandag</dt>
+              <dd data-footer-field="monday">Lukket</dd>
+              <dt>Tirsdag–torsdag</dt>
+              <dd data-footer-field="tuesday-thursday">16.30–21.30</dd>
+              <dt>Fredag</dt>
+              <dd data-footer-field="friday">16.30–22.00</dd>
+              <dt>Lørdag</dt>
+              <dd data-footer-field="saturday">11.30–22.00</dd>
+              <dt>Søndag</dt>
+              <dd data-footer-field="sunday">11.30–21.30</dd>
+            </dl>
+            <p data-footer-field="kitchen">Køkkenet lukker kl. <time datetime="21:00">21.00</time>.</p>
+          </section>
+          <section>
+            <h3 class="site-footer__label">Transport og parkering</h3>
+            <p data-footer-field="transport">Kort gåtur fra Vestamager Metro. Der er gadeparkering i området og p-hus på Richard Mortensens Vej 84.</p>
+          </section>
+          <section>
+            <h3 class="site-footer__label">Kontakt</h3>
+            <address>
+              <a href="tel:+4560795381" data-footer-field="phone" data-footer-link="tel">+45 60 79 53 81</a><br>
+              <a href="mailto:info@kinzo.dk" data-footer-field="email" data-footer-link="mailto">info@kinzo.dk</a>
+            </address>
+            <a href="https://order.weorder.com/restaurant/25435">Bestil takeaway</a>
+          </section>
+        </div>
+        <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Richard+Mortensens+Vej+81A%2C+2300+K%C3%B8benhavn+S">
+          <img class="site-footer__map" src="assets/images/kinzo/kort-kinzo-i-8tallet.webp"
+               alt="Se ruten til Kinzo i 8-Tallet på Google Maps" width="540" height="800" loading="lazy">
+        </a>
+      </div>
+    </footer>
+  </body>
+</html>
