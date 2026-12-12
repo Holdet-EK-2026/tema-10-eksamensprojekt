@@ -143,6 +143,10 @@
   text-align: left;
 }
 
+.food-categories .accordion {
+  margin-bottom: 0.625rem;
+}
+
 .food-categories h3 {
   font-size: clamp(1.125rem, 5.8vw, 1.5rem);
 }
