@@ -59,7 +59,8 @@
 /* Næste event: Den ydre ramme ligger uden for indholdets kant. */
 .events-featured {
   margin-block: clamp(2rem, 4.6vw, 4.125rem);
-  outline: 2px solid var(--color-gold);
+  --frame-offset: 0.75rem;
+  outline: 1.5px solid var(--color-gold);
   outline-offset: clamp(0.75rem, 1.8vw, 1.625rem);
   border-radius: 0.5rem;
   font-size: clamp(1rem, 1.35vw, 1.1875rem);
@@ -76,7 +77,20 @@
 }
 
 .events-featured > img {
-  box-shadow: 0.75rem 0.75rem var(--color-gold);
+  grid-area: 1 / 1;
+  z-index: 1;
+}
+
+/* Rammen deler billedets gridfelt og forskydes nedad og til højre. */
+.events-featured::before {
+  content: "";
+  grid-area: 1 / 1;
+  align-self: center;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  border: 1px solid var(--color-gold);
+  border-radius: var(--radius-card);
+  transform: translate(var(--frame-offset), var(--frame-offset));
 }
 
 .event-label {
@@ -212,6 +226,7 @@
 
 /* På mobil står billedet mellem teksten og kontaktknappen. */
 .events-private {
+  border-bottom: 2px solid var(--color-gold);
   padding-block: 1.5rem;
   gap: 0.75rem;
 }
@@ -232,6 +247,10 @@
   font: 0.8125rem var(--font-inter);
 }
 
+.events-actions .button {
+  border-radius: var(--radius-pill);
+}
+
 .events-actions {
   justify-content: center;
   padding-block: 1.625rem;
@@ -249,11 +268,9 @@
 
   .events-featured {
     align-items: center;
+    --frame-offset: 1.25rem;
+    padding-bottom: var(--frame-offset);
     gap: 4.7vw;
-  }
-
-  .events-featured > img {
-    box-shadow: 1.25rem 1.25rem var(--color-gold);
   }
 
   .events-grid {
