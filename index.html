@@ -12,6 +12,7 @@
     <link rel="stylesheet" href="css/forside.css">
     <script type="module" src="js/navigation.js"></script>
     <script type="module" src="js/scroll-to-top.js"></script>
+    <script type="module" src="js/forside.js"></script>
   </head>
   <body>
     <a class="skip-link" href="#indhold">Spring til indhold</a>
@@ -68,7 +69,8 @@
     <main id="indhold" tabindex="-1">
       <!-- Hero -->
       <header class="home-hero">
-        <video class="home-hero__video" autoplay muted loop playsinline
+        <video id="hero-video" class="home-hero__video" autoplay muted loop playsinline
+               poster="assets/images/kinzo/morter-og-raavarer.webp"
                width="1920" height="1080" aria-label="Tilberedning af thailandske retter">
           <source src="assets/videos/kinzo-forside-mad-loop.mp4" type="video/mp4">
           <a href="assets/videos/kinzo-forside-mad-loop.mp4">Åbn videoen om tilberedning af thaimad</a>
@@ -165,8 +167,15 @@
         <div class="site-footer__details" data-footer-content>
           <a href="index.html"><img src="assets/images/kinzo/kinzo-logo.webp" alt="Kinzo – forsiden" width="153" height="52" loading="lazy"></a>
           <div class="site-footer__socials">
-            <span class="icon-button"><img src="assets/icons/instagram.svg" alt="Instagram" width="30" height="30" loading="lazy"></span>
-            <span class="icon-button"><img src="assets/icons/tiktok.svg" alt="TikTok" width="26" height="30" loading="lazy"></span>
+            <a class="icon-button" href="https://www.instagram.com/kinzo.copenhagen/">
+              <img src="assets/icons/instagram.svg" alt="Kinzo på Instagram" width="30" height="30" loading="lazy">
+            </a>
+            <a class="icon-button" href="https://www.tiktok.com/@kinzo.copenhagen">
+              <img src="assets/icons/tiktok.svg" alt="Kinzo på TikTok" width="26" height="30" loading="lazy">
+            </a>
+            <a class="icon-button" href="https://www.facebook.com/profile.php?id=61594528656512">
+              <img src="assets/icons/facebook.svg" alt="Kinzo på Facebook" width="24" height="24" loading="lazy">
+            </a>
           </div>
           <h2 class="site-footer__heading" id="find-vej">Find vej til Kinzo</h2>
           <section>
