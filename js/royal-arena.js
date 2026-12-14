@@ -1,21 +1,17 @@
-// År og måned står som ÅÅÅÅ-MM. Tallene er eksempeldatoer.
-const koncertdage = {
-  "2026-12": [4, 10, 16, 20, 29]
+import { fetchRows } from "./supabase.js";
+
+const connection = {
+  url: "https://kgqgbjenamizthvgnshp.supabase.co/",
+  publishableKey: "sb_publishable_anWDUEy5-kgtpvRSF87eSw_XMRVEWLc"
 };
 
 const kalender = document.querySelector("#kalender");
 const kalenderKrop = kalender.querySelector("tbody");
 const kalenderStatus = document.querySelector("#kalender-status");
 
-function visKalender() {
-  const vistMaaned = new Date();
-  const aar = vistMaaned.getFullYear();
-  const maaned = vistMaaned.getMonth(); // Januar er 0 i JavaScript.
+function visKalender(aar, maaned, datoerIMaaneden) {
   const foersteDato = new Date(aar, maaned, 1);
   const antalDage = new Date(aar, maaned + 1, 0).getDate();
-  const maanedsNummer = String(maaned + 1).padStart(2, "0");
-  const maanedsNoegle = aar + "-" + maanedsNummer;
-  const datoerIMaaneden = koncertdage[maanedsNoegle] || [];
 
   let tommeFelter = foersteDato.getDay() - 1;
   if (tommeFelter === -1) {
@@ -49,7 +45,7 @@ function visKalender() {
 
     const datoKnap = document.createElement("button");
     const datoTekst = dato + ". " + maanedsnavn;
-    const harKoncertmenu = datoerIMaaneden.includes(dato);
+    const harKoncertmenu = datoerIMaaneden?.has(dato);
 
     datoKnap.type = "button";
     datoKnap.classList.add("kalender-dato");
@@ -59,7 +55,7 @@ function visKalender() {
 
     if (harKoncertmenu) {
       celle.classList.add("marked-day");
-      datoKnap.setAttribute("aria-label", datoTekst + ", koncertmenu i eksemplet");
+      datoKnap.setAttribute("aria-label", datoTekst + ", koncertmenu");
       const etiket = document.createElement("small");
       etiket.textContent = "Menu";
       datoKnap.append(etiket);
@@ -74,19 +70,58 @@ function visKalender() {
       datoKnap.setAttribute("aria-pressed", "true");
 
       if (harKoncertmenu) {
-        kalenderStatus.textContent = "Koncertmenu den " + datoTekst + " i prototypens eksempel.";
-      } else {
-        kalenderStatus.textContent = "Ingen koncertmenu markeret den " + datoTekst + " i prototypens eksempel.";
+        kalenderStatus.textContent = "Koncertmenu den " + datoTekst + ".";
+      } else if (datoerIMaaneden) {
+        kalenderStatus.textContent = "Ingen koncertmenu offentliggjort den " + datoTekst + ".";
       }
     });
 
     celle.append(datoKnap);
   }
 
-  kalenderStatus.textContent = "Vælg en dato for at se, om den er markeret med koncertmenu.";
 }
 
-visKalender();
+function maanedsStart(aar, maaned) {
+  return aar + "-" + String(maaned + 1).padStart(2, "0") + "-01";
+}
+
+async function hentKoncertdage() {
+  const datoDele = new Intl.DateTimeFormat("da-DK", {
+    timeZone: "Europe/Copenhagen",
+    year: "numeric",
+    month: "numeric"
+  }).formatToParts(new Date());
+  const aar = Number(datoDele.find(del => del.type === "year").value);
+  const maaned = Number(datoDele.find(del => del.type === "month").value) - 1;
+  const start = maanedsStart(aar, maaned);
+  const slut = maanedsStart(aar + Number(maaned === 11), (maaned + 1) % 12);
+
+  kalenderStatus.textContent = "Henter koncertdatoer …";
+
+  try {
+    const datoer = await fetchRows({
+      ...connection,
+      table: "concert_dates",
+      select: "concert_date",
+      params: {
+        menu_id: "eq.koncertmenu",
+        is_example: "eq.false",
+        and: "(concert_date.gte." + start + ",concert_date.lt." + slut + ")",
+        order: "concert_date"
+      }
+    });
+    const dage = new Set(datoer.map(dato => Number(dato.concert_date.slice(-2))));
+    visKalender(aar, maaned, dage);
+    kalenderStatus.textContent = dage.size
+      ? "Vælg en dato for at se, om der er offentliggjort en koncertmenu."
+      : "Der er endnu ingen offentliggjorte koncertmenudatoer i denne måned.";
+  } catch {
+    visKalender(aar, maaned);
+    kalenderStatus.textContent = "Koncertdatoerne kunne ikke hentes. Prøv at genindlæse siden.";
+  }
+}
+
+hentKoncertdage();
 
 // Burgermenu
 const menuKnap = document.querySelector("#menu-knap");
