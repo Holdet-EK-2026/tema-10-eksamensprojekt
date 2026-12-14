@@ -247,7 +247,7 @@ summary:focus-visible {
 }
 
 .koncertmenu-pris {
-  color: var(--arena-guld);
+  color: var(--arena-chili);
 }
 
 .koncertmenu p {
@@ -580,6 +580,10 @@ summary:focus-visible {
     padding: 2rem 0;
   }
 
+  .koncertmenu-pris {
+    color: var(--arena-guld);
+  }
+
   .kalender-ramme {
     grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
     align-items: start;
@@ -659,3 +663,4 @@ summary:focus-visible {
     max-width: 25.25rem;
   }
 }
+
