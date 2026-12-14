@@ -5,7 +5,7 @@
   padding-block: 2rem;
   color: var(--color-cream);
   background: linear-gradient(0deg, #10271ef5, #10271e99 55%, #10271e22 95%),
-    var(--color-green) url("../assets/om-os/morter.jpg") center / cover no-repeat;
+    var(--color-green) url("../assets/om-os/morter.webp") center / cover no-repeat;
 }
 .site-header__inner,
 .hero-content {
@@ -43,7 +43,7 @@ main h2 + p { margin-block-start: .7em; }
   .hero {
     min-height: clamp(23.25rem, 40.6vw, 36.5rem);
     align-items: center;
-    background-image: linear-gradient(90deg, #10271ee8, #10271e70 48%, #10271e00 95%), url("../assets/om-os/morter.jpg");
+    background-image: linear-gradient(90deg, #10271ee8, #10271e70 48%, #10271e00 95%), url("../assets/om-os/morter.webp");
     background-position: center, left 47%;
     background-size: cover, 141% auto;
   }
