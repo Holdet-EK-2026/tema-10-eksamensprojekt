@@ -124,9 +124,11 @@ main h2 + p { margin-block-start: .7em; }
 
 @media (min-width: 48rem) {
   .hero {
-    min-height: clamp(23.25rem, 36.1vw, 32.5rem);
+    min-height: clamp(23.25rem, 40.6vw, 36.5rem);
     align-items: center;
     background-image: linear-gradient(90deg, #10271ee8, #10271e70 48%, #10271e00 95%), url("../assets/om-os/morter.jpg");
+    background-position: center, left 47%;
+    background-size: cover, 141% auto;
   }
 
   .hero h1 { margin-bottom: .3em; }
