@@ -180,14 +180,13 @@ function renderFeatured(event, data) {
   addText(content, "p", "Kommende arrangement", "event-label");
   addText(content, "h2", event.title);
   addText(content, "p", eventDate(event));
-  addText(content, "p", event.description);
-  const programs = data.programs.filter(row => row.event_id === event.id);
-  if (programs.length) addText(content, "h3", "Aftenens program");
-  for (const program of programs) {
-    const start = timeFormatter.format(new Date(program.starts_at));
-    const end = timeFormatter.format(new Date(program.ends_at));
-    addText(content, "p", `${start}–${end} · ${program.title}`);
-  }
+  const activities = data.programs
+    .filter(row => row.event_id === event.id)
+    .map(row => row.title);
+  const summary = activities.length
+    ? "Glæd dig til " + new Intl.ListFormat("da-DK").format(activities) + "."
+    : "";
+  addText(content, "p", event.description || summary);
   const dialog = makeDialog(event, data);
   content.append(dialogButton(event, dialog, true), dialog);
   featured.replaceChildren(imageFor(event), content);
