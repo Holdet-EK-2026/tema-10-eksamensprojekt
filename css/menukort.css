@@ -338,3 +338,25 @@
 .food-tasting {
   min-height: 15rem;
 }
+
+.food-items {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.food-items .menu-item__price {
+  white-space: nowrap;
+}
+
+.food-menu-summary {
+  margin-block: var(--space-4);
+}
+
+.food-season .food-frame .menu-item [data-item-description] {
+  font-weight: 400;
+}
+
+.food-season .food-frame .menu-item {
+  border-color: var(--color-green);
+}

@@ -78,57 +78,60 @@
       <div class="food-border">
         <section class="food-tasting food-frame" id="smagemenu">
           <h2>Smagemenu</h2>
+          <div class="food-menu-summary" data-special-menu="smagemenu">
+            <p role="status">Indlæser smagemenu …</p>
+          </div>
         </section>
 
         <section class="food-season" id="julemenu">
           <h2>Julemenu</h2>
+          <div class="food-menu-summary" data-special-menu="julemenu">
+            <p role="status">Indlæser julemenu …</p>
+          </div>
           <div class="split-layout">
             <section class="food-frame">
               <h3>Klassisk</h3>
-              <p>Forretter</p>
-              <p>Hovedret</p>
-              <p>Dessert</p>
+              <ul class="food-items" data-menu-variant="Klassisk"></ul>
             </section>
             <section class="food-frame">
               <h3>Vegetarisk</h3>
-              <p>Forretter</p>
-              <p>Hovedret</p>
-              <p>Dessert</p>
+              <ul class="food-items" data-menu-variant="Vegetarisk"></ul>
             </section>
           </div>
         </section>
 
         <section class="food-list content-width" id="kategorier" tabindex="-1">
           <h2>À la carte</h2>
+          <p role="status" data-food-status>Indlæser menukortet …</p>
           <div class="food-categories">
-            <details class="accordion" id="smaaretter">
+            <details class="accordion" id="smaaretter" data-food-category="food-1">
               <summary><h3>Småretter og supper</h3></summary>
             </details>
-            <details class="accordion" id="forretter">
+            <details class="accordion" id="forretter" data-food-category="food-2">
               <summary><h3>Forretter og deleretter</h3></summary>
             </details>
-            <details class="accordion" id="salater">
+            <details class="accordion" id="salater" data-food-category="food-3">
               <summary><h3>Salater</h3></summary>
             </details>
-            <details class="accordion" id="karryretter">
+            <details class="accordion" id="karryretter" data-food-category="food-4">
               <summary><h3>Karryretter</h3></summary>
             </details>
-            <details class="accordion" id="hovedretter">
+            <details class="accordion" id="hovedretter" data-food-category="food-5">
               <summary><h3>Klassiske hovedretter</h3></summary>
             </details>
-            <details class="accordion" id="nudler">
+            <details class="accordion" id="nudler" data-food-category="food-6">
               <summary><h3>Nudler og ris</h3></summary>
             </details>
-            <details class="accordion" id="tilbehoer">
+            <details class="accordion" id="tilbehoer" data-food-category="food-7">
               <summary><h3>Tilbehør</h3></summary>
             </details>
-            <details class="accordion" id="desserter">
+            <details class="accordion" id="desserter" data-food-category="food-8">
               <summary><h3>Desserter</h3></summary>
             </details>
             <details class="accordion" id="drikkevarer">
               <summary><h3>Drikkevarer</h3></summary>
-              <div><h4>Uden alkohol</h4></div>
-              <div><h4>Med alkohol</h4></div>
+              <div data-food-category="drinks-1"><h4>Uden alkohol</h4></div>
+              <div data-food-category="drinks-2"><h4>Med alkohol</h4></div>
             </details>
           </div>
         </section>
@@ -141,6 +144,17 @@
     </main>
 
     <!-- Adresse, åbningstider og kontakt -->
+    <template id="food-item-template">
+      <li class="menu-item">
+        <div>
+          <strong data-item-name></strong>
+          <p data-item-description hidden></p>
+          <small data-item-diet hidden></small>
+        </div>
+        <span class="menu-item__price" hidden></span>
+      </li>
+    </template>
+
     <footer class="site-footer woven-border" data-site-footer>
       <div class="site-footer__grid content-width">
         <div class="site-footer__details" data-footer-content>
