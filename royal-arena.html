@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/royal-arena.css" />
+    <script src="js/royal-arena.js" defer></script>
+
+    <title>Royal arena</title>
+  </head>
+  <body>
+    <header class="topbar" id="top">
+      <div class="topbar-indhold">
+        <img src="assets/images/kinzo/kinzo-logo.webp" alt="Kinzo" />
+        <button type="button" id="menu-knap" aria-controls="hovedmenu" aria-expanded="false" aria-label="Hovedmenu" hidden>
+          <img src="assets/icons/mobilmenu-aabn.svg" alt="" />
+        </button>
+        <nav id="hovedmenu" aria-label="Hovedmenu">
+          <ul>
+            <li><a href="index.html">Forside</a></li>
+            <li><a href="menukort.html">Menukort</a></li>
+            <li><a href="cocktailkort.html">Cocktails</a></li>
+            <li><a href="royal-arena.html" aria-current="page">Royal arena</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="om-os.html">Om os</a></li>
+          </ul>
+        </nav>
+        <div class="topbar-knapper">
+          <button type="button">Book bord</button>
+          <button type="button">Takeaway</button>
+        </div>
+      </div>
+    </header>
+    <main id="indhold">
+      <header class="hero">
+        <figure>
+          <img src="assets/images/kinzo/middag-foer-koncerten.webp" alt="Gæster spiser middag hos Kinzo" />
+        </figure>
+        <div class="hero-indhold">
+          <h1>Royal Arena</h1>
+          <p>Spis thaimad hos Kinzo i Ørstad, og gå videre til Royal Arena, når du har spist</p>
+        </div>
+      </header>
+
+      <section class="koncertmenu" aria-labelledby="koncertmenu-titel">
+        <div>
+          <h3 class="titel">Koncertmenu</h3>
+        </div>
+        <figure>
+          <img src="assets/images/kinzo/koncertmenu-retter-paa-bordet.webp" alt="Thailandske retter, ris og satayspyd på et bord" />
+        </figure>
+
+        <div>
+          <h2 id="koncertmenu-titel">To retter før koncerten</h2>
+          <h3>Forret</h3>
+          <p>En forret efter køkkenets valg.</p>
+          <h3>Hovedret</h3>
+          <p>En hovedret efter køkkenets valg</p>
+          <h3 class="koncertmenu-pris">275 kr.</h3>
+          <p>Pr. person på udvalgte koncertdage</p>
+        </div>
+      </section>
+
+      <section id="koncertdage" aria-labelledby="koncertdage-titel">
+        <div class="kalender-ramme">
+          <h2 id="koncertdage-titel">Dage med koncertmenu</h2>
+
+          <table id="kalender" aria-describedby="kalender-status">
+            <caption>
+              Måned og år
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Man</th>
+                <th scope="col">Tir</th>
+                <th scope="col">Ons</th>
+                <th scope="col">Tor</th>
+                <th scope="col">Fre</th>
+                <th scope="col">Lør</th>
+                <th scope="col">Søn</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+          <p id="kalender-status" aria-live="polite"></p>
+          <a class="kalender-booking" href="https://booking.quickorder.io/book/2edd38b5-d82d-4437-96b6-31bb56a96d02">Book bord</a>
+        </div>
+      </section>
+
+      <section class="praktisk-info" id="praktisk-info" aria-labelledby="praktisk-titel">
+        <div>
+          <h2 id="praktisk-titel">Godt at vide</h2>
+          <a href="#koncertmenu-titel">Se Kinzos koncertmenu</a>
+        </div>
+
+        <div class="praktiske-spoergsmaal">
+          <details>
+            <summary>Hvor lang tid tager det at komme til Royal Arena?</summary>
+            <p>Der er cirka 15 minutters gang fra Kinzo til Royal Arena i Ørestad.</p>
+          </details>
+          <details>
+            <summary>Hvornår skal jeg bestille bord?</summary>
+            <p>Book gerne bord i god tid. Der bliver hurtigt fyldt op på koncertaftener.</p>
+          </details>
+          <details>
+            <summary>Er der et vegetarisk alternativ?</summary>
+            <p>Spørg personalet om vegetariske muligheder, når du booker.</p>
+          </details>
+          <details>
+            <summary>Hvad koster koncertmenuen?</summary>
+            <p>Koncertmenuen koster 275 kr. pr. person.</p>
+          </details>
+          <details>
+            <summary>Skifter retterne fra gang til gang?</summary>
+            <p>Køkkenet vælger en forret og en hovedret til den enkelte koncertdag.</p>
+          </details>
+        </div>
+      </section>
+      <div class="side-knapper">
+        <button>Book bord</button>
+        <button class="til-toppen">Til toppen</button>
+      </div>
+    </main>
+    <footer class="footer" id="find-vej">
+      <div class="footer-indhold">
+        <div class="footer-info">
+          <div class="footer-top">
+            <img src="assets/images/kinzo/kinzo-logo.webp" alt="Kinzo" />
+            <div class="sociale-medier">
+              <a href="https://www.instagram.com/kinzo.copenhagen/">
+                <img src="assets/icons/instagram.svg" alt="Kinzo på Instagram" />
+              </a>
+              <a href="https://www.tiktok.com/@kinzo.copenhagen">
+                <img src="assets/icons/tiktok.svg" alt="Kinzo på TikTok" />
+              </a>
+              <a href="https://www.facebook.com/profile.php?id=61594528656512">
+                <img src="assets/icons/facebook.svg" alt="Kinzo på Facebook" />
+              </a>
+            </div>
+          </div>
+
+          <h1 class="footer-titel">Find vej til Kinzo</h1>
+          <div class="footer-oplysninger">
+            <div>
+              <h2>Adresse</h2>
+              <address>
+                8-Tallet · Richard Mortensens Vej 81A<br />
+                2300 København S
+              </address>
+              <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Richard+Mortensens+Vej+81A%2C+2300+K%C3%B8benhavn+S">Se rute i Google Maps</a>
+
+              <h2>Transport og parkering</h2>
+              <p>Kort gåtur fra Vestamager Metro. Der er gadeparkering i området og p-hus på Richard Mortensens Vej 84.</p>
+              <a class="footer-takeaway" href="https://order.weorder.com/restaurant/25435">Bestil takeaway</a>
+            </div>
+
+            <div>
+              <h2>Åbningstider</h2>
+              <dl class="aabningstider">
+                <dt>Mandag</dt>
+                <dd>Lukket</dd>
+                <dt>Tirsdag–torsdag</dt>
+                <dd>16.30–21.30</dd>
+                <dt>Fredag</dt>
+                <dd>16.30–22.00</dd>
+                <dt>Lørdag</dt>
+                <dd>11.30–22.00</dd>
+                <dt>Søndag</dt>
+                <dd>11.30–21.30</dd>
+              </dl>
+              <p>Køkkenet lukker kl. <time datetime="21:00">21.00</time>.</p>
+
+              <h2>Kontakt</h2>
+              <address>
+                <a href="tel:+4560795381">+45 60 79 53 81</a><br />
+                <a href="mailto:info@kinzo.dk">info@kinzo.dk</a>
+              </address>
+            </div>
+          </div>
+        </div>
+
+        <figure class="footer-kort">
+          <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Richard+Mortensens+Vej+81A%2C+2300+K%C3%B8benhavn+S" aria-label="Åbn ruten til Kinzo i Google Maps">
+            <img src="assets/images/kinzo/kort-kinzo-i-8tallet.webp" alt="Oversigtskort over Kinzo i 8-Tallet" />
+          </a>
+          <figcaption class="kort-billedtekst">
+            <strong>2300 København S</strong><br />
+            Vejledende oversigtskort
+          </figcaption>
+        </figure>
+      </div>
+    </footer>
+  </body>
+</html>
