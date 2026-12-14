@@ -69,12 +69,14 @@
     <main id="indhold" tabindex="-1">
       <!-- Hero -->
       <header class="home-hero">
-        <video id="hero-video" class="home-hero__video" autoplay muted loop playsinline
+        <video id="hero-video" class="home-hero__video" preload="none" muted loop playsinline
                poster="assets/images/kinzo/morter-og-raavarer.webp"
                width="1920" height="1080" aria-label="Tilberedning af thailandske retter">
           <source src="assets/videos/kinzo-forside-mad-loop.mp4" type="video/mp4">
           <a href="assets/videos/kinzo-forside-mad-loop.mp4">Åbn videoen om tilberedning af thaimad</a>
         </video>
+        <button type="button" class="home-hero__playback" data-hero-playback aria-controls="hero-video"
+                aria-label="Afspil video" hidden></button>
         <div class="home-hero__content content-width">
           <p class="eyebrow">THAI RESTAURANT &amp; COCKTAILBAR</p>
           <h1>En bid af <span class="home-hero__highlight">Thailand</span></h1>
