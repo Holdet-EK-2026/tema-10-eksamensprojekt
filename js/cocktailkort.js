@@ -1,3 +1,10 @@
+import { fetchRows } from "./supabase.js";
+
+const connection = {
+  url: "https://kgqgbjenamizthvgnshp.supabase.co/",
+  publishableKey: "sb_publishable_anWDUEy5-kgtpvRSF87eSw_XMRVEWLc"
+};
+
 const sections = [
   { id: "kinzo-cocktails", title: "Kinzo-cocktails", link: "Kinzo-cocktails", categories: ["cocktails-1"] },
   { id: "klassiske-cocktails", title: "Klassiske cocktails", link: "Klassikere", categories: ["cocktails-2"] },
@@ -74,7 +81,24 @@ function setStatus(message, busy = false) {
   status.classList.remove("visually-hidden");
 }
 
-// Lever menu_categories og menu_items som separate arrays, når datakilden tilsluttes.
+async function fetchCocktailMenu() {
+  const rows = await fetchRows({
+    ...connection,
+    table: "menu_categories",
+    select: "id,name,note,portion,sort_order,menu_items(category_id,name,description,price_dkk,is_alcohol_free,sort_order)",
+    params: {
+      section: "eq.cocktails",
+      is_published: "eq.true",
+      order: "sort_order",
+      "menu_items.order": "sort_order"
+    }
+  });
+
+  return {
+    categories: rows,
+    items: rows.flatMap(category => category.menu_items)
+  };
+}
 export async function loadCocktailMenu(getRows) {
   setStatus("Indlæser cocktailkortet …", true);
 
@@ -143,5 +167,5 @@ export async function loadCocktailMenu(getRows) {
 
 if (menu) {
   window.addEventListener("hashchange", markCurrentCategory);
-  loadCocktailMenu(() => ({ categories: [], items: [] }));
+  loadCocktailMenu(fetchCocktailMenu);
 }
