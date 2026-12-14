@@ -7,8 +7,15 @@ const kalender = document.querySelector("#kalender");
 const kalenderKrop = kalender.querySelector("tbody");
 const kalenderStatus = document.querySelector("#kalender-status");
 
+const kalenderMaaned = document.querySelector("#kalender-maaned");
+const forrigeMaaned = document.querySelector("#forrige-maaned");
+const naesteMaaned = document.querySelector("#naeste-maaned");
+const startDato = new Date();
+const antalMaaneder = 12;
+let maanedsForskydning = 0;
+
 function visKalender() {
-  const vistMaaned = new Date();
+  const vistMaaned = new Date(startDato.getFullYear(), startDato.getMonth() + maanedsForskydning, 1);
   const aar = vistMaaned.getFullYear();
   const maaned = vistMaaned.getMonth(); // Januar er 0 i JavaScript.
   const foersteDato = new Date(aar, maaned, 1);
@@ -26,11 +33,12 @@ function visKalender() {
     month: "long",
     year: "numeric"
   });
-  kalender.caption.textContent = maanedsnavn;
+  kalenderMaaned.textContent = maanedsnavn.charAt(0).toUpperCase() + maanedsnavn.slice(1);
+  forrigeMaaned.setAttribute("aria-disabled", String(maanedsForskydning === 0));
+  naesteMaaned.setAttribute("aria-disabled", String(maanedsForskydning === antalMaaneder - 1));
 
-  // Rund op til hele uger, så hver række har syv felter.
-  const antalUger = Math.ceil((tommeFelter + antalDage) / 7);
-  const antalFelter = antalUger * 7;
+  // Reservér plads til seks uger, så kalenderen altid har samme højde.
+  const antalFelter = 6 * 7;
   kalenderKrop.replaceChildren();
   let uge;
   let valgtDatoKnap;
@@ -85,5 +93,16 @@ function visKalender() {
 
   kalenderStatus.textContent = "Vælg en dato for at se, om den er markeret med koncertmenu.";
 }
+
+function skiftMaaned(retning) {
+  const nyForskydning = maanedsForskydning + retning;
+  if (nyForskydning < 0 || nyForskydning >= antalMaaneder) return;
+
+  maanedsForskydning = nyForskydning;
+  visKalender();
+}
+
+forrigeMaaned.addEventListener("click", () => skiftMaaned(-1));
+naesteMaaned.addEventListener("click", () => skiftMaaned(1));
 
 visKalender();
