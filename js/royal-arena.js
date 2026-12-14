@@ -129,7 +129,7 @@ async function hentMaaned() {
   if (koncerter.status === "rejected") beskeder.push("Koncertdatoer kunne ikke hentes.");
   if (menuer.status === "rejected") beskeder.push("Koncertmenudatoer kunne ikke hentes.");
   if (koncertdata.length || menudata.length) beskeder.push("Vælg en markeret dato.");
-  if (!beskeder.length) beskeder.push("Der er ingen kommende koncerter eller bekræftede menudage i denne måned.");
+  if (!beskeder.length) beskeder.push("Der er ingen koncerter eller bekræftede menudage registreret her i denne måned.");
   kalenderStatus.textContent = maanedsformat.format(maaned) + ". " + beskeder.join(" ");
 }
 

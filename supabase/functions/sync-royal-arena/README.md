@@ -30,3 +30,12 @@ Sources
 - [Ticketmaster Denmark's Royal Arena listing](https://www.ticketmaster.dk/venue/royal-arena-kobenhavn-s-billetter/rya/284)
 - [Ticketmaster Discovery API](https://developer.ticketmaster.com/products-and-docs/apis/discovery-api/v2/)
 - [Supabase Edge Function scheduling](https://supabase.com/docs/guides/functions/schedule-functions)
+
+## Manually maintained concert dates
+
+The public Royal Arena programme is used as the source for manually verified
+concert dates while Discovery access is unavailable. These rows use IDs
+prefixed with `royal-arena:`, followed by the date and artist. Enter only
+concert times confirmed as performance start times, and check the official
+programme before refreshing or removing dates. The website links to the full
+programme. The first successful Discovery sync will replace this manual list.
