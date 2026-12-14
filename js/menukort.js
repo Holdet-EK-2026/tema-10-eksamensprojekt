@@ -132,7 +132,15 @@ async function loadSpecialMenu(container) {
       container.append(paragraph);
     }
 
-    for (const list of container.closest("section").querySelectorAll("[data-menu-variant]")) {
+    const menuSection = container.closest("section");
+    const allCourses = menuSection.querySelector("[data-menu-courses]");
+
+    if (allCourses && menu.special_menu_courses.length) {
+      allCourses.append(...menu.special_menu_courses.map(renderItem));
+      allCourses.hidden = false;
+    }
+
+    for (const list of menuSection.querySelectorAll("[data-menu-variant]")) {
       const courses = menu.special_menu_courses.filter(course => course.variant === list.dataset.menuVariant);
       list.append(...courses.map(renderItem));
     }
