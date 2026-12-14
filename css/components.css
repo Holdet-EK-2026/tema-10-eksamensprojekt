@@ -167,11 +167,14 @@
 }
 
 .site-header.woven-border::after {
+  order: -1;
   box-shadow: inset 0 1px var(--color-gold);
 }
 
 /* Mobilnavigationen forbedrer den almindelige linkliste. */
 .site-header {
+  display: flex;
+  flex-direction: column;
   background: var(--color-green);
   color: var(--color-cream);
 }
@@ -186,6 +189,8 @@
 }
 
 .site-header .brand {
+  /* Udlign logoets gennemsigtige venstrekant. */
+  translate: -7.3% 0;
   display: inline-flex;
   min-block-size: var(--target-size);
   align-items: center;
@@ -324,12 +329,21 @@ html:has(dialog.dialog:modal) {
 }
 
 .mobile-menu .dialog__title {
+  font-family: var(--font-heading);
   font-size: 1.5rem;
 }
 
 .mobile-menu nav ul {
   flex-direction: column;
-  gap: var(--space-1);
+  gap: 0;
+}
+
+.mobile-menu nav li:nth-last-child(-n + 2) {
+  margin-block-start: 0.625rem;
+}
+
+.mobile-menu nav .button--outline {
+  border: 2px solid var(--color-gold);
 }
 
 .mobile-menu nav a:not(.button) {
@@ -433,6 +447,11 @@ html:has(dialog.dialog:modal) {
   gap: var(--space-6);
 }
 
+/* Udlign den gennemsigtige venstrekant i logoet. */
+.site-footer__details > a > img {
+  translate: -6.5% 0;
+}
+
 .site-footer__heading {
   padding-block-end: var(--space-4);
   border-block-end: 1px solid var(--color-gold);
@@ -480,15 +499,6 @@ html:has(dialog.dialog:modal) {
 }
 
 @media (min-width: 64rem) {
-  .site-header.woven-border {
-    display: flex;
-    flex-direction: column;
-  }
-
-  .site-header.woven-border::after {
-    order: -1;
-  }
-
   .site-header .brand img {
     inline-size: 11.875rem;
   }
@@ -503,6 +513,45 @@ html:has(dialog.dialog:modal) {
   .site-nav ul {
     align-items: center;
     justify-content: flex-end;
+  }
+}
+
+@media (min-width: 64rem) {
+  .site-header__inner {
+    gap: var(--space-2);
+    padding-block: var(--space-1);
+  }
+
+  .site-nav ul {
+    gap: clamp(0.25rem, 1.3vw, 1.25rem);
+  }
+
+  .site-nav .button {
+    min-height: 2.875rem;
+    padding-inline: clamp(0.75rem, 2vw, 2rem);
+  }
+
+  .site-nav li:has(.button--gold) {
+    padding-inline-start: var(--space-6);
+    border-inline-start: 1px solid var(--color-gold);
+  }
+}
+
+@media (min-width: 64rem) and (max-width: 73rem) {
+  .site-header .brand img {
+    inline-size: 9.5rem;
+  }
+
+  .site-nav ul {
+    gap: var(--space-1);
+  }
+
+  .site-nav .button {
+    padding-inline: var(--space-4);
+  }
+
+  .site-nav li:has(.button--gold) {
+    padding-inline-start: var(--space-3);
   }
 }
 

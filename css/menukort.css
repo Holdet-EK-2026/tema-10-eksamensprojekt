@@ -141,6 +141,13 @@
 }
 
 /* Kategorier */
+.food-list > p {
+  margin: 0.75rem auto 0;
+  color: var(--color-chili);
+  font-size: 0.9375rem;
+  line-height: 1.4;
+}
+
 .food-categories {
   margin-top: var(--space-8);
   text-align: left;
@@ -179,10 +186,51 @@
   }
 }
 
+@media (width < 48rem) {
+  .site-header__inner,
+  .food-hero {
+    --page-gutter: 1.5rem;
+  }
+
+  .food-hero {
+    overflow: clip;
+  }
+
+  .food-hero img {
+    min-width: 31.5rem;
+    object-position: left 82%;
+  }
+
+  .food-hero::before {
+    background: linear-gradient(transparent 25%, #14282033 40%, #142820e6 80%, #142820);
+  }
+
+  .food-hero h1 {
+    font-size: clamp(2.375rem, 13vw, 3.1875rem);
+    line-height: 1.35;
+  }
+
+  .food-hero h1::before {
+    width: 2.375rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .food-hero p {
+    max-width: 21.25rem;
+    margin: 0.375rem 0 0;
+    font-size: 0.9375rem;
+    line-height: 1.25rem;
+  }
+}
+
 @media (min-width: 48rem) {
   .food-hero {
     align-items: center;
     min-height: clamp(23.25rem, 33.33vw, 30rem);
+  }
+
+  .food-hero p {
+    display: none;
   }
 
   .food-hero img {

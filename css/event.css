@@ -29,6 +29,12 @@
   object-fit: cover;
 }
 
+@media (width < 48rem) {
+  .events-hero__image {
+    object-position: 95% center;
+  }
+}
+
 .events-hero::before {
   content: "";
   z-index: 1;
@@ -229,8 +235,12 @@
 
   .events-hero__content {
     padding-top: 0;
-    @media (width < 64rem) {
-      width: min(95%, 85.5rem);
+  }
+
+  @media (width < 64rem) {
+    .site-header__inner,
+    .events-hero__content {
+      width: 95%;
     }
   }
 

@@ -5,12 +5,6 @@
   --header-row: 4.5rem;
 }
 
-.site-header.woven-border::after {
-  order: -1;
-  background-size: auto 100%;
-  background-repeat: repeat-x;
-}
-
 .site-header__inner,
 .cocktail-hero__content {
   inline-size: min(calc(100% - 3rem), 86rem);
@@ -219,7 +213,6 @@
   margin-block: 2.5rem 1.5rem;
 }
 
-.site-nav .button,
 .cocktail-actions .button {
   border-radius: var(--radius-pill);
 }
@@ -227,107 +220,6 @@
 .cocktail-actions .button {
   padding-inline: clamp(0.625rem, 3vw, 1.5rem);
   font-size: 0.875rem;
-}
-
-.site-footer__details {
-  grid-template-columns: minmax(0, 1fr) auto;
-  gap: var(--space-6) var(--space-3);
-}
-
-.site-footer__heading,
-.site-footer__details > section {
-  grid-column: 1 / -1;
-}
-
-.site-footer__label {
-  margin-block-end: var(--space-2);
-  text-transform: uppercase;
-}
-
-.site-footer__details section a {
-  display: inline-flex;
-  align-items: center;
-  min-block-size: var(--target-size);
-}
-
-.cocktail-hours {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  gap: var(--space-1) var(--space-3);
-  margin-block-end: var(--space-3);
-}
-
-.site-footer__map {
-  aspect-ratio: 540 / 706;
-  object-fit: cover;
-  object-position: top;
-}
-
-.cocktail-map-link {
-  align-self: start;
-  text-decoration: none;
-}
-
-.cocktail-map-caption {
-  display: block;
-  margin: var(--space-3) var(--space-5) 0;
-  padding-block-start: var(--space-3);
-  border-block-start: 1px solid var(--color-gold);
-  font-size: var(--text-small);
-}
-
-[data-footer-field="transport"] + h3 {
-  margin-block-start: var(--space-4);
-}
-
-.cocktail-takeaway {
-  align-self: start;
-  justify-self: start;
-  padding-block: var(--space-3);
-}
-
-@media (min-width: 22rem) and (max-width: 47.99rem) {
-  .site-footer__details {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 0.85fr);
-    gap: var(--space-4);
-  }
-
-  .site-footer__socials {
-    justify-self: end;
-    gap: var(--space-1);
-  }
-
-  .site-footer__details > section:has(.cocktail-hours),
-  .site-footer__details > section:has([data-footer-field="transport"]) {
-    grid-column: auto;
-  }
-
-  .cocktail-hours {
-    display: block;
-  }
-
-  .cocktail-hours dt,
-  .cocktail-hours dd {
-    display: inline;
-  }
-
-  .cocktail-hours dd::after {
-    display: block;
-    content: "";
-  }
-
-  .site-footer__details > section:has([data-footer-field="email"]) {
-    padding-block-start: var(--space-4);
-    border-block-start: 1px solid var(--color-gold);
-  }
-
-  .site-footer__details address br:has(+ [data-footer-field="email"]) {
-    display: none;
-  }
-
-  [data-footer-field="phone"] {
-    margin-inline-end: var(--space-6);
-  }
 }
 
 @media (min-width: 48rem) {
@@ -513,57 +405,5 @@
 
   #alkoholfrit h3 {
     background: url("../assets/ornaments/mangosten.svg") right 2rem center / 5.75rem auto no-repeat;
-  }
-
-  .site-footer__grid {
-    grid-template-columns: 32% minmax(0, 1fr);
-    gap: 6%;
-  }
-
-  .cocktail-map-link {
-    grid-area: 1 / 1;
-  }
-
-  .site-footer__details,
-  .cocktail-takeaway {
-    grid-column: 2;
-  }
-
-  .site-footer__grid {
-    column-gap: 6%;
-    row-gap: 0;
-  }
-
-  .cocktail-map-link {
-    grid-row: 1 / span 2;
-  }
-}
-
-@media (min-width: 64rem) {
-  .site-nav .button {
-    padding-inline: 1.5rem;
-  }
-
-  .site-nav li:has(.button--gold) {
-    padding-inline-start: 2.5rem;
-    border-inline-start: 1px solid var(--color-gold);
-  }
-
-  .site-footer__details {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    column-gap: var(--space-8);
-  }
-
-  .site-footer__details > section {
-    grid-column: auto;
-  }
-
-  .site-footer__details > section:has(.cocktail-hours) {
-    grid-column: 2;
-    grid-row: span 2;
-  }
-
-  .site-footer__socials {
-    justify-self: end;
   }
 }
