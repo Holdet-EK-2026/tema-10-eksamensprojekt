@@ -13,7 +13,7 @@
     <link rel="stylesheet" href="css/royal-arena.css">
     <script type="module" src="js/navigation.js"></script>
     <script type="module" src="js/scroll-to-top.js"></script>
-    <script defer src="js/royal-arena.js"></script>
+    <script type="module" src="js/royal-arena.js"></script>
   </head>
   <body>
     <a class="skip-link" href="#indhold">Spring til indhold</a>
@@ -98,8 +98,8 @@
       <section id="koncertdage" aria-labelledby="koncertdage-titel">
         <div class="kalender-ramme">
           <div>
-            <h2 id="koncertdage-titel">Dage med koncertmenu</h2>
-            <p>De markerede datoer er eksempler. Tjek aktuelle koncertdage ved booking.</p>
+            <h2 id="koncertdage-titel">Koncerter og koncertmenu</h2>
+            <p>Kalenderen viser et udvalg af koncerter. <a href="https://www.royalarena.dk/shows">Se Royal Arenas fulde program</a>.</p>
           </div>
 
           <table id="kalender" aria-labelledby="kalender-maaned" aria-describedby="kalender-status">
@@ -107,8 +107,8 @@
               <div class="kalender-top">
                 <span id="kalender-maaned" aria-live="polite">Måned og år</span>
                 <div class="kalender-pile" role="group" aria-label="Skift måned">
-                  <button type="button" id="forrige-maaned" aria-label="Forrige måned" aria-disabled="true">‹</button>
-                  <button type="button" id="naeste-maaned" aria-label="Næste måned">›</button>
+                  <button type="button" id="forrige-maaned" aria-controls="kalender" aria-label="Forrige måned" aria-disabled="true">‹</button>
+                  <button type="button" id="naeste-maaned" aria-controls="kalender" aria-label="Næste måned">›</button>
                 </div>
               </div>
             </caption>
@@ -125,7 +125,8 @@
             </thead>
             <tbody></tbody>
           </table>
-          <p id="kalender-status" aria-live="polite"></p>
+          <p id="kalender-status" role="status"></p>
+          <div id="kalender-valg" aria-live="polite"></div>
           <a class="button button--gold kalender-booking" href="https://booking.quickorder.io/book/2edd38b5-d82d-4437-96b6-31bb56a96d02">Book bord</a>
         </div>
       </section>

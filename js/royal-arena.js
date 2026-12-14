@@ -1,108 +1,147 @@
-// År og måned står som ÅÅÅÅ-MM. Tallene er eksempeldatoer.
-const koncertdage = {
-  "2026-12": [4, 10, 16, 20, 29]
+import { fetchRows } from "./supabase.js";
+
+const connection = {
+  url: "https://kgqgbjenamizthvgnshp.supabase.co/",
+  publishableKey: "sb_publishable_anWDUEy5-kgtpvRSF87eSw_XMRVEWLc"
 };
 
 const kalender = document.querySelector("#kalender");
-const kalenderKrop = kalender.querySelector("tbody");
 const kalenderStatus = document.querySelector("#kalender-status");
+const valg = document.querySelector("#kalender-valg");
+const forrige = document.querySelector("#forrige-maaned");
+const naeste = document.querySelector("#naeste-maaned");
 
-const kalenderMaaned = document.querySelector("#kalender-maaned");
-const forrigeMaaned = document.querySelector("#forrige-maaned");
-const naesteMaaned = document.querySelector("#naeste-maaned");
-const startDato = new Date();
-const antalMaaneder = 12;
-let maanedsForskydning = 0;
+const iDag = new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/Copenhagen" }).format(new Date());
+const aktuelMaaned = new Date(iDag.slice(0, 7) + "-01T00:00:00Z");
+let maaned = aktuelMaaned;
+let senesteForespoergsel = 0;
 
-function visKalender() {
-  const vistMaaned = new Date(startDato.getFullYear(), startDato.getMonth() + maanedsForskydning, 1);
-  const aar = vistMaaned.getFullYear();
-  const maaned = vistMaaned.getMonth(); // Januar er 0 i JavaScript.
-  const foersteDato = new Date(aar, maaned, 1);
-  const antalDage = new Date(aar, maaned + 1, 0).getDate();
-  const maanedsNummer = String(maaned + 1).padStart(2, "0");
-  const maanedsNoegle = aar + "-" + maanedsNummer;
-  const datoerIMaaneden = koncertdage[maanedsNoegle] || [];
+const maanedsformat = new Intl.DateTimeFormat("da-DK", {
+  month: "long", year: "numeric", timeZone: "UTC"
+});
+const datoformat = new Intl.DateTimeFormat("da-DK", {
+  day: "numeric", month: "long", year: "numeric", timeZone: "UTC"
+});
 
-  let tommeFelter = foersteDato.getDay() - 1;
-  if (tommeFelter === -1) {
-    tommeFelter = 6; // Søndag står i sidste kolonne.
+function flytMaaned(dato, antal) {
+  return new Date(Date.UTC(dato.getUTCFullYear(), dato.getUTCMonth() + antal, 1));
+}
+
+function visDato(dato, koncerter, harMenu, menuTilgaengelig) {
+  const overskrift = document.createElement("h3");
+  overskrift.textContent = datoformat.format(new Date(dato + "T00:00:00Z"));
+  const menuStatus = document.createElement("p");
+  menuStatus.textContent = harMenu ? "Bekræftet koncertmenu hos Kinzo." :
+    menuTilgaengelig ? "Ingen bekræftet koncertmenu hos Kinzo på denne dato." :
+    "Kinzos koncertmenudatoer kunne ikke hentes.";
+  valg.replaceChildren(overskrift, menuStatus);
+
+  if (koncerter.length) {
+    const liste = document.createElement("ul");
+    for (const koncert of koncerter) {
+      const punkt = document.createElement("li");
+      punkt.textContent = koncert.name +
+        (koncert.concert_time ? " kl. " + koncert.concert_time.slice(0, 5) : "");
+      liste.append(punkt);
+    }
+    overskrift.after(liste);
   }
+}
 
-  const maanedsnavn = foersteDato.toLocaleDateString("da-DK", {
-    month: "long",
-    year: "numeric"
-  });
-  kalenderMaaned.textContent = maanedsnavn.charAt(0).toUpperCase() + maanedsnavn.slice(1);
-  forrigeMaaned.setAttribute("aria-disabled", String(maanedsForskydning === 0));
-  naesteMaaned.setAttribute("aria-disabled", String(maanedsForskydning === antalMaaneder - 1));
-
-  // Reservér plads til seks uger, så kalenderen altid har samme højde.
-  const antalFelter = 6 * 7;
-  kalenderKrop.replaceChildren();
+function visKalender(koncerter = [], menudatoer = [], menuTilgaengelig = false) {
+  const start = maaned.toISOString().slice(0, 7);
+  const tommeFelter = (maaned.getUTCDay() + 6) % 7;
+  const sidsteDag = new Date(flytMaaned(maaned, 1).getTime() - 86400000).getUTCDate();
+  const felter = Math.ceil((tommeFelter + sidsteDag) / 7) * 7;
+  kalender.querySelector("#kalender-maaned").textContent = maanedsformat.format(maaned);
+  kalender.tBodies[0].replaceChildren();
   let uge;
-  let valgtDatoKnap;
+  let valgtKnap;
 
-  for (let felt = 0; felt < antalFelter; felt++) {
-    if (felt % 7 === 0) {
-      uge = kalenderKrop.insertRow();
-    }
-
+  for (let felt = 0; felt < felter; felt++) {
+    if (felt % 7 === 0) uge = kalender.tBodies[0].insertRow();
     const celle = uge.insertCell();
-    const dato = felt - tommeFelter + 1;
+    const dag = felt - tommeFelter + 1;
+    if (dag < 1 || dag > sidsteDag) continue;
 
-    if (dato < 1 || dato > antalDage) {
-      continue;
-    }
+    const dato = start + "-" + String(dag).padStart(2, "0");
+    const dagensKoncerter = koncerter.filter(koncert => koncert.concert_date === dato);
+    const harMenu = menudatoer.some(menu => menu.concert_date === dato);
+    celle.textContent = dag;
+    if (!dagensKoncerter.length && !harMenu) continue;
 
-    const datoKnap = document.createElement("button");
-    const datoTekst = dato + ". " + maanedsnavn;
-    const harKoncertmenu = datoerIMaaneden.includes(dato);
+    const knap = document.createElement("button");
+    knap.type = "button";
+    knap.className = "kalender-dato";
+    knap.textContent = dag;
+    knap.setAttribute("aria-pressed", "false");
+    const etiketter = [dagensKoncerter.length ? "Koncert" : "", harMenu ? "Menu" : ""].filter(Boolean);
+    knap.setAttribute("aria-label", [datoformat.format(new Date(dato + "T00:00:00Z")), ...etiketter].join(", "));
+    const etiket = document.createElement("small");
+    etiket.textContent = etiketter.join(" · ");
+    knap.append(etiket);
+    celle.classList.add("marked-day");
+    celle.classList.toggle("menu-day", harMenu);
+    celle.replaceChildren(knap);
 
-    datoKnap.type = "button";
-    datoKnap.classList.add("kalender-dato");
-    datoKnap.textContent = dato;
-    datoKnap.setAttribute("aria-label", datoTekst);
-    datoKnap.setAttribute("aria-pressed", "false");
-
-    if (harKoncertmenu) {
-      celle.classList.add("marked-day");
-      datoKnap.setAttribute("aria-label", datoTekst + ", koncertmenu i eksemplet");
-      const etiket = document.createElement("small");
-      etiket.textContent = "Menu";
-      datoKnap.append(etiket);
-    }
-
-    datoKnap.addEventListener("click", () => {
-      if (valgtDatoKnap) {
-        valgtDatoKnap.setAttribute("aria-pressed", "false");
-      }
-
-      valgtDatoKnap = datoKnap;
-      datoKnap.setAttribute("aria-pressed", "true");
-
-      if (harKoncertmenu) {
-        kalenderStatus.textContent = "Koncertmenu den " + datoTekst + " i prototypens eksempel.";
-      } else {
-        kalenderStatus.textContent = "Ingen koncertmenu markeret den " + datoTekst + " i prototypens eksempel.";
-      }
+    knap.addEventListener("click", () => {
+      valgtKnap?.setAttribute("aria-pressed", "false");
+      valgtKnap = knap;
+      knap.setAttribute("aria-pressed", "true");
+      visDato(dato, dagensKoncerter, harMenu, menuTilgaengelig);
     });
-
-    celle.append(datoKnap);
   }
-
-  kalenderStatus.textContent = "Vælg en dato for at se, om den er markeret med koncertmenu.";
 }
 
-function skiftMaaned(retning) {
-  const nyForskydning = maanedsForskydning + retning;
-  if (nyForskydning < 0 || nyForskydning >= antalMaaneder) return;
-
-  maanedsForskydning = nyForskydning;
+async function hentMaaned() {
+  const forespoergsel = ++senesteForespoergsel;
+  const start = maaned.toISOString().slice(0, 10);
+  const slut = flytMaaned(maaned, 1).toISOString().slice(0, 10);
+  const interval = "(concert_date.gte." + (start < iDag ? iDag : start) + ",concert_date.lt." + slut + ")";
+  forrige.setAttribute("aria-disabled", String(maaned.getTime() === aktuelMaaned.getTime()));
+  valg.replaceChildren();
   visKalender();
+  kalender.setAttribute("aria-busy", "true");
+  kalenderStatus.textContent = "Henter " + maanedsformat.format(maaned) + " …";
+
+  const [koncerter, menuer] = await Promise.allSettled([
+    fetchRows({
+      ...connection,
+      table: "royal_arena_concerts",
+      select: "concert_date,concert_time,name",
+      params: { and: interval, order: "concert_date,concert_time,name" }
+    }),
+    fetchRows({
+      ...connection,
+      table: "concert_dates",
+      select: "concert_date",
+      params: { and: interval, menu_id: "eq.koncertmenu", is_example: "eq.false" }
+    })
+  ]);
+
+  if (forespoergsel !== senesteForespoergsel) return;
+  const koncertdata = koncerter.status === "fulfilled" ? koncerter.value : [];
+  const menudata = menuer.status === "fulfilled" ? menuer.value : [];
+  visKalender(koncertdata, menudata, menuer.status === "fulfilled");
+  kalender.setAttribute("aria-busy", "false");
+
+  const beskeder = [];
+  if (koncerter.status === "rejected") beskeder.push("Koncertdatoer kunne ikke hentes.");
+  if (menuer.status === "rejected") beskeder.push("Koncertmenudatoer kunne ikke hentes.");
+  if (koncertdata.length || menudata.length) beskeder.push("Vælg en markeret dato.");
+  if (!beskeder.length) beskeder.push("Der er ingen koncerter eller bekræftede menudage registreret her i denne måned.");
+  kalenderStatus.textContent = maanedsformat.format(maaned) + ". " + beskeder.join(" ");
 }
 
-forrigeMaaned.addEventListener("click", () => skiftMaaned(-1));
-naesteMaaned.addEventListener("click", () => skiftMaaned(1));
+forrige.addEventListener("click", () => {
+  if (maaned > aktuelMaaned) {
+    maaned = flytMaaned(maaned, -1);
+    hentMaaned();
+  }
+});
+naeste.addEventListener("click", () => {
+  maaned = flytMaaned(maaned, 1);
+  hentMaaned();
+});
 
-visKalender();
+hentMaaned();
