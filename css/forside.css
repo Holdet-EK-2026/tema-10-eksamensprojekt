@@ -425,12 +425,37 @@ main h2 {
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .home-hero__video {
-    display: none;
-  }
+/* Den lille knap styrer kun den dekorative video. */
+.home-hero__playback {
+  position: absolute;
+  inset-block-start: var(--space-4);
+  inset-inline-end: var(--page-gutter);
+  display: grid;
+  place-items: center;
+  inline-size: 2.75rem;
+  block-size: 2.75rem;
+  border: 1px solid var(--color-gold);
+  border-radius: 50%;
+  background: var(--color-green);
+  color: var(--color-cream);
+  cursor: pointer;
+}
 
-  .home-hero {
-    background: var(--color-green) url("../assets/images/kinzo/morter-og-raavarer.webp") center / cover;
-  }
+.home-hero__playback::before {
+  content: "";
+  margin-inline-start: 0.125rem;
+  border-block: 0.4rem solid transparent;
+  border-inline-start: 0.65rem solid currentColor;
+}
+
+.home-hero__playback[data-playing]::before {
+  inline-size: 0.6rem;
+  block-size: 0.8rem;
+  margin: 0;
+  border: 0;
+  border-inline: 0.18rem solid currentColor;
+}
+
+.home-hero__playback:focus-visible {
+  outline-color: var(--color-cream);
 }

@@ -8,6 +8,7 @@ const connection = {
 const kalender = document.querySelector("#kalender");
 const kalenderStatus = document.querySelector("#kalender-status");
 const valg = document.querySelector("#kalender-valg");
+const booking = document.querySelector(".kalender-booking");
 const forrige = document.querySelector("#forrige-maaned");
 const naeste = document.querySelector("#naeste-maaned");
 
@@ -35,6 +36,7 @@ function visDato(dato, koncerter, harMenu, menuTilgaengelig) {
     menuTilgaengelig ? "Ingen bekræftet koncertmenu hos Kinzo på denne dato." :
     "Kinzos koncertmenudatoer kunne ikke hentes.";
   valg.replaceChildren(overskrift, menuStatus);
+  booking.textContent = harMenu ? "Book bord til koncertmenu" : "Book almindeligt bord";
 
   if (koncerter.length) {
     const liste = document.createElement("ul");
@@ -100,6 +102,7 @@ async function hentMaaned() {
   const interval = "(concert_date.gte." + (start < iDag ? iDag : start) + ",concert_date.lt." + slut + ")";
   forrige.setAttribute("aria-disabled", String(maaned.getTime() === aktuelMaaned.getTime()));
   valg.replaceChildren();
+  booking.textContent = "Book almindeligt bord";
   visKalender();
   kalender.setAttribute("aria-busy", "true");
   kalenderStatus.textContent = "Henter " + maanedsformat.format(maaned) + " …";
