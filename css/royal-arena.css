@@ -67,7 +67,7 @@ a {
   color: inherit;
 }
 
-button,
+main button,
 .kalender-booking {
   min-height: 44px;
   padding: 0.5rem 1rem;
@@ -91,80 +91,33 @@ summary:focus-visible {
   outline-offset: 3px;
 }
 
-/* Topbar og burgermenu */
-.topbar,
+/* Fælles navigation med samme bredde og højde som cocktailkortet. */
+.site-header {
+  --woven-height: 1.125rem;
+  --header-row: 4.5rem;
+  font-size: var(--text-body);
+  line-height: var(--line-height-body);
+}
+
+.site-header__inner {
+  inline-size: min(calc(100% - 3rem), 86rem);
+}
+
+@media (min-width: 48rem) {
+  .site-header {
+    --woven-height: 1.375rem;
+    --header-row: 4.875rem;
+  }
+}
+
 .footer {
   background: var(--arena-groen) url("../assets/ornaments/vaevet-kant-mobil.svg") repeat-x;
   background-size: auto 1rem;
   color: var(--arena-creme);
 }
 
-.topbar {
-  padding: 1.25rem var(--arena-sideafstand) 0.5rem;
-}
-
-.topbar-indhold {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.75rem;
-  max-width: 80rem;
-  margin: 0 auto;
-}
-
-.topbar-indhold > img,
 .footer-top > img {
   width: 8rem;
-}
-
-#menu-knap {
-  margin-left: auto;
-  padding: 0;
-  border: 0;
-  border-radius: 0;
-  background: transparent;
-  cursor: pointer;
-}
-
-#hovedmenu {
-  width: 100%;
-}
-
-/* Mobil: Skjul menu og knapper, når burgermenuen er lukket. */
-.menu-klar #hovedmenu,
-.menu-klar .topbar-knapper {
-  display: none;
-}
-
-.menu-klar #hovedmenu.menu-aaben {
-  display: block;
-}
-
-.topbar-knapper,
-.menu-klar .menu-aaben + .topbar-knapper {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-}
-
-#hovedmenu ul {
-  display: flex;
-  flex-direction: column;
-  gap: 0.5rem;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-#hovedmenu a {
-  display: block;
-  padding: 0.5rem 0;
-  text-decoration: none;
-}
-
-#hovedmenu a:hover,
-#hovedmenu a[aria-current="page"] {
-  text-decoration: underline;
 }
 
 /* Hero */
@@ -515,32 +468,8 @@ summary:focus-visible {
     font-size: 1.875rem;
   }
 
-  .topbar,
   .footer {
     background-image: url("../assets/ornaments/vaevet-kant-desktop.svg");
-  }
-
-  #menu-knap {
-    display: none;
-  }
-
-  .menu-klar #hovedmenu {
-    display: block;
-  }
-
-  .menu-klar .topbar-knapper {
-    display: flex;
-  }
-
-  #hovedmenu {
-    width: auto;
-    margin-left: auto;
-  }
-
-  #hovedmenu ul {
-    flex-direction: row;
-    flex-wrap: wrap;
-    gap: 0.5rem 1.25rem;
   }
 
   .hero {

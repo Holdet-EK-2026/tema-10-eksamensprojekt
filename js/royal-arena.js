@@ -87,15 +87,3 @@ function visKalender() {
 }
 
 visKalender();
-
-// Burgermenu
-const menuKnap = document.querySelector("#menu-knap");
-const hovedmenu = document.querySelector("#hovedmenu");
-
-document.body.classList.add("menu-klar");
-menuKnap.hidden = false;
-
-menuKnap.addEventListener("click", () => {
-  const menuErAaben = hovedmenu.classList.toggle("menu-aaben");
-  menuKnap.setAttribute("aria-expanded", String(menuErAaben));
-});
