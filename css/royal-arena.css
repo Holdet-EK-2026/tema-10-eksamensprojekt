@@ -236,6 +236,30 @@ summary:focus-visible {
   text-decoration: underline;
 }
 
+.kalender-navigation {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.kalender-navigation button[aria-disabled="true"] {
+  opacity: 0.65;
+  cursor: default;
+}
+
+#kalender td.menu-day {
+  box-shadow: inset 0 0 0 2px var(--arena-guld);
+}
+
+#kalender small {
+  overflow-wrap: normal;
+}
+
+#kalender-valg:empty {
+  display: none;
+}
+
 #kalender,
 #kalender caption {
   background: var(--arena-creme);

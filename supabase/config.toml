@@ -1,0 +1,3 @@
+[functions.sync-royal-arena]
+# The function authenticates Cron with its own server-side secret.
+verify_jwt = false

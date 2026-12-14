@@ -8,7 +8,7 @@
     <link rel="stylesheet" href="css/components.css" />
     <link rel="stylesheet" href="css/royal-arena.css" />
     <script type="module" src="js/navigation.js"></script>
-    <script src="js/royal-arena.js" defer></script>
+    <script type="module" src="js/royal-arena.js"></script>
 
     <title>Royal arena</title>
   </head>
@@ -96,7 +96,11 @@
 
       <section id="koncertdage" aria-labelledby="koncertdage-titel">
         <div class="kalender-ramme">
-          <h2 id="koncertdage-titel">Dage med koncertmenu</h2>
+          <h2 id="koncertdage-titel">Koncerter og koncertmenu</h2>
+          <div class="kalender-navigation">
+            <button type="button" id="kalender-forrige" aria-controls="kalender">Forrige måned</button>
+            <button type="button" id="kalender-naeste" aria-controls="kalender">Næste måned</button>
+          </div>
 
           <table id="kalender" aria-describedby="kalender-status">
             <caption>
@@ -115,7 +119,8 @@
             </thead>
             <tbody></tbody>
           </table>
-          <p id="kalender-status" aria-live="polite"></p>
+          <p id="kalender-status" role="status"></p>
+          <div id="kalender-valg" aria-live="polite"></div>
           <a class="kalender-booking" href="https://booking.quickorder.io/book/2edd38b5-d82d-4437-96b6-31bb56a96d02">Book bord</a>
         </div>
       </section>
