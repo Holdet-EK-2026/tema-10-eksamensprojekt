@@ -1,0 +1,661 @@
+/* Farver fra Kinzo-prototypen */
+:root {
+  --arena-groen: #203d32;
+  --arena-creme: #f5ebdd;
+  --arena-papir: #fcf7ee;
+  --arena-guld: #c49a4a;
+  --arena-chili: #8f302c;
+  --arena-hvid: #fff;
+  --arena-sideafstand: clamp(1rem, 3vw, 2rem);
+}
+
+@font-face {
+  font-family: Sarabun;
+  src: url("../assets/fonts/sarabun-400.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Chonburi;
+  src: url("../assets/fonts/chonburi-400.woff2") format("woff2");
+  font-display: swap;
+}
+
+/* Grundstil for hele siden */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--arena-creme);
+  color: var(--arena-groen);
+  font-family: Sarabun, Arial, sans-serif;
+  font-size: 0.9375rem;
+  line-height: 1.45;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  font-family: Chonburi, Georgia, serif;
+  font-weight: normal;
+  line-height: 1.15;
+}
+
+.titel {
+  color: #8f302c;
+}
+
+h2 {
+  font-size: 1.5rem;
+}
+
+p,
+figure {
+  margin: 0;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+}
+
+button,
+.kalender-booking {
+  min-height: 44px;
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--arena-guld);
+  border-radius: 2rem;
+  background: var(--arena-guld);
+  color: var(--arena-groen);
+  font: inherit;
+}
+
+.til-toppen {
+  background: var(--arena-groen);
+  border-color: var(--arena-groen);
+  color: var(--arena-creme);
+}
+
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+/* Topbar og burgermenu */
+.topbar,
+.footer {
+  background: var(--arena-groen) url("../assets/ornaments/vaevet-kant-mobil.svg") repeat-x;
+  background-size: auto 1rem;
+  color: var(--arena-creme);
+}
+
+.topbar {
+  padding: 1.25rem var(--arena-sideafstand) 0.5rem;
+}
+
+.topbar-indhold {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  max-width: 80rem;
+  margin: 0 auto;
+}
+
+.topbar-indhold > img,
+.footer-top > img {
+  width: 8rem;
+}
+
+#menu-knap {
+  margin-left: auto;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+#hovedmenu {
+  width: 100%;
+}
+
+/* Mobil: Skjul menu og knapper, når burgermenuen er lukket. */
+.menu-klar #hovedmenu,
+.menu-klar .topbar-knapper {
+  display: none;
+}
+
+.menu-klar #hovedmenu.menu-aaben {
+  display: block;
+}
+
+.topbar-knapper,
+.menu-klar .menu-aaben + .topbar-knapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+#hovedmenu ul {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+#hovedmenu a {
+  display: block;
+  padding: 0.5rem 0;
+  text-decoration: none;
+}
+
+#hovedmenu a:hover,
+#hovedmenu a[aria-current="page"] {
+  text-decoration: underline;
+}
+
+/* Hero */
+.hero {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-height: 22rem;
+  padding: 1.5rem var(--arena-sideafstand) 2rem;
+  background: #101d17;
+  color: var(--arena-creme);
+  text-align: left;
+}
+
+/* Fotoet ligger bag overskrift og tekst. */
+.hero figure {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+}
+
+.hero figure img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero figure::after {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(transparent 25%, #101d17 100%);
+  content: "";
+}
+
+.hero-indhold {
+  width: 100%;
+  max-width: 80rem;
+  margin: 0 auto;
+}
+
+.hero h1 {
+  margin-bottom: 0.75rem;
+  font-size: 2rem;
+}
+
+.hero p {
+  max-width: 32ch;
+}
+
+/* Koncertmenu */
+.koncertmenu,
+.praktisk-info {
+  width: calc(100% - 2 * var(--arena-sideafstand));
+  max-width: 70rem;
+  margin: 1rem auto;
+  text-align: left;
+}
+
+.koncertmenu {
+  display: grid;
+  gap: 0.75rem;
+  padding: 0.75rem;
+  border: 1px solid var(--arena-guld);
+  border-radius: 1.25rem;
+}
+
+.koncertmenu img {
+  width: 100%;
+  max-height: 24rem;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 0.75rem;
+}
+
+.koncertmenu h3 {
+  margin-top: 1rem;
+  font-size: 1.125rem;
+}
+
+.koncertmenu-pris {
+  color: var(--arena-guld);
+}
+
+.koncertmenu p {
+  margin-top: 0.25rem;
+}
+
+/* Kalender */
+#koncertdage {
+  padding: 1.5rem var(--arena-sideafstand);
+  background: var(--arena-groen);
+  color: var(--arena-creme);
+  text-align: left;
+}
+
+.kalender-ramme {
+  display: grid;
+  gap: 0.75rem;
+  max-width: 70rem;
+  margin: 0 auto;
+  padding: clamp(0.5rem, 2.5vw, 1.25rem);
+  border: 2px solid var(--arena-guld);
+  border-radius: 0.5rem;
+}
+
+.kalender-booking {
+  display: inline-flex;
+  align-items: center;
+  justify-self: start;
+  text-decoration: none;
+}
+
+.kalender-booking:hover {
+  text-decoration: underline;
+}
+
+#kalender,
+#kalender caption {
+  background: var(--arena-creme);
+  color: var(--arena-groen);
+}
+
+#kalender {
+  width: 100%;
+  border-spacing: 0.25rem;
+  border-radius: 0 0 0.5rem 0.5rem;
+  table-layout: fixed;
+  text-align: center;
+}
+
+#kalender caption {
+  padding: 0.5rem;
+  border-radius: 0.5rem 0.5rem 0 0;
+  font-weight: bold;
+  text-align: left;
+}
+
+#kalender th,
+#kalender td {
+  height: 2rem;
+  padding: 0.2rem 0;
+  border-radius: 0.25rem;
+}
+
+#kalender td:not(:empty) {
+  background: var(--arena-papir);
+}
+
+#kalender td.marked-day {
+  background: var(--arena-chili);
+  color: var(--arena-hvid);
+}
+
+.kalender-dato {
+  display: block;
+  width: 100%;
+  min-height: 2rem;
+  padding: 0.15rem 0;
+  border: 0;
+  border-radius: 0.25rem;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+
+/* Pulsen vises på hover, og et klik ændrer ikke farven. */
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .kalender-dato:hover {
+    animation: dato-puls 0.4s ease;
+  }
+}
+
+@keyframes dato-puls {
+  50% {
+    transform: scale(1.08);
+  }
+}
+
+.kalender-dato:focus-visible {
+  outline: 2px solid var(--arena-groen);
+  outline-offset: -2px;
+}
+
+.marked-day .kalender-dato:focus-visible {
+  outline-color: var(--arena-guld);
+}
+
+#kalender small {
+  display: block;
+  font-size: 0.625rem;
+}
+
+/* Godt at vide og knapper nederst */
+.side-knapper {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0 var(--arena-sideafstand) 1rem;
+}
+
+.praktisk-info {
+  display: grid;
+  gap: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--arena-guld);
+}
+
+.praktisk-info h2 {
+  margin-bottom: 0.5rem;
+}
+
+.praktiske-spoergsmaal details {
+  border-top: 1px solid var(--arena-guld);
+}
+
+.praktiske-spoergsmaal summary {
+  min-height: 44px;
+  padding: 0.75rem 0;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.praktiske-spoergsmaal p {
+  margin: 0 0 0.75rem;
+}
+
+/* Footer og kort */
+.footer {
+  padding: 1.5rem var(--arena-sideafstand) 1.25rem;
+  background-position: bottom;
+}
+
+.footer-indhold {
+  display: grid;
+  align-items: start;
+  gap: 1.5rem;
+  max-width: 80rem;
+  margin: 0 auto;
+}
+
+.footer-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.footer-titel {
+  margin: 0.75rem 0 1rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--arena-guld);
+  font-size: 1.75rem;
+}
+
+.footer-oplysninger {
+  display: grid;
+  gap: 1rem;
+}
+
+.footer-oplysninger h2 {
+  margin-bottom: 0.25rem;
+  color: var(--arena-guld);
+  font-family: inherit;
+  font-size: 0.75em;
+  font-weight: bold;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.footer-oplysninger h2:not(:first-child) {
+  margin-top: 1rem;
+}
+
+.footer-takeaway {
+  display: block;
+  width: 90%;
+  margin-top: 1.5rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--arena-guld);
+}
+
+.footer address {
+  font-style: normal;
+}
+
+.aabningstider {
+  display: grid;
+  grid-template-columns: 8rem 1fr;
+  gap: 0 0.75rem;
+  margin: 0 0 0.5rem;
+}
+
+.aabningstider dd {
+  margin: 0;
+}
+
+.sociale-medier {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.sociale-medier a {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+}
+
+.sociale-medier img {
+  width: 1.875rem;
+  padding: 0.2rem;
+  border-radius: 50%;
+  background: var(--arena-guld);
+}
+
+.footer-kort {
+  width: 100%;
+  max-width: 19rem;
+}
+
+.footer-kort a {
+  display: block;
+  border-radius: 1rem;
+}
+
+.footer-kort img {
+  width: 100%;
+  aspect-ratio: 540 / 705;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 1.25rem;
+}
+
+.kort-billedtekst {
+  margin: 0.5rem 0.75rem 0;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--arena-guld);
+  font-size: 0.75em;
+}
+
+/* Desktop */
+@media (min-width: 56rem) {
+  h2 {
+    font-size: 1.875rem;
+  }
+
+  .topbar,
+  .footer {
+    background-image: url("../assets/ornaments/vaevet-kant-desktop.svg");
+  }
+
+  #menu-knap {
+    display: none;
+  }
+
+  .menu-klar #hovedmenu {
+    display: block;
+  }
+
+  .menu-klar .topbar-knapper {
+    display: flex;
+  }
+
+  #hovedmenu {
+    width: auto;
+    margin-left: auto;
+  }
+
+  #hovedmenu ul {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.25rem;
+  }
+
+  .hero {
+    justify-content: center;
+    min-height: min(42vw, 36rem);
+    padding: 2.5rem var(--arena-sideafstand);
+  }
+
+  .hero figure {
+    left: 20%;
+  }
+
+  .hero figure::after {
+    background: linear-gradient(to right, #101d17, transparent 80%);
+  }
+
+  .hero h1 {
+    color: var(--arena-guld);
+    font-size: clamp(2.5rem, 4vw, 3.5rem);
+  }
+
+  .koncertmenu {
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+    gap: 1.5rem;
+    padding: 1rem;
+    margin: 2rem auto;
+    text-align: center;
+  }
+
+  .koncertmenu img {
+    max-height: none;
+    aspect-ratio: 614 / 761;
+  }
+
+  .koncertmenu > div {
+    padding: 2rem 0;
+  }
+
+  .kalender-ramme {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    align-items: start;
+    padding: 1.25rem;
+  }
+
+  /* Tabellen står i højre kolonne ved siden af tekst og knapper. */
+  #kalender {
+    grid-column: 2;
+    grid-row: 1 / 4;
+  }
+
+  #kalender-status {
+    grid-row: 2;
+  }
+
+  .praktisk-info {
+    grid-template-columns: 2fr 3fr;
+    padding: 1rem 0 1.5rem;
+  }
+
+  .footer {
+    padding: clamp(2rem, 4.3vw, 4rem) 5.55% clamp(2rem, 4.8vw, 4.5rem);
+    background-size: auto clamp(1rem, 1.67vw, 1.5rem);
+  }
+
+  .footer-indhold {
+    grid-template-columns: 32% 1fr;
+    gap: 6%;
+  }
+
+  .footer-info {
+    font-size: clamp(0.75rem, 1.25vw, 1.0625rem);
+    line-height: 1.4;
+  }
+
+  .footer-top > img {
+    width: clamp(6.25rem, 10.6vw, 9.5rem);
+  }
+
+  .sociale-medier {
+    position: relative;
+    top: -2rem;
+  }
+
+  .sociale-medier img {
+    width: clamp(1.75rem, 3vw, 2.75rem);
+  }
+
+  .footer-titel {
+    margin: 0.5rem 0 1.5rem;
+    padding-bottom: 1rem;
+    font-size: clamp(2rem, 4vw, 3.625rem);
+  }
+
+  .footer-oplysninger {
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+  }
+
+  .footer-oplysninger h2:not(:first-child) {
+    margin-top: 1.5rem;
+  }
+
+  .aabningstider {
+    grid-template-columns: clamp(6rem, 10.6vw, 9.5rem) 1fr;
+  }
+
+  .footer-takeaway {
+    margin-top: 2.5rem;
+    padding-top: 1rem;
+  }
+
+  .footer-kort {
+    grid-column: 1;
+    grid-row: 1;
+    max-width: 25.25rem;
+  }
+}
