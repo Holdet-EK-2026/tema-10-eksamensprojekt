@@ -60,9 +60,18 @@ function renderCategory(category, items, showHeading) {
   return group;
 }
 
+function currentCategoryId() {
+  try {
+    return decodeURIComponent(location.hash.slice(1));
+  } catch {
+    return "";
+  }
+}
+
 function markCurrentCategory() {
+  const categoryId = currentCategoryId();
   nav.querySelectorAll("a").forEach((link) => {
-    if (link.hash === location.hash) {
+    if (link.hash.slice(1) === categoryId) {
       link.setAttribute("aria-current", "location");
     } else {
       link.removeAttribute("aria-current");
@@ -159,7 +168,7 @@ export async function loadCocktailMenu(getRows) {
     nav.hidden = false;
     jump.hidden = false;
     markCurrentCategory();
-    document.getElementById(location.hash.slice(1))?.scrollIntoView();
+    document.getElementById(currentCategoryId())?.scrollIntoView();
   } catch {
     setStatus("Cocktailkortet kunne ikke indlæses. Prøv at genindlæse siden.");
   }

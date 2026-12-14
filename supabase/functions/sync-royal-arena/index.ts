@@ -81,16 +81,28 @@ export function normalizeConcerts(events: TicketmasterEvent[], today: string) {
 async function upcomingConcerts(apiKey: string, venueId: string, today: string) {
   const events: TicketmasterEvent[] = [];
   let totalPages = 1;
+  let totalElements = 0;
   for (let page = 0; page < totalPages; page++) {
     const result = await discovery("events", apiKey, {
       venueId, countryCode: "DK", classificationName: "music", includeTest: "no",
       startDateTime: new Date(Date.parse(today + "T00:00:00Z") - 86400000).toISOString().replace(".000", ""),
       page: String(page), size: "100", sort: "date,asc"
     });
-    totalPages = result.page?.totalPages;
-    if (!Number.isInteger(totalPages) || totalPages < 0 || totalPages > 10 || result.page.number !== page) {
+    const metadata = result.page;
+    if (!metadata || !Number.isInteger(metadata.totalPages) || metadata.totalPages < 0 ||
+        metadata.totalPages > 10 || !Number.isInteger(metadata.totalElements) ||
+        metadata.totalElements < 0 || metadata.number !== page ||
+        metadata.totalPages !== Math.ceil(metadata.totalElements / 100)) {
       throw new Error("Incomplete Ticketmaster pagination");
     }
+
+    if (page === 0) {
+      totalPages = metadata.totalPages;
+      totalElements = metadata.totalElements;
+    } else if (metadata.totalPages !== totalPages || metadata.totalElements !== totalElements) {
+      throw new Error("Ticketmaster pagination changed during collection");
+    }
+
     const rows = result._embedded?.events;
     if (totalPages > 0 && (!Array.isArray(rows) || !rows.length)) {
       throw new Error("Ticketmaster response is missing event rows");
@@ -99,6 +111,13 @@ async function upcomingConcerts(apiKey: string, venueId: string, today: string) 
       throw new Error("Malformed Ticketmaster event");
     }
     events.push(...(rows ?? []));
+  }
+  if (events.length !== totalElements) {
+    throw new Error("Ticketmaster returned fewer or more events than expected");
+  }
+  const uniqueEventIds = new Set(events.map(event => event.id));
+  if (uniqueEventIds.size !== totalElements) {
+    throw new Error("Ticketmaster returned duplicate event IDs during pagination");
   }
   return normalizeConcerts(events, today);
 }
