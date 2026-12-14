@@ -7,7 +7,8 @@
 
 .site-header.woven-border::after {
   order: -1;
-  background-size: 122% 100%;
+  background-size: auto 100%;
+  background-repeat: repeat-x;
 }
 
 .site-header__inner,
