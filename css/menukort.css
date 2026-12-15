@@ -254,9 +254,10 @@
     background: url("../assets/images/kinzo/menukort-illustration-4.webp") center / contain no-repeat;
   }
 
-  #tilbehoer h3 {
-    padding-right: 2rem;
-    background: url("../assets/images/kinzo/menukort-illustration-2.webp") right center / 1.6875rem auto no-repeat;
+  #tilbehoer[open] h3 {
+    justify-self: start;
+    padding-bottom: 2rem;
+    background: url("../assets/images/kinzo/menukort-illustration-2.webp") center bottom / 1.6875rem auto no-repeat;
   }
 
   #desserter[open]::after {
