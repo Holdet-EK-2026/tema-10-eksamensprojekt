@@ -1,7 +1,4 @@
-.arena {
-  --arena-sideafstand: var(--page-gutter);
-}
-
+/* Genereret fra styles/royal-arena.css.in med node styles/build.mjs */
 .arena .hero {
   position: relative;
   isolation: isolate;
@@ -9,9 +6,9 @@
   flex-direction: column;
   justify-content: flex-end;
   min-height: 22rem;
-  padding: 1.5rem var(--arena-sideafstand) 2rem;
+  padding: 1.5rem clamp(1.5rem, 5.55vw, 5rem) 2rem;
   background: #101d17;
-  color: var(--color-cream);
+  color: #f5ebdd;
   text-align: left;
 }
 
@@ -54,7 +51,7 @@
 /* Koncertmenu */
 .koncertmenu,
 .praktisk-info {
-  width: calc(100% - 2 * var(--arena-sideafstand));
+  width: calc(100% - 2 * clamp(1.5rem, 5.55vw, 5rem));
   max-width: 70rem;
   margin: 1rem auto;
   text-align: left;
@@ -64,7 +61,7 @@
   display: grid;
   gap: 0.75rem;
   padding: 0.75rem;
-  border: 1px solid var(--color-gold);
+  border: 1px solid #c49a4a;
   border-radius: 1.25rem;
 }
 
@@ -87,9 +84,9 @@
 
 /* Kalender */
 #koncertdage {
-  padding: 1.5rem var(--arena-sideafstand);
-  background: var(--color-green);
-  color: var(--color-cream);
+  padding: 1.5rem clamp(1.5rem, 5.55vw, 5rem);
+  background: #203d32;
+  color: #f5ebdd;
   text-align: left;
 }
 
@@ -99,7 +96,7 @@
   max-width: 70rem;
   margin: 0 auto;
   padding: clamp(0.5rem, 2.5vw, 1.25rem);
-  border: 2px solid var(--color-gold);
+  border: 2px solid #c49a4a;
   border-radius: 1.25rem;
 }
 
@@ -109,8 +106,8 @@
 
 #kalender,
 #kalender caption {
-  background: var(--color-cream);
-  color: var(--color-green);
+  background: #f5ebdd;
+  color: #203d32;
 }
 
 #kalender {
@@ -136,7 +133,7 @@
 }
 
 #kalender-maaned {
-  font: clamp(1.125rem, 0.9rem + 1vw, 1.75rem) var(--font-heading);
+  font: clamp(1.125rem, 0.9rem + 1vw, 1.75rem) "Chonburi", Georgia, serif;
 }
 
 .kalender-pile {
@@ -145,14 +142,14 @@
 }
 
 .kalender-pile button {
-  width: var(--target-size);
-  height: var(--target-size);
+  width: 2.75rem;
+  height: 2.75rem;
   padding: 0;
   border: 1px solid currentColor;
   border-radius: 50%;
   background: transparent;
   color: inherit;
-  font: 1.5rem/1 var(--font-body);
+  font: 1.5rem/1 "Sarabun", Arial, sans-serif;
   cursor: pointer;
 }
 
@@ -162,8 +159,8 @@
 }
 
 .kalender-pile button:not([aria-disabled="true"]):hover {
-  background: var(--color-green);
-  color: var(--color-cream);
+  background: #203d32;
+  color: #f5ebdd;
 }
 
 #kalender th,
@@ -179,16 +176,16 @@
 }
 
 #kalender td:not(:empty) {
-  background: var(--color-paper);
+  background: #fcf7ee;
 }
 
 #kalender td.marked-day {
-  background: var(--color-chili);
+  background: #8f302c;
   color: #fff;
 }
 
 #kalender td.menu-day {
-  box-shadow: inset 0 0 0 2px var(--color-gold);
+  box-shadow: inset 0 0 0 2px #c49a4a;
 }
 
 #kalender-valg:empty {
@@ -222,12 +219,12 @@
 }
 
 .kalender-dato:focus-visible {
-  outline: 2px solid var(--color-green);
+  outline: 2px solid #203d32;
   outline-offset: -2px;
 }
 
 .marked-day .kalender-dato:focus-visible {
-  outline-color: var(--color-gold);
+  outline-color: #c49a4a;
 }
 
 #kalender small {
@@ -237,14 +234,14 @@
 
 /* Godt at vide og knapper nederst */
 .side-knapper {
-  padding: 0 var(--arena-sideafstand) 1rem;
+  padding: 0 clamp(1.5rem, 5.55vw, 5rem) 1rem;
 }
 
 .praktisk-info {
   display: grid;
   gap: 1rem;
   padding-bottom: 1rem;
-  border-bottom: 1px solid var(--color-gold);
+  border-bottom: 1px solid #c49a4a;
 }
 
 .praktisk-info h2 {
@@ -252,7 +249,7 @@
 }
 
 .praktiske-spoergsmaal details {
-  border-top: 1px solid var(--color-gold);
+  border-top: 1px solid #c49a4a;
 }
 
 .praktiske-spoergsmaal summary {
@@ -270,7 +267,7 @@
   .arena .hero {
     justify-content: center;
     min-height: min(42vw, 37.5rem);
-    padding: 2.5rem var(--arena-sideafstand);
+    padding: 2.5rem clamp(1.5rem, 5.55vw, 5rem);
   }
 
   .arena .hero figure {
@@ -282,7 +279,7 @@
   }
 
   .arena .hero h1 {
-    color: var(--color-gold);
+    color: #c49a4a;
     font-size: clamp(2.5rem, 4vw, 3.5rem);
   }
 
@@ -343,20 +340,20 @@
 }
 
 .arena-kicker {
-  font-size: var(--text-small);
+  font-size: 0.875rem;
   font-weight: 600;
   text-transform: uppercase;
 }
 
 .koncertmenu .arena-menu-label {
-  color: var(--color-chili);
-  font-family: var(--font-heading);
+  color: #8f302c;
+  font-family: "Chonburi", Georgia, serif;
 }
 
 .koncertmenu .koncertmenu-pris {
   margin-top: 1rem;
   color: #8a6122;
-  font: 1.75rem var(--font-heading);
+  font: 1.75rem "Chonburi", Georgia, serif;
 }
 
 .kalender-ramme > div > p {
@@ -383,11 +380,11 @@
 
 @media (min-width: 56rem) {
   .arena .hero h1 {
-    color: var(--color-cream);
+    color: #f5ebdd;
   }
 
   .arena .hero h1 span {
-    color: var(--color-gold);
+    color: #c49a4a;
     font-size: 1.55em;
   }
 
@@ -398,7 +395,7 @@
   .koncertmenu,
   .praktisk-info,
   .kalender-ramme {
-    max-width: var(--content-width);
+    max-width: 80rem;
   }
 
   .koncertmenu figure {

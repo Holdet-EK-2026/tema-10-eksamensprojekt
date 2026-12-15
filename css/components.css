@@ -1,22 +1,17 @@
+/* Genereret fra styles/components.css.in med node styles/build.mjs */
 /* Knapper og kompakte ikonhandlinger */
 .button {
-  --button-background: var(--color-chili);
-  --button-color: var(--color-cream);
-  --button-border: var(--color-green);
-  --button-hover-background: var(--color-gold);
-  --button-hover-color: var(--color-green);
-
   display: inline-flex;
   align-items: center;
   justify-content: center;
   min-block-size: 3.5rem;
   max-inline-size: 100%;
-  gap: var(--space-2);
-  padding: var(--space-2) var(--space-5);
-  border: 1px solid var(--button-border);
-  border-radius: var(--radius-pill);
-  background: var(--button-background);
-  color: var(--button-color);
+  gap: 0.5rem;
+  padding: 0.5rem 1.25rem;
+  border: 1px solid #203d32;
+  border-radius: 100vw;
+  background: #8f302c;
+  color: #f5ebdd;
   font-weight: 600;
   line-height: 1.25;
   text-align: center;
@@ -25,29 +20,27 @@
 
 .button--gold,
 .button-gold {
-  --button-background: var(--color-gold);
-  --button-color: var(--color-green);
-  --button-hover-background: var(--color-cream);
+  background: #c49a4a;
+  color: #203d32;
 }
 
 .button--green,
 .button-green {
-  --button-background: var(--color-green);
-  --button-color: var(--color-cream);
+  background: #203d32;
+  color: #f5ebdd;
 }
 
 .button--outline,
 .button-outline {
-  --button-background: transparent;
-  --button-color: currentColor;
-  --button-border: currentColor;
-  --button-hover-background: var(--color-cream);
+  background: transparent;
+  color: currentColor;
+  border-color: currentColor;
 }
 
 .button--compact {
-  min-block-size: var(--target-size);
-  border-radius: var(--radius-close);
-  padding-inline: var(--space-3);
+  min-block-size: 2.75rem;
+  border-radius: 0.75rem;
+  padding-inline: 0.75rem;
 }
 
 .button:active:not(:disabled) {
@@ -62,7 +55,7 @@
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: var(--space-3);
+  gap: 0.75rem;
 }
 
 .page-action-buttons {
@@ -71,19 +64,19 @@
 
 .page-action-buttons > .button {
   min-inline-size: 7rem;
-  border-radius: var(--radius-pill);
+  border-radius: 100vw;
 }
 
 .icon-button {
   display: inline-grid;
   place-items: center;
-  inline-size: var(--target-size);
-  block-size: var(--target-size);
+  inline-size: 2.75rem;
+  block-size: 2.75rem;
   padding: 0;
-  border: 1px solid var(--color-green);
+  border: 1px solid #203d32;
   border-radius: 50%;
-  background: var(--color-gold);
-  color: var(--color-green);
+  background: #c49a4a;
+  color: #203d32;
 }
 
 .icon-button img {
@@ -106,58 +99,58 @@
 .card-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
-  gap: var(--space-6);
+  gap: 1.5rem;
 }
 
 .card {
   display: grid;
   align-content: start;
   min-inline-size: 0;
-  border: 1px solid var(--color-gold);
-  border-radius: var(--radius-card);
-  background: var(--color-paper);
-  color: var(--color-green);
+  border: 1px solid #c49a4a;
+  border-radius: 1.875rem;
+  background: #fcf7ee;
+  color: #203d32;
 }
 
 .card--gold {
-  background: var(--color-gold);
-  border-color: var(--color-green);
+  background: #c49a4a;
+  border-color: #203d32;
 }
 
 .card--dark {
-  background: var(--color-green);
-  color: var(--color-cream);
+  background: #203d32;
+  color: #f5ebdd;
 }
 
 .card__media {
   inline-size: 100%;
   aspect-ratio: 2 / 1;
-  border-radius: calc(var(--radius-card) - 1px) calc(var(--radius-card) - 1px) 0 0;
+  border-radius: calc(1.875rem - 1px) calc(1.875rem - 1px) 0 0;
   object-fit: cover;
 }
 
 .card__body {
   display: grid;
   min-inline-size: 0;
-  gap: var(--space-3);
-  padding: var(--space-5);
+  gap: 0.75rem;
+  padding: 1.25rem;
 }
 
 .card__body > h2 {
-  font-size: var(--text-subheading);
+  font-size: clamp(1.375rem, 1.125rem + 0.65vw, 2rem);
 }
 
 .menu-item {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
   align-items: baseline;
-  gap: var(--space-3);
-  padding-block: var(--space-3);
-  border-block-end: 1px solid var(--color-gold);
+  gap: 0.75rem;
+  padding-block: 0.75rem;
+  border-block-end: 1px solid #c49a4a;
 }
 
 .menu-item__price {
-  color: var(--color-chili);
+  color: #8f302c;
   font-weight: 700;
   text-align: end;
 }
@@ -170,38 +163,38 @@
 .woven-border::after {
   display: block;
   /* Begge SVG-filer har 4 px grøn kant foroven og forneden ved standardstørrelse. */
-  block-size: calc(var(--woven-height) - 0.5rem);
-  background: var(--woven-border) center / auto var(--woven-height) repeat-x;
+  block-size: calc(1.375rem - 0.5rem);
+  background: url("../assets/ornaments/vaevet-kant-mobil.svg") center / auto 1.375rem repeat-x;
   content: "";
 }
 
 .site-header.woven-border::after {
   order: -1;
-  box-shadow: inset 0 1px var(--color-gold);
+  box-shadow: inset 0 1px #c49a4a;
 }
 
 /* Mobilnavigationen forbedrer den almindelige linkliste. */
 .site-header {
   display: flex;
   flex-direction: column;
-  background: var(--color-green);
-  color: var(--color-cream);
+  background: #203d32;
+  color: #f5ebdd;
 }
 
 .site-header__inner {
   display: flex;
-  min-block-size: var(--header-row);
+  min-block-size: 4.25rem;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  column-gap: var(--space-3);
+  column-gap: 0.75rem;
 }
 
 .site-header .brand {
   /* Udlign logoets gennemsigtige venstrekant. */
   translate: -7.3% 0;
   display: inline-flex;
-  min-block-size: var(--target-size);
+  min-block-size: 2.75rem;
   align-items: center;
 }
 
@@ -212,7 +205,7 @@
 
 .site-nav {
   flex: 1 1 100%;
-  padding-block-end: var(--space-2);
+  padding-block-end: 0.5rem;
 }
 
 .site-nav ul,
@@ -220,7 +213,7 @@
 .category-nav ul {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--space-2);
+  gap: 0.5rem;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -229,9 +222,9 @@
 .site-nav a:not(.button),
 .mobile-menu nav a:not(.button) {
   display: inline-flex;
-  min-block-size: var(--target-size);
+  min-block-size: 2.75rem;
   align-items: center;
-  padding-inline: var(--space-2);
+  padding-inline: 0.5rem;
   font-weight: 600;
   text-decoration: none;
 }
@@ -241,7 +234,7 @@
 .site-nav a:not(.button)[aria-current="page"],
 .mobile-menu nav a:not(.button)[aria-current="page"] {
   text-decoration-line: underline;
-  text-decoration-color: var(--color-gold);
+  text-decoration-color: #c49a4a;
   text-decoration-thickness: 2px;
   text-underline-offset: 0.45em;
 }
@@ -251,10 +244,10 @@
   inline-size: 3.875rem;
   block-size: 3rem;
   padding: 0;
-  border: 1px solid var(--color-gold);
-  border-radius: var(--radius-control);
+  border: 1px solid #c49a4a;
+  border-radius: 0.3125rem;
   background: transparent;
-  color: var(--color-cream);
+  color: #f5ebdd;
 }
 
 .menu-button img {
@@ -278,17 +271,17 @@
 
 /* Dialoger bruger browserens fokus- og tastaturhåndtering. */
 .dialog {
-  inline-size: min(21.375rem, calc(100% - 2 * var(--space-6)));
+  inline-size: min(21.375rem, calc(100% - 2 * 1.5rem));
   max-inline-size: none;
-  max-block-size: calc(100% - 2 * var(--space-6));
-  max-block-size: calc(100dvb - 2 * var(--space-6));
-  padding: var(--space-5);
+  max-block-size: calc(100% - 2 * 1.5rem);
+  max-block-size: calc(100dvb - 2 * 1.5rem);
+  padding: 1.25rem;
   overflow: auto;
   overscroll-behavior: contain;
-  border: 1px solid var(--color-gold);
-  border-radius: var(--radius-card);
-  background: var(--color-green);
-  color: var(--color-cream);
+  border: 1px solid #c49a4a;
+  border-radius: 1.875rem;
+  background: #203d32;
+  color: #f5ebdd;
 }
 
 html:has(dialog.dialog:modal) {
@@ -301,7 +294,7 @@ html:has(dialog.dialog:modal) {
 
 .dialog__body {
   display: grid;
-  gap: var(--space-4);
+  gap: 1rem;
 }
 
 .dialog__head {
@@ -309,13 +302,13 @@ html:has(dialog.dialog:modal) {
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: var(--space-3);
+  gap: 0.75rem;
 }
 
 .dialog__close {
   min-block-size: 3rem;
   margin-inline-start: auto;
-  border-color: var(--color-gold);
+  border-color: #c49a4a;
 }
 
 .dialog__title {
@@ -327,18 +320,18 @@ html:has(dialog.dialog:modal) {
 }
 
 .dialog__label {
-  color: var(--color-gold);
+  color: #c49a4a;
   font-weight: 600;
 }
 
 .mobile-menu {
   inline-size: min(100%, 30rem);
   margin-block-start: 0;
-  padding-inline: var(--page-gutter);
+  padding-inline: clamp(1.5rem, 5.55vw, 5rem);
 }
 
 .mobile-menu .dialog__title {
-  font-family: var(--font-heading);
+  font-family: "Chonburi", Georgia, serif;
   font-size: 1.5rem;
 }
 
@@ -352,15 +345,15 @@ html:has(dialog.dialog:modal) {
 }
 
 .mobile-menu nav .button--outline {
-  border: 2px solid var(--color-gold);
+  border: 2px solid #c49a4a;
 }
 
 .mobile-menu nav a:not(.button) {
   display: flex;
   min-block-size: 3.5rem;
   padding-inline: 0;
-  border-block-end: 1px solid color-mix(in srgb, var(--color-gold) 40%, transparent);
-  font-family: var(--font-heading);
+  border-block-end: 1px solid color-mix(in srgb, #c49a4a 40%, transparent);
+  font-family: "Chonburi", Georgia, serif;
   font-size: clamp(1.125rem, 5vw, 1.375rem);
   font-weight: 400;
 }
@@ -372,18 +365,18 @@ html:has(dialog.dialog:modal) {
 
 /* Genveje og kategorier */
 .category-nav ul {
-  gap: var(--space-3);
+  gap: 0.75rem;
 }
 
 .category-nav a {
   display: inline-flex;
-  min-block-size: var(--target-size);
+  min-block-size: 2.75rem;
   align-items: center;
-  padding: var(--space-2) var(--space-4);
-  border: 1px solid var(--color-green);
-  border-radius: var(--radius-pill);
-  background: var(--color-paper);
-  color: var(--color-green);
+  padding: 0.5rem 1rem;
+  border: 1px solid #203d32;
+  border-radius: 100vw;
+  background: #fcf7ee;
+  color: #203d32;
   font-weight: 600;
   line-height: 1.25;
   text-decoration: none;
@@ -391,13 +384,13 @@ html:has(dialog.dialog:modal) {
 
 .category-nav a:hover,
 .category-nav [aria-current="location"] {
-  background: var(--color-green);
-  color: var(--color-cream);
+  background: #203d32;
+  color: #f5ebdd;
   text-decoration: underline;
 }
 
 .accordion {
-  border-block-start: 2px solid var(--color-gold);
+  border-block-start: 2px solid #c49a4a;
 }
 
 .accordion > summary {
@@ -405,45 +398,40 @@ html:has(dialog.dialog:modal) {
   grid-template-columns: minmax(0, 1fr) auto;
   align-items: center;
   min-block-size: 5rem;
-  gap: var(--space-3);
-  padding: var(--space-3) var(--space-4);
-  border-inline-start: 3px solid var(--color-gold);
-  font-family: var(--font-heading);
-  font-size: var(--text-subheading);
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  border-inline-start: 3px solid #c49a4a;
+  font-family: "Chonburi", Georgia, serif;
+  font-size: clamp(1.375rem, 1.125rem + 0.65vw, 2rem);
   list-style: none;
-}
-
-.accordion > summary::-webkit-details-marker {
-  display: none;
 }
 
 .accordion > summary::after {
   inline-size: 1rem;
   block-size: 0.625rem;
-  background: currentColor;
-  mask: url("../assets/icons/kategori-chevron-ned.svg") center / contain no-repeat;
+  background: url("../assets/icons/kategori-chevron-ned.svg") center / contain no-repeat;
   content: "";
 }
 
 .accordion[open] > summary::after {
-  mask-image: url("../assets/icons/kategori-chevron-op.svg");
+  background-image: url("../assets/icons/kategori-chevron-op.svg");
 }
 
 .accordion__body {
-  padding: 0 var(--space-4) var(--space-5);
+  padding: 0 1rem 1.25rem;
 }
 
 /* Footer */
 .site-footer {
-  padding-block-start: var(--space-12);
-  background: var(--color-green);
-  color: var(--color-cream);
+  padding-block-start: 3rem;
+  background: #203d32;
+  color: #f5ebdd;
 }
 
 .site-footer__grid {
   display: grid;
-  gap: var(--space-8);
-  padding-block-end: var(--space-8);
+  gap: 2rem;
+  padding-block-end: 2rem;
 }
 
 .site-footer__grid > * {
@@ -453,7 +441,7 @@ html:has(dialog.dialog:modal) {
 .site-footer__details {
   display: grid;
   align-content: start;
-  gap: var(--space-6);
+  gap: 1.5rem;
 }
 
 /* Udlign den gennemsigtige venstrekant i logoet. */
@@ -462,14 +450,14 @@ html:has(dialog.dialog:modal) {
 }
 
 .site-footer__heading {
-  padding-block-end: var(--space-4);
-  border-block-end: 1px solid var(--color-gold);
+  padding-block-end: 1rem;
+  border-block-end: 1px solid #c49a4a;
 }
 
 .site-footer__label {
-  color: var(--color-gold);
-  font-family: var(--font-body);
-  font-size: var(--text-body);
+  color: #c49a4a;
+  font-family: "Sarabun", Arial, sans-serif;
+  font-size: 1rem;
   font-weight: 700;
 }
 
@@ -484,30 +472,44 @@ html:has(dialog.dialog:modal) {
 .site-footer__socials {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--space-3);
+  gap: 0.75rem;
 }
 
 .site-footer__map {
   align-self: start;
   inline-size: 100%;
-  border-radius: var(--radius-card);
+  border-radius: 1.875rem;
 }
 
 @media (hover: hover) {
   .button:hover:not(:disabled) {
-    background: var(--button-hover-background);
-    color: var(--button-hover-color);
+    background: #c49a4a;
+    color: #203d32;
+  }
+
+  .button:is(.button--gold, .button-gold, .button--outline, .button-outline):hover:not(:disabled) {
+    background: #f5ebdd;
   }
 }
 
 @media (min-width: 48rem) {
   .site-footer__grid {
     grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
-    gap: var(--space-12);
+    gap: 3rem;
   }
 }
 
 @media (min-width: 64rem) {
+  .woven-border::after {
+    block-size: calc(1.625rem - 0.5rem);
+    background-image: url("../assets/ornaments/vaevet-kant-desktop.svg");
+    background-size: auto 1.625rem;
+  }
+
+  .site-header__inner {
+    min-block-size: 4.625rem;
+  }
+
   .site-header .brand img {
     inline-size: 11.875rem;
   }
@@ -527,8 +529,8 @@ html:has(dialog.dialog:modal) {
 
 @media (min-width: 64rem) {
   .site-header__inner {
-    gap: var(--space-2);
-    padding-block: var(--space-1);
+    gap: 0.5rem;
+    padding-block: 0.25rem;
   }
 
   .site-nav ul {
@@ -541,8 +543,8 @@ html:has(dialog.dialog:modal) {
   }
 
   .site-nav li:has(.button--gold) {
-    padding-inline-start: var(--space-6);
-    border-inline-start: 1px solid var(--color-gold);
+    padding-inline-start: 1.5rem;
+    border-inline-start: 1px solid #c49a4a;
   }
 }
 
@@ -552,15 +554,15 @@ html:has(dialog.dialog:modal) {
   }
 
   .site-nav ul {
-    gap: var(--space-1);
+    gap: 0.25rem;
   }
 
   .site-nav .button {
-    padding-inline: var(--space-4);
+    padding-inline: 1rem;
   }
 
   .site-nav li:has(.button--gold) {
-    padding-inline-start: var(--space-3);
+    padding-inline-start: 0.75rem;
   }
 }
 
@@ -575,12 +577,10 @@ html:has(dialog.dialog:modal) {
     border: solid ButtonText;
     border-width: 0 2px 2px 0;
     background: transparent;
-    mask: none;
     transform: rotate(45deg);
   }
 
   .accordion[open] > summary::after {
-    mask: none;
     transform: rotate(225deg);
   }
 }

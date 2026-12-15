@@ -1,0 +1,57 @@
+.hero {
+  display: grid;
+  align-items: end;
+  min-height: 23.25rem;
+  padding-block: 2rem;
+  color: var(--color-cream);
+  background: linear-gradient(0deg, #10271ef5, #10271e99 55%, #10271e22 95%),
+    var(--color-green) url("../assets/om-os/morter.webp") center / cover no-repeat;
+}
+.hero-content {
+  inline-size: min(95rem, 100% - 2 * clamp(1.5rem, 2.5vw, 3rem));
+}
+.hero h1 { font-size: clamp(2.4rem, 4.4vw, 4rem); margin-bottom: .45em; }
+.hero h1 span { display: block; }
+.hero p { max-width: 44ch; }
+main h2 + p { margin-block-start: .7em; }
+
+.content-row { display: grid; gap: 1.6rem; padding-block: 2.5rem; }
+.content-row + .content-row, .page-actions { border-top: 1px solid var(--color-gold); }
+.content-row h2 { font-size: clamp(1.8rem, 3.9vw, 3.5rem); }
+.framed-photo img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: .8rem; }
+.values .framed-photo img { aspect-ratio: 1.27; }
+.values h2 { font-size: clamp(1.55rem, 2.65vw, 2.375rem); color: var(--color-chili); }
+.values-text { display: grid; gap: 1.25rem; }
+.page-actions { padding-block: 1.75rem; }
+
+.site-header.woven-border {
+  display: flex;
+  flex-direction: column;
+}
+
+.site-header.woven-border::after { order: -1; }
+
+@media (width < 48rem) {
+  .hero {
+    background-position: center, 32% 80%;
+    background-size: cover, auto max(115%, 75vw);
+  }
+}
+
+@media (min-width: 48rem) {
+  .hero {
+    min-height: clamp(23.25rem, 40.6vw, 36.5rem);
+    align-items: center;
+    background-image: linear-gradient(90deg, #10271ee8, #10271e70 48%, #10271e00 95%), url("../assets/om-os/morter.webp");
+    background-position: center, left 47%;
+    background-size: cover, 141% auto;
+  }
+
+  .hero h1 { margin-bottom: .3em; }
+  .hero h1 span { color: var(--color-gold); font-size: 1.3em; }
+  .hero p, .content-row { font-size: clamp(1rem, 1.25vw, 1.125rem); }
+  .content-row { grid-template-columns: 1.25fr 1fr; align-items: center; gap: clamp(2rem, 3.6vw, 3.25rem); padding-block: clamp(3rem, 5vw, 4.5rem); }
+  .framed-photo img { box-shadow: .9rem .9rem 0 -.16rem var(--color-cream), .9rem .9rem 0 0 var(--color-gold); }
+  .values { grid-template-columns: 1fr 1.16fr; }
+  .values .framed-photo { order: 1; }
+}

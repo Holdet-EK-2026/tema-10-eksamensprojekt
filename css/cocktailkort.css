@@ -1,3 +1,4 @@
+/* Genereret fra styles/cocktailkort.css.in med node styles/build.mjs */
 .cocktail-hero__content {
   inline-size: min(calc(100% - 3rem), 86rem);
 }
@@ -8,7 +9,7 @@
   min-block-size: clamp(22rem, 95vw, 33rem);
   background: linear-gradient(0deg, #210d08 8%, transparent 58%),
     url("../assets/images/kinzo/cocktailkort-hero.webp") 93% -2.5rem / auto clamp(18rem, 76vw, 27rem) no-repeat #210d08;
-  color: var(--color-cream);
+  color: #f5ebdd;
 }
 
 .cocktail-hero__content {
@@ -34,33 +35,33 @@
 .cocktail-hero__mobile::before {
   display: block;
   inline-size: 2rem;
-  margin-block-end: var(--space-4);
-  border-block-start: 2px solid var(--color-gold);
+  margin-block-end: 1rem;
+  border-block-start: 2px solid #c49a4a;
   content: "";
 }
 
 .cocktail-card {
-  --menu-rule: color-mix(in srgb, var(--color-gold) 48%, transparent);
+  isolation: isolate;
   position: relative;
   inline-size: min(calc(100% - 1.875rem), 82rem);
   margin: 0.9375rem auto 0;
   padding: 0.75rem clamp(1.125rem, 2.6vw, 2.25rem) 1rem;
-  border: 2px solid var(--color-gold);
-  border-radius: var(--radius-card);
+  border: 2px solid #c49a4a;
+  border-radius: 1.875rem;
 }
 
 .cocktail-card::before {
   position: absolute;
   inset: 4px;
-  border: 1px solid var(--color-gold);
-  border-radius: calc(var(--radius-card) - 5px);
-  pointer-events: none;
+  border: 1px solid #c49a4a;
+  border-radius: calc(1.875rem - 5px);
+  z-index: -1;
   content: "";
 }
 
 .cocktail-card h2,
 .cocktail-section h3 {
-  color: var(--color-chili);
+  color: #8f302c;
   text-align: center;
 }
 
@@ -68,7 +69,7 @@
   padding-inline: 1.5rem;
   background: url("../assets/images/kinzo/illustration-forside-og-cocktailkort.webp") left center / clamp(1.75rem, 8vw, 6rem) auto no-repeat,
     url("../assets/images/kinzo/illustration-cocktailkort.webp") right center / clamp(1.5rem, 6vw, 5rem) auto no-repeat;
-  font-family: var(--font-lora);
+  font-family: "Lora", Georgia, serif;
   font-size: clamp(1.875rem, 8.5vw, 2.25rem);
 }
 
@@ -76,7 +77,7 @@
 .cocktail-status,
 .cocktail-section__notice {
   text-align: center;
-  font-size: var(--text-small);
+  font-size: 0.875rem;
 }
 
 .cocktail-card__intro,
@@ -91,14 +92,14 @@
 .cocktail-nav ul {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: var(--space-2);
+  gap: 0.5rem;
 }
 
 .cocktail-nav a {
   justify-content: center;
   inline-size: 100%;
-  padding: var(--space-2);
-  border-color: var(--color-gold);
+  padding: 0.5rem;
+  border-color: #c49a4a;
   background: transparent;
   font-weight: 400;
   font-size: 0.9375rem;
@@ -106,7 +107,7 @@
 }
 
 .cocktail-nav a:is(:hover, [aria-current="location"]) {
-  background: var(--color-green);
+  background: #203d32;
 }
 
 .cocktail-section + .cocktail-section {
@@ -132,7 +133,7 @@
   display: flex;
   align-items: baseline;
   gap: 0.3em;
-  color: var(--color-chili);
+  color: #8f302c;
 }
 
 .cocktail-category__heading h4 {
@@ -140,7 +141,7 @@
 }
 
 .cocktail-category__heading span {
-  font-family: var(--font-heading);
+  font-family: "Chonburi", Georgia, serif;
   font-size: 1.25rem;
 }
 
@@ -162,9 +163,9 @@
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
   align-items: baseline;
-  column-gap: var(--space-2);
+  column-gap: 0.5rem;
   padding-block: 0.875rem;
-  border-block-end: 1px solid var(--menu-rule);
+  border-block-end: 1px solid color-mix(in srgb, #c49a4a 48%, transparent);
   break-inside: avoid;
   line-height: 1.35;
 }
@@ -178,14 +179,14 @@
 }
 
 .cocktail-item__price {
-  color: var(--color-chili);
+  color: #8f302c;
   white-space: nowrap;
 }
 
 .cocktail-item__description,
 .cocktail-item__label {
   grid-column: 1 / -1;
-  font-size: var(--text-small);
+  font-size: 0.875rem;
 }
 
 .cocktail-item__name span {
@@ -194,7 +195,7 @@
 
 .cocktail-note {
   margin-block-start: 1.125rem;
-  font-size: var(--text-small);
+  font-size: 0.875rem;
   line-height: 1.4;
 }
 
@@ -239,7 +240,7 @@
 
   .cocktail-hero h1 strong {
     display: block;
-    color: var(--color-gold);
+    color: #c49a4a;
     font-size: clamp(3.75rem, 7vw, 7rem);
     font-weight: inherit;
   }
@@ -257,7 +258,7 @@
 
   .cocktail-card::before {
     inset: 8px;
-    border-radius: calc(var(--radius-card) - 9px);
+    border-radius: calc(1.875rem - 9px);
   }
 
   .cocktail-card h2 {
@@ -288,7 +289,7 @@
 
   .cocktail-section h3 {
     max-inline-size: none;
-    margin-block-end: var(--space-2);
+    margin-block-end: 0.5rem;
     font-size: clamp(1.625rem, 3.1vw, 2.875rem);
   }
 
@@ -296,7 +297,7 @@
     position: absolute;
     inline-size: 1px;
     block-size: 1px;
-    clip-path: inset(50%);
+    opacity: 0;
     overflow: hidden;
   }
 
@@ -313,17 +314,17 @@
   .cocktail-list--columns {
     columns: 2;
     column-gap: clamp(2rem, 6vw, 6rem);
-    column-rule: 1px solid var(--menu-rule);
+    column-rule: 1px solid color-mix(in srgb, #c49a4a 48%, transparent);
   }
 
   .cocktail-category__heading {
     justify-content: space-between;
     padding-block-end: 0.625rem;
-    border-block-end: 1px solid var(--color-gold);
+    border-block-end: 1px solid #c49a4a;
   }
 
   .cocktail-category__heading h4 {
-    font-family: var(--font-lora);
+    font-family: "Lora", Georgia, serif;
     font-size: clamp(1.125rem, 2vw, 1.6875rem);
   }
 
@@ -332,7 +333,7 @@
   }
 
   .cocktail-category__heading span {
-    font: 600 0.9375rem var(--font-body);
+    font: 600 0.9375rem "Sarabun", Arial, sans-serif;
   }
 
   .cocktail-item {
@@ -344,11 +345,11 @@
   .cocktail-list--columns .cocktail-item {
     min-block-size: 5.125rem;
     padding-block: 1rem 0.625rem;
-    border-block-end: 1px solid var(--menu-rule);
+    border-block-end: 1px solid color-mix(in srgb, #c49a4a 48%, transparent);
   }
 
   .cocktail-item__name {
-    font-family: var(--font-lora);
+    font-family: "Lora", Georgia, serif;
     font-weight: 700;
   }
 
@@ -377,7 +378,7 @@
   #spiritus {
     margin-block: 3rem 3.875rem;
     padding-block-end: 2rem;
-    border-block-end: 1px solid var(--menu-rule);
+    border-block-end: 1px solid color-mix(in srgb, #c49a4a 48%, transparent);
   }
 
   #alkoholfrit h3 {

@@ -17,6 +17,17 @@ Desktop og mobil deler HTML-filer. `css/` er til designtokens, fælles stil, kom
 
 [Endelig Prototype](https://www.figma.com/design/ClCWwkR2WiR5lqCVtdxlwI?node-id=1-5)
 
+## Sådan retter vi CSS
+
+Hjemmesiden bruger de færdige filer i `css/`. De ligger i Git, så siden kan åbnes og udgives uden et byggetrin.
+
+1. Ret fælles farver, fonte og afstande i `css/variables.css`. Hver værdi skal stå på én linje i `:root`.
+2. Ret sidernes regler i `styles/*.css.in`. Brug f.eks. `var(--color-green)` for den fælles grønne farve. Skriv tilstande som hover og forskelle mellem skærmbredder som almindelige CSS-regler.
+3. Kør `node styles/build.mjs` fra projektmappen. Det kræver kun Node.js. Gem både kilderne og de opdaterede CSS-filer i Git.
+4. Kør `node styles/build.mjs --check` for at tjekke, at filerne stemmer overens.
+
+Scriptet indsætter de faste værdier, så [W3C’s CSS-validator](https://jigsaw.w3.org/css-validator/) kan kontrollere de konkrete deklarationer. Ændringer direkte i genererede filer overskrives ved næste kørsel.
+
 ## Planlagt Supabase-integration
 
 Frontend bruger fortsat HTML, CSS og Vanilla JavaScript uden frameworks eller nye afhængigheder. Når integrationen implementeres, skal `js/supabase.js` samle dataopslag via Supabases REST-API med browserens `fetch`. De sidespecifikke filer skal bruge dette fælles modul og stå for visningen af indholdet.

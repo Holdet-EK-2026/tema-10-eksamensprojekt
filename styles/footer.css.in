@@ -1,0 +1,165 @@
+/* Adresse og åbningstider */
+.site-footer {
+  padding-top: var(--space-6);
+}
+
+.site-footer__details {
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  gap: var(--space-6) var(--space-2);
+}
+
+.site-footer__details > a {
+  justify-self: start;
+}
+
+.site-footer__socials {
+  justify-self: end;
+}
+
+.site-footer__heading,
+.site-footer__details > section {
+  grid-column: 1 / -1;
+}
+
+.site-footer__label {
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  margin-bottom: var(--space-2);
+  text-transform: uppercase;
+}
+
+.site-footer__details section a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  font-weight: 600;
+}
+
+.home-hours .opening-hours-closed {
+  color: #ff9a89;
+  font-weight: 700;
+}
+
+.home-hours abbr {
+  text-decoration: none;
+}
+
+.home-hours {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: var(--space-1) var(--space-3);
+  margin-bottom: var(--space-3);
+}
+
+/* Kortet fylder de første 706 af billedets 800 px. Vis teksten separat. */
+.map-link {
+  align-self: start;
+  text-decoration: none;
+}
+
+.map-link .site-footer__map {
+  height: auto;
+  aspect-ratio: 540 / 705;
+  object-fit: cover;
+  object-position: top;
+}
+
+.map-caption {
+  display: block;
+  margin: 0.75rem 5% 0;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--color-gold);
+  font-size: var(--text-small);
+}
+
+.map-caption strong {
+  display: block;
+  font-size: 1rem;
+}
+
+.site-footer__socials {
+  flex-wrap: nowrap;
+  gap: 0.25rem;
+  align-self: center;
+}
+
+.site-footer__socials a {
+  flex-shrink: 0;
+}
+
+.site-footer__details > a {
+  min-width: 0;
+}
+
+.site-footer__details > a img {
+  height: auto;
+}
+
+.site-footer__details address:has(a) {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 1.5rem;
+}
+
+.site-footer__details address br:has(+ a) {
+  display: none;
+}
+
+@media (width < 48rem) {
+  .site-footer__details {
+    line-height: 1.55;
+    font-size: 0.9375rem;
+  }
+
+  .site-footer__heading {
+    font-size: clamp(1.5rem, 7.5vw, 2rem);
+  }
+}
+
+@media (23.5rem <= width < 48rem) {
+  .site-footer__details {
+    grid-template-columns: 1.15fr 1fr;
+    column-gap: 1rem;
+  }
+}
+
+@media (23.5rem <= width < 48rem) or (width >= 64rem) {
+  .site-footer__details > section:has(.home-hours),
+  .site-footer__details > .site-footer__contact {
+    grid-column: 1;
+  }
+
+  .site-footer__details > section:has([data-footer-field="transport"]),
+  .site-footer__details > .site-footer__parking {
+    grid-column: 2;
+  }
+}
+
+@media (min-width: 48rem) {
+  .site-footer__heading {
+    font-size: clamp(2.125rem, 4vw, 3.625rem);
+  }
+
+  .site-footer__grid {
+    grid-template-columns: 32% minmax(0, 1fr);
+    gap: 6%;
+    padding-block: var(--space-8) var(--space-12);
+  }
+
+  .site-footer__grid > a {
+    grid-area: 1 / 1;
+  }
+
+  .site-footer__details {
+    grid-column: 2;
+  }
+}
+
+@media (min-width: 64rem) {
+  .site-footer__details {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: var(--space-12);
+  }
+}

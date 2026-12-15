@@ -42,12 +42,12 @@
   --header-row: 4.25rem;
   --woven-height: 1.375rem;
   --woven-border: url("../assets/ornaments/vaevet-kant-mobil.svg");
-}
-
-@media (min-width: 64rem) {
-  :root {
-    --header-row: 4.625rem;
-    --woven-height: 1.625rem;
-    --woven-border: url("../assets/ornaments/vaevet-kant-desktop.svg");
-  }
+  --header-row-wide: 4.625rem;
+  --woven-height-wide: 1.625rem;
+  --woven-border-wide: url("../assets/ornaments/vaevet-kant-desktop.svg");
+  --menu-rule: color-mix(in srgb, var(--color-gold) 48%, transparent);
+  --aubergine: url("../assets/images/kinzo/menukort-illustration-1.webp");
+  --skive: url("../assets/images/kinzo/menukort-illustration-2.webp");
+  --galanga: url("../assets/images/kinzo/menukort-illustration-3.webp");
+  --gren: url("../assets/images/kinzo/menukort-illustration-4.webp");
 }

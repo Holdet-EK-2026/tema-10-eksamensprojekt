@@ -1,3 +1,4 @@
+/* Genereret fra styles/forside.css.in med node styles/build.mjs */
 /* Forsidens hero og handlinger i indholdet. */
 .home-hero__content {
   inline-size: min(95rem, 100% - 2 * clamp(1.5rem, 2.5vw, 3rem));
@@ -5,17 +6,17 @@
 
 @media (width < 48rem) {
   .site-header__inner {
-    --page-gutter: 1.5rem;
+    inline-size: min(80rem, 100% - 3rem);
   }
 }
 
 :where(main, footer) .button:not(:where(.page-action-buttons > .button)) {
-  border-radius: var(--radius-pill);
+  border-radius: 100vw;
   font-weight: 400;
 }
 
 :where(main, footer) .button--outline {
-  border: 2px solid var(--color-gold);
+  border: 2px solid #c49a4a;
   font-weight: 600;
 }
 
@@ -27,13 +28,13 @@
 }
 
 .eyebrow {
-  margin-bottom: var(--space-3);
+  margin-bottom: 0.75rem;
 }
 
 .home-intro .eyebrow,
 .home-event .eyebrow,
 .home-event time {
-  color: var(--color-chili);
+  color: #8f302c;
 }
 
 /* Video og læsekontrast */
@@ -45,7 +46,7 @@
   min-height: clamp(32rem, 75svh, 42rem);
   padding-block: 5rem 7rem;
   background: #101f1a;
-  color: var(--color-cream);
+  color: #f5ebdd;
 }
 
 .home-hero__video,
@@ -70,9 +71,16 @@
 .home-hero::after {
   position: absolute;
   inset: auto 0 0;
-  height: var(--woven-height);
-  background: var(--woven-border) center / cover;
+  height: 1.375rem;
+  background: url("../assets/ornaments/vaevet-kant-mobil.svg") center / cover;
   content: "";
+}
+
+@media (min-width: 64rem) {
+  .home-hero::after {
+    height: 1.625rem;
+    background-image: url("../assets/ornaments/vaevet-kant-desktop.svg");
+  }
 }
 
 .home-hero h1 {
@@ -82,15 +90,15 @@
 
 .home-hero__highlight {
   display: block;
-  color: var(--color-gold);
+  color: #c49a4a;
   font-size: clamp(2.75rem, 15.9vw, 7.375rem);
   line-height: 1.12;
 }
 
 .home-hero h1 + p {
   max-width: 38ch;
-  margin-top: var(--space-3);
-  font-size: var(--text-lead);
+  margin-top: 0.75rem;
+  font-size: clamp(1.125rem, 1rem + 0.45vw, 1.375rem);
   line-height: 1.35;
 }
 
@@ -106,19 +114,19 @@
   }
 
   main .home-hero .button-group {
-    margin-top: var(--space-4);
+    margin-top: 1rem;
   }
 }
 
 main .button-group {
-  margin-top: var(--space-6);
+  margin-top: 1.5rem;
 }
 
 .home-hero .button,
 .home-concert .button-group .button {
   flex: 1 1 7rem;
   max-width: 13rem;
-  padding-inline: var(--space-2);
+  padding-inline: 0.5rem;
 }
 
 .home-hero .button--gold,
@@ -130,7 +138,7 @@ main .button-group {
 .home-intro,
 .home-event {
   grid-template-columns: minmax(0, 1fr);
-  gap: var(--space-4);
+  gap: 1rem;
 }
 
 .home-intro .prose,
@@ -153,15 +161,15 @@ main h2 {
 .home-event > img {
   grid-row: 3;
   position: relative;
-  margin-bottom: var(--space-3);
+  margin-bottom: 0.75rem;
 }
 
 .home-intro__media > img:first-child,
 .home-event > img {
   width: 100%;
   object-fit: cover;
-  border-radius: var(--radius-card);
-  outline: 1px solid var(--color-gold);
+  border-radius: 1.875rem;
+  outline: 1px solid #c49a4a;
   outline-offset: 0.25rem;
 }
 
@@ -179,7 +187,7 @@ main h2 {
 .home-intro .button,
 .home-event .button {
   justify-self: start;
-  padding-inline: var(--space-6);
+  padding-inline: 1.5rem;
 }
 
 /* Royal Arena */
@@ -187,8 +195,8 @@ main h2 {
   width: 100%;
   padding: 0;
   gap: 0;
-  background: var(--color-green);
-  color: var(--color-cream);
+  background: #203d32;
+  color: #f5ebdd;
 }
 
 .home-concert > img {
@@ -196,31 +204,31 @@ main h2 {
   width: 100%;
   aspect-ratio: 1.5;
   object-fit: cover;
-  border-bottom: 2px solid var(--color-gold);
+  border-bottom: 2px solid #c49a4a;
 }
 
 .home-concert .prose {
   width: 100%;
   max-width: 45rem;
-  padding: var(--space-section) var(--page-gutter);
+  padding: clamp(3rem, 2rem + 4vw, 6rem) clamp(1.5rem, 5.55vw, 5rem);
   margin-inline: auto;
 }
 
 .home-concert .eyebrow {
-  color: var(--color-gold);
+  color: #c49a4a;
 }
 
 .home-concert h2 + p {
-  margin-top: var(--space-6);
+  margin-top: 1.5rem;
 }
 
 .home-concert__facts {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  column-gap: var(--space-3);
-  margin-top: var(--space-6);
-  padding-top: var(--space-4);
-  border-top: 1px solid var(--color-gold);
+  column-gap: 0.75rem;
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid #c49a4a;
 }
 
 .home-concert__facts dd {
@@ -231,7 +239,7 @@ main h2 {
 .home-concert__facts dt,
 .home-concert .button-group + p,
 #koncertmenu .button + p {
-  font-size: var(--text-small);
+  font-size: 0.875rem;
 }
 
 .home-concert .button-group {
@@ -241,7 +249,7 @@ main h2 {
 .home-concert .button-group + p {
   width: min(100%, 24.75rem);
   padding-left: 52%;
-  margin-top: var(--space-2);
+  margin-top: 0.5rem;
   text-align: center;
 }
 
@@ -250,8 +258,8 @@ main h2 {
 }
 
 #koncertmenu [data-concert-price] {
-  border-bottom: 1px solid var(--color-gold);
-  padding-bottom: var(--space-4);
+  border-bottom: 1px solid #c49a4a;
+  padding-bottom: 1rem;
   font-size: 1.25rem;
   font-weight: 600;
 }
@@ -284,7 +292,7 @@ main h2 {
 }
 
 .home-event [data-event-program] p + p {
-  margin-top: var(--space-2);
+  margin-top: 0.5rem;
 }
 
 .home-event .button {
@@ -295,8 +303,8 @@ main h2 {
 .home-actions.button-group {
   justify-content: center;
   margin-top: 0;
-  padding-block: var(--space-8);
-  border-top: 2px solid var(--color-gold);
+  padding-block: 2rem;
+  border-top: 2px solid #c49a4a;
 }
 
 @media (min-width: 48rem) {
@@ -346,7 +354,7 @@ main h2 {
 
   .home-intro h2,
   .home-event h2 {
-    margin-block: var(--space-4);
+    margin-block: 1rem;
   }
 
   .home-intro h2 + p,
@@ -357,7 +365,7 @@ main h2 {
   }
 
   .home-intro p + p {
-    margin-top: var(--space-5);
+    margin-top: 1.25rem;
   }
 
   .home-intro__media,
@@ -369,8 +377,8 @@ main h2 {
   .home-intro__media > img:first-child,
   .home-event > img {
     outline: none;
-    box-shadow: 1.125rem 1.125rem var(--color-cream),
-                1.125rem 1.125rem 0 1px var(--color-gold);
+    box-shadow: 1.125rem 1.125rem #f5ebdd,
+                1.125rem 1.125rem 0 1px #c49a4a;
   }
 
   .home-intro__ornament {
@@ -382,11 +390,11 @@ main h2 {
   .home-intro .button,
   .home-event .button,
   .home-event h3 {
-    margin-top: var(--space-8);
+    margin-top: 2rem;
   }
 
   .home-event h3 {
-    margin-bottom: var(--space-4);
+    margin-bottom: 1rem;
   }
 
   .home-concert {
@@ -398,7 +406,7 @@ main h2 {
     height: 100%;
     aspect-ratio: auto;
     border: 0;
-    border-right: 1px solid var(--color-gold);
+    border-right: 1px solid #c49a4a;
   }
 
   .home-concert .prose {
@@ -419,16 +427,16 @@ main h2 {
 /* Den lille knap styrer kun den dekorative video. */
 .home-hero__playback {
   position: absolute;
-  inset-block-start: var(--space-4);
-  inset-inline-end: var(--page-gutter);
+  inset-block-start: 1rem;
+  inset-inline-end: clamp(1.5rem, 5.55vw, 5rem);
   display: grid;
   place-items: center;
   inline-size: 2.75rem;
   block-size: 2.75rem;
-  border: 1px solid var(--color-gold);
+  border: 1px solid #c49a4a;
   border-radius: 50%;
-  background: var(--color-green);
-  color: var(--color-cream);
+  background: #203d32;
+  color: #f5ebdd;
   cursor: pointer;
 }
 
@@ -448,5 +456,5 @@ main h2 {
 }
 
 .home-hero__playback:focus-visible {
-  outline-color: var(--color-cream);
+  outline-color: #f5ebdd;
 }
