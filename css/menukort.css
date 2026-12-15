@@ -1,3 +1,4 @@
+/* Genereret fra styles/menukort.css.in med node styles/build.mjs */
 /* Menukortets hero */
 .food-hero {
   position: relative;
@@ -7,7 +8,7 @@
   min-height: 23.25rem;
   padding-block: 3rem;
   background: #101d17;
-  color: var(--color-cream);
+  color: #f5ebdd;
 }
 
 .food-hero img,
@@ -32,28 +33,29 @@
   display: block;
   width: 3.375rem;
   height: 2px;
-  margin-bottom: var(--space-4);
-  background: var(--color-gold);
+  margin-bottom: 1rem;
+  background: #c49a4a;
 }
 
 /* Den dobbelte guldramme følger højden på de åbne kategorier. */
 .food-border {
   position: relative;
+  isolation: isolate;
   width: calc(100% - 1.125rem);
   margin: 0.75rem auto 0;
   padding: 3.25rem 0.75rem 2rem;
-  border: 1.5px solid var(--color-gold);
-  border-radius: var(--radius-card);
+  border: 1.5px solid #c49a4a;
+  border-radius: 1.875rem;
 }
 
 .food-border::before {
   content: "";
   position: absolute;
   inset: 5.5px;
-  border: 1px solid var(--color-gold);
+  border: 1px solid #c49a4a;
   border-radius: inherit;
   opacity: 0.68;
-  pointer-events: none;
+  z-index: -1;
 }
 
 .food-border .food-list {
@@ -81,14 +83,14 @@
 @media (min-width: 64rem) {
   .food-border {
     box-sizing: content-box;
-    width: min(var(--content-width), 100% - 2 * var(--page-gutter));
+    width: min(80rem, 100% - 2 * clamp(1.5rem, 5.55vw, 5rem));
   }
 }
 
 .food-tasting,
 .food-season,
 .food-list {
-  margin-block: var(--space-section);
+  margin-block: clamp(3rem, 2rem + 4vw, 6rem);
   text-align: center;
 }
 
@@ -102,8 +104,8 @@
 /* Smagemenu og de to sæsonmenuer */
 .food-frame {
   padding: 2.25rem 1.25rem 2rem;
-  border: 2px solid var(--color-gold);
-  border-radius: var(--radius-card);
+  border: 2px solid #c49a4a;
+  border-radius: 1.875rem;
   position: relative;
 }
 
@@ -114,26 +116,26 @@
   transform: translate(-50%, -50%);
   min-width: 10.75rem;
   padding: 0.5rem 1rem;
-  background: var(--color-chili);
-  color: var(--color-cream);
-  border-radius: var(--radius-pill);
-  font: 600 0.875rem/1.4 var(--font-body);
+  background: #8f302c;
+  color: #f5ebdd;
+  border-radius: 100vw;
+  font: 600 0.875rem/1.4 "Sarabun", Arial, sans-serif;
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
 
 .food-season h2 {
-  margin-bottom: var(--space-3);
+  margin-bottom: 0.75rem;
 }
 
 .food-season .split-layout {
-  margin-top: var(--space-12);
+  margin-top: 3rem;
   align-items: stretch;
   row-gap: 2.5rem;
 }
 
 .food-season .food-frame {
-  background: var(--color-gold);
+  background: #c49a4a;
 }
 
 .food-season .food-frame p {
@@ -143,13 +145,13 @@
 /* Kategorier */
 .food-list > p {
   margin: 0.75rem auto 0;
-  color: var(--color-chili);
+  color: #8f302c;
   font-size: 0.9375rem;
   line-height: 1.4;
 }
 
 .food-categories {
-  margin-top: var(--space-8);
+  margin-top: 2rem;
   text-align: left;
 }
 
@@ -162,19 +164,19 @@
 }
 
 .food-categories h4 {
-  font: 600 1.125rem var(--font-body);
-  margin-top: var(--space-3);
+  font: 600 1.125rem "Sarabun", Arial, sans-serif;
+  margin-top: 0.75rem;
 }
 
 .food-actions {
   justify-content: center;
-  margin-block: var(--space-8);
+  margin-block: 2rem;
 }
 
 @media (width < 48rem) {
   .site-header__inner,
-  .food-hero {
-    --page-gutter: 1.5rem;
+  .food-hero .content-width {
+    inline-size: min(80rem, 100% - 3rem);
   }
 
   .food-hero {
@@ -229,39 +231,32 @@
 }
 
 /* Illustrationerne følger deres sektion, også når menuen får flere retter. */
-.food-border {
-  --aubergine: url("../assets/images/kinzo/menukort-illustration-1.webp");
-  --skive: url("../assets/images/kinzo/menukort-illustration-2.webp");
-  --galanga: url("../assets/images/kinzo/menukort-illustration-3.webp");
-  --gren: url("../assets/images/kinzo/menukort-illustration-4.webp");
-}
-
 @media (width < 48rem) {
   .food-tasting::after,
   .food-season::after {
     content: "";
     position: absolute;
     top: calc(100% + 0.5rem);
-    pointer-events: none;
+    z-index: -1;
   }
 
   .food-tasting::after {
     left: 1.25rem;
     width: 2rem;
     height: 2.5625rem;
-    background: var(--aubergine) center / contain no-repeat;
+    background: url("../assets/images/kinzo/menukort-illustration-1.webp") center / contain no-repeat;
   }
 
   .food-season::after {
     right: 1.125rem;
     width: 3.0625rem;
     height: 2.0625rem;
-    background: var(--gren) center / contain no-repeat;
+    background: url("../assets/images/kinzo/menukort-illustration-4.webp") center / contain no-repeat;
   }
 
   #tilbehoer h3 {
     padding-right: 2rem;
-    background: var(--skive) right center / 1.6875rem auto no-repeat;
+    background: url("../assets/images/kinzo/menukort-illustration-2.webp") right center / 1.6875rem auto no-repeat;
   }
 
   #desserter[open]::after {
@@ -269,7 +264,7 @@
     display: block;
     height: 1.75rem;
     margin-right: 1.625rem;
-    background: var(--galanga) right center / 2.4375rem auto no-repeat;
+    background: url("../assets/images/kinzo/menukort-illustration-3.webp") right center / 2.4375rem auto no-repeat;
   }
 }
 
@@ -281,8 +276,8 @@
     right: 2.1875rem;
     width: 4rem;
     height: 2.75rem;
-    background: var(--gren) center / contain no-repeat;
-    pointer-events: none;
+    background: url("../assets/images/kinzo/menukort-illustration-4.webp") center / contain no-repeat;
+    z-index: -1;
   }
 
   .food-list {
@@ -296,8 +291,8 @@
     right: 3.875%;
     width: 3.375rem;
     height: 3.1875rem;
-    background: var(--skive) center / contain no-repeat;
-    pointer-events: none;
+    background: url("../assets/images/kinzo/menukort-illustration-2.webp") center / contain no-repeat;
+    z-index: -1;
   }
 
   #salater::after,
@@ -310,13 +305,13 @@
   #salater::after {
     margin-left: 5.5%;
     height: 5.1875rem;
-    background: var(--aubergine) left center / contain no-repeat;
+    background: url("../assets/images/kinzo/menukort-illustration-1.webp") left center / contain no-repeat;
   }
 
   #drikkevarer::after {
     margin-right: 13.4%;
     height: 4.4375rem;
-    background: var(--galanga) right center / contain no-repeat;
+    background: url("../assets/images/kinzo/menukort-illustration-3.webp") right center / contain no-repeat;
   }
 }
 
@@ -332,13 +327,13 @@
 /* Faste kategorier på tablet og desktop */
 @media (min-width: 48rem) {
   .food-categories > section {
-    border-top: 2px solid var(--color-gold);
+    border-top: 2px solid #c49a4a;
   }
 
   .food-categories > section > h3 {
-    margin-top: var(--space-3);
-    padding: var(--space-2) var(--space-3);
-    border-left: 3px solid var(--color-gold);
+    margin-top: 0.75rem;
+    padding: 0.5rem 0.75rem;
+    border-left: 3px solid #c49a4a;
   }
 
   .food-categories {
@@ -383,7 +378,7 @@
 }
 
 .food-menu-summary {
-  margin-block: var(--space-4);
+  margin-block: 1rem;
 }
 
 .food-season .food-frame .menu-item [data-item-description] {
@@ -391,5 +386,5 @@
 }
 
 .food-season .food-frame .menu-item {
-  border-color: var(--color-green);
+  border-color: #203d32;
 }

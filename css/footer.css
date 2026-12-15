@@ -1,12 +1,13 @@
+/* Genereret fra styles/footer.css.in med node styles/build.mjs */
 /* Adresse og åbningstider */
 .site-footer {
-  padding-top: var(--space-6);
+  padding-top: 1.5rem;
 }
 
 .site-footer__details {
   grid-template-columns: minmax(0, 1fr) auto;
   align-items: start;
-  gap: var(--space-6) var(--space-2);
+  gap: 1.5rem 0.5rem;
 }
 
 .site-footer__details > a {
@@ -26,7 +27,7 @@
   font-size: 0.8125rem;
   font-weight: 700;
   letter-spacing: 0.09em;
-  margin-bottom: var(--space-2);
+  margin-bottom: 0.5rem;
   text-transform: uppercase;
 }
 
@@ -49,8 +50,8 @@
 .home-hours {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
-  gap: var(--space-1) var(--space-3);
-  margin-bottom: var(--space-3);
+  gap: 0.25rem 0.75rem;
+  margin-bottom: 0.75rem;
 }
 
 /* Kortet fylder de første 706 af billedets 800 px. Vis teksten separat. */
@@ -70,8 +71,8 @@
   display: block;
   margin: 0.75rem 5% 0;
   padding-top: 0.75rem;
-  border-top: 1px solid var(--color-gold);
-  font-size: var(--text-small);
+  border-top: 1px solid #c49a4a;
+  font-size: 0.875rem;
 }
 
 .map-caption strong {
@@ -145,7 +146,7 @@
   .site-footer__grid {
     grid-template-columns: 32% minmax(0, 1fr);
     gap: 6%;
-    padding-block: var(--space-8) var(--space-12);
+    padding-block: 2rem 3rem;
   }
 
   .site-footer__grid > a {
@@ -160,6 +161,6 @@
 @media (min-width: 64rem) {
   .site-footer__details {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    column-gap: var(--space-12);
+    column-gap: 3rem;
   }
 }

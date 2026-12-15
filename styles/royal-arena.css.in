@@ -1,0 +1,412 @@
+.arena .hero {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-height: 22rem;
+  padding: 1.5rem var(--page-gutter) 2rem;
+  background: #101d17;
+  color: var(--color-cream);
+  text-align: left;
+}
+
+/* Fotoet ligger bag overskrift og tekst. */
+.arena .hero figure {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+}
+
+.arena .hero figure img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 70%;
+}
+
+.arena .hero figure::after {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(transparent 25%, #101d17 100%);
+  content: "";
+}
+
+.arena .hero-indhold {
+  width: 100%;
+  max-width: 80rem;
+  margin: 0 auto;
+}
+
+.arena .hero h1 {
+  margin-bottom: 0.75rem;
+  font-size: 2rem;
+}
+
+.arena .hero p {
+  max-width: 32ch;
+}
+
+/* Koncertmenu */
+.koncertmenu,
+.praktisk-info {
+  width: calc(100% - 2 * var(--page-gutter));
+  max-width: 70rem;
+  margin: 1rem auto;
+  text-align: left;
+}
+
+.koncertmenu {
+  display: grid;
+  gap: 0.75rem;
+  padding: 0.75rem;
+  border: 1px solid var(--color-gold);
+  border-radius: 1.25rem;
+}
+
+.koncertmenu img {
+  width: 100%;
+  max-height: 24rem;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 0.75rem;
+}
+
+.koncertmenu h3 {
+  margin-top: 1rem;
+  font-size: 1.125rem;
+}
+
+.koncertmenu p {
+  margin-top: 0.25rem;
+}
+
+/* Kalender */
+#koncertdage {
+  padding: 1.5rem var(--page-gutter);
+  background: var(--color-green);
+  color: var(--color-cream);
+  text-align: left;
+}
+
+.kalender-ramme {
+  display: grid;
+  gap: 0.75rem;
+  max-width: 70rem;
+  margin: 0 auto;
+  padding: clamp(0.5rem, 2.5vw, 1.25rem);
+  border: 2px solid var(--color-gold);
+  border-radius: 1.25rem;
+}
+
+.kalender-booking {
+  justify-self: start;
+}
+
+#kalender,
+#kalender caption {
+  background: var(--color-cream);
+  color: var(--color-green);
+}
+
+#kalender {
+  width: 100%;
+  border-spacing: 0.25rem;
+  border-radius: 0 0 0.5rem 0.5rem;
+  table-layout: fixed;
+  text-align: center;
+}
+
+#kalender caption {
+  padding: 0.5rem;
+  border-radius: 0.5rem 0.5rem 0 0;
+  font-weight: bold;
+  text-align: left;
+}
+
+.kalender-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+#kalender-maaned {
+  font: clamp(1.125rem, 0.9rem + 1vw, 1.75rem) var(--font-heading);
+}
+
+.kalender-pile {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.kalender-pile button {
+  width: var(--target-size);
+  height: var(--target-size);
+  padding: 0;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  background: transparent;
+  color: inherit;
+  font: 1.5rem/1 var(--font-body);
+  cursor: pointer;
+}
+
+.kalender-pile button[aria-disabled="true"] {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.kalender-pile button:not([aria-disabled="true"]):hover {
+  background: var(--color-green);
+  color: var(--color-cream);
+}
+
+#kalender th,
+#kalender td {
+  height: 2rem;
+  padding: 0.2rem 0;
+  border-radius: 0.25rem;
+}
+
+#kalender td {
+  height: 2.5rem;
+  padding: 0;
+}
+
+#kalender td:not(:empty) {
+  background: var(--color-paper);
+}
+
+#kalender td.marked-day {
+  background: var(--color-chili);
+  color: #fff;
+}
+
+#kalender td.menu-day {
+  box-shadow: inset 0 0 0 2px var(--color-gold);
+}
+
+#kalender-valg:empty {
+  display: none;
+}
+
+.kalender-dato {
+  display: block;
+  line-height: 1.15;
+  width: 100%;
+  min-height: 2rem;
+  padding: 0.15rem 0;
+  border: 0;
+  border-radius: 0.25rem;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+
+/* Pulsen vises på hover, og et klik ændrer ikke farven. */
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .kalender-dato:hover {
+    animation: dato-puls 0.4s ease;
+  }
+}
+
+@keyframes dato-puls {
+  50% {
+    transform: scale(1.08);
+  }
+}
+
+.kalender-dato:focus-visible {
+  outline: 2px solid var(--color-green);
+  outline-offset: -2px;
+}
+
+.marked-day .kalender-dato:focus-visible {
+  outline-color: var(--color-gold);
+}
+
+#kalender small {
+  display: block;
+  font-size: 0.625rem;
+}
+
+/* Godt at vide og knapper nederst */
+.side-knapper {
+  padding: 0 var(--page-gutter) 1rem;
+}
+
+.praktisk-info {
+  display: grid;
+  gap: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--color-gold);
+}
+
+.praktisk-info h2 {
+  margin-bottom: 0.5rem;
+}
+
+.praktiske-spoergsmaal details {
+  border-top: 1px solid var(--color-gold);
+}
+
+.praktiske-spoergsmaal summary {
+  min-height: 44px;
+  padding: 0.75rem 0;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.praktiske-spoergsmaal p {
+  margin: 0 0 0.75rem;
+}
+
+@media (min-width: 56rem) {
+  .arena .hero {
+    justify-content: center;
+    min-height: min(42vw, 37.5rem);
+    padding: 2.5rem var(--page-gutter);
+  }
+
+  .arena .hero figure {
+    left: 20%;
+  }
+
+  .arena .hero figure::after {
+    background: linear-gradient(to right, #101d17, transparent 80%);
+  }
+
+  .arena .hero h1 {
+    color: var(--color-gold);
+    font-size: clamp(2.5rem, 4vw, 3.5rem);
+  }
+
+  .koncertmenu {
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+    gap: 1.5rem;
+    padding: 1rem;
+    margin: 2rem auto;
+    text-align: center;
+  }
+
+  .koncertmenu img {
+    max-height: none;
+    aspect-ratio: 614 / 761;
+  }
+
+  .koncertmenu > div {
+    align-self: center;
+    padding: 2rem 0;
+    font-size: clamp(1.125rem, 1rem + 0.45vw, 1.375rem);
+  }
+
+  .koncertmenu h3 {
+    margin-top: 1.5rem;
+    font-size: clamp(1.375rem, 1.1rem + 0.55vw, 1.75rem);
+  }
+
+  .kalender-ramme {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    align-items: start;
+    padding: 1.25rem;
+  }
+
+  /* Tabellen står i højre kolonne ved siden af tekst og knapper. */
+  #kalender {
+    grid-column: 2;
+    grid-row: 1 / 4;
+  }
+
+  #kalender-status {
+    grid-row: 2;
+  }
+
+  .praktisk-info {
+    grid-template-columns: 2fr 3fr;
+    padding: 1rem 0 1.5rem;
+  }
+
+}
+
+.arena .hero figure {
+  margin: 0;
+}
+
+.arena .hero h1 span {
+  display: block;
+}
+
+.arena-kicker {
+  font-size: var(--text-small);
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.koncertmenu .arena-menu-label {
+  color: var(--color-chili);
+  font-family: var(--font-heading);
+}
+
+.koncertmenu .koncertmenu-pris {
+  margin-top: 1rem;
+  color: #8a6122;
+  font: 1.75rem var(--font-heading);
+}
+
+.kalender-ramme > div > p {
+  margin-top: 0.75rem;
+}
+
+@media (max-width: 55.99rem) {
+  .koncertmenu {
+    text-align: center;
+  }
+
+  .koncertmenu > div {
+    padding-inline: 0.5rem;
+  }
+
+  .arena-kicker {
+    display: none;
+  }
+
+  .koncertmenu figure {
+    margin: 0;
+  }
+}
+
+@media (min-width: 56rem) {
+  .arena .hero h1 {
+    color: var(--color-cream);
+  }
+
+  .arena .hero h1 span {
+    color: var(--color-gold);
+    font-size: 1.55em;
+  }
+
+  .arena-allergen {
+    display: none;
+  }
+
+  .koncertmenu,
+  .praktisk-info,
+  .kalender-ramme {
+    max-width: var(--content-width);
+  }
+
+  .koncertmenu figure {
+    margin: 0;
+  }
+
+  .koncertmenu .koncertmenu-pris {
+    margin-top: 1.5rem;
+    font-size: clamp(2rem, 1.5rem + 1vw, 2.5rem);
+  }
+
+  #kalender td {
+    height: clamp(2.5rem, 3.75vw, 3.5rem);
+  }
+}

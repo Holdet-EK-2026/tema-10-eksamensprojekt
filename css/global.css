@@ -1,3 +1,4 @@
+/* Genereret fra styles/global.css.in med node styles/build.mjs */
 @font-face {
   font-family: "Chonburi";
   src: url("../assets/fonts/chonburi-400.woff2") format("woff2");
@@ -53,17 +54,16 @@
 }
 
 html {
-  scroll-padding-block-start: var(--header-offset);
-  -webkit-text-size-adjust: 100%;
+  scroll-padding-block-start: 0rem;
 }
 
 body {
   margin: 0;
-  background: var(--color-background);
-  color: var(--color-text);
-  font-family: var(--font-body);
-  font-size: var(--text-body);
-  line-height: var(--line-height-body);
+  background: #f5ebdd;
+  color: #203d32;
+  font-family: "Sarabun", Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.55;
   overflow-wrap: anywhere;
 }
 
@@ -72,21 +72,21 @@ h2,
 h3,
 h4 {
   margin: 0;
-  font-family: var(--font-heading);
+  font-family: "Chonburi", Georgia, serif;
   font-weight: 400;
-  line-height: var(--line-height-heading);
+  line-height: 1.16;
 }
 
 h1 {
-  font-size: var(--text-title);
+  font-size: clamp(2.375rem, 1.625rem + 3vw, 4.875rem);
 }
 
 h2 {
-  font-size: var(--text-section);
+  font-size: clamp(2rem, 1.625rem + 1.55vw, 3.625rem);
 }
 
 h3 {
-  font-size: var(--text-subheading);
+  font-size: clamp(1.375rem, 1.125rem + 0.65vw, 2rem);
 }
 
 p,
@@ -98,7 +98,7 @@ dd {
 }
 
 p + p {
-  margin-block-start: var(--space-4);
+  margin-block-start: 1rem;
 }
 
 a {
@@ -142,32 +142,32 @@ button:disabled {
 }
 
 :focus-visible {
-  outline: 2px solid var(--color-green);
+  outline: 2px solid #203d32;
   outline-offset: 3px;
-  box-shadow: 0 0 0 3px var(--color-cream);
+  box-shadow: 0 0 0 3px #f5ebdd;
 }
 
 :where([id]) {
-  scroll-margin-block-start: var(--space-3);
+  scroll-margin-block-start: 0.75rem;
 }
 
 .content-width {
-  inline-size: min(var(--content-width), calc(100% - 2 * var(--page-gutter)));
+  inline-size: min(80rem, calc(100% - 2 * clamp(1.5rem, 5.55vw, 5rem)));
   margin-inline: auto;
 }
 
 .section {
-  padding-block: var(--space-section);
+  padding-block: clamp(3rem, 2rem + 4vw, 6rem);
 }
 
 .prose {
-  max-inline-size: var(--prose-width);
+  max-inline-size: 65ch;
 }
 
 .split-layout {
   display: grid;
   align-items: start;
-  gap: var(--space-8);
+  gap: 2rem;
 }
 
 .split-layout > * {
@@ -181,18 +181,18 @@ button:disabled {
   block-size: 1px;
   padding: 0;
   overflow: hidden;
-  clip-path: inset(50%);
+  opacity: 0;
   white-space: nowrap;
 }
 
 .skip-link:focus {
   position: fixed;
   z-index: 20;
-  inset-block-start: var(--space-4);
-  inset-inline-start: var(--page-gutter);
-  padding: var(--space-3) var(--space-4);
-  background: var(--color-cream);
-  color: var(--color-green);
+  inset-block-start: 1rem;
+  inset-inline-start: clamp(1.5rem, 5.55vw, 5rem);
+  padding: 0.75rem 1rem;
+  background: #f5ebdd;
+  color: #203d32;
 }
 
 @media (min-width: 48rem) {

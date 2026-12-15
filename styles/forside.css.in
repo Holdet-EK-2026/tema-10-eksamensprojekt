@@ -1,0 +1,459 @@
+/* Forsidens hero og handlinger i indholdet. */
+.home-hero__content {
+  inline-size: min(95rem, 100% - 2 * clamp(1.5rem, 2.5vw, 3rem));
+}
+
+@media (width < 48rem) {
+  .site-header__inner {
+    inline-size: min(var(--content-width), 100% - 3rem);
+  }
+}
+
+:where(main, footer) .button:not(:where(.page-action-buttons > .button)) {
+  border-radius: var(--radius-pill);
+  font-weight: 400;
+}
+
+:where(main, footer) .button--outline {
+  border: 2px solid var(--color-gold);
+  font-weight: 600;
+}
+
+.eyebrow,
+.dialog__label {
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+}
+
+.eyebrow {
+  margin-bottom: var(--space-3);
+}
+
+.home-intro .eyebrow,
+.home-event .eyebrow,
+.home-event time {
+  color: var(--color-chili);
+}
+
+/* Video og læsekontrast */
+.home-hero {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  align-content: end;
+  min-height: clamp(32rem, 75svh, 42rem);
+  padding-block: 5rem 7rem;
+  background: #101f1a;
+  color: var(--color-cream);
+}
+
+.home-hero__video,
+.home-hero::before {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.home-hero__video {
+  z-index: -2;
+  object-fit: cover;
+}
+
+.home-hero::before {
+  z-index: -1;
+  background: linear-gradient(transparent 8%, rgb(12 27 22 / 88%) 54%, #101f1a 100%);
+  content: "";
+}
+
+.home-hero::after {
+  position: absolute;
+  inset: auto 0 0;
+  height: var(--woven-height);
+  background: var(--woven-border) center / cover;
+  content: "";
+}
+
+@media (min-width: 64rem) {
+  .home-hero::after {
+    height: var(--woven-height-wide);
+    background-image: var(--woven-border-wide);
+  }
+}
+
+.home-hero h1 {
+  font-size: clamp(2rem, 9.5vw, 3.5rem);
+  line-height: 1.08;
+}
+
+.home-hero__highlight {
+  display: block;
+  color: var(--color-gold);
+  font-size: clamp(2.75rem, 15.9vw, 7.375rem);
+  line-height: 1.12;
+}
+
+.home-hero h1 + p {
+  max-width: 38ch;
+  margin-top: var(--space-3);
+  font-size: var(--text-lead);
+  line-height: 1.35;
+}
+
+@media (width < 48rem) {
+  .home-hero {
+    min-height: clamp(29rem, 66svh, 36rem);
+    padding-block: 3rem 3.5rem;
+  }
+
+  .home-hero h1 + p {
+    font-size: 1rem;
+    line-height: 1.45;
+  }
+
+  main .home-hero .button-group {
+    margin-top: var(--space-4);
+  }
+}
+
+main .button-group {
+  margin-top: var(--space-6);
+}
+
+.home-hero .button,
+.home-concert .button-group .button {
+  flex: 1 1 7rem;
+  max-width: 13rem;
+  padding-inline: var(--space-2);
+}
+
+.home-hero .button--gold,
+.home-concert .button-group .button--gold {
+  max-width: 11rem;
+}
+
+/* På mobil står billederne mellem overskrift og brødtekst. */
+.home-intro,
+.home-event {
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-4);
+}
+
+.home-intro .prose,
+.home-event .prose {
+  display: contents;
+}
+
+.home-intro .eyebrow,
+.home-event .eyebrow {
+  margin: 0;
+}
+
+main h2 {
+  font-size: clamp(2.125rem, 9vw, 3.5rem);
+  line-height: 1.1;
+  text-wrap: balance;
+}
+
+.home-intro__media,
+.home-event > img {
+  grid-row: 3;
+  position: relative;
+  margin-bottom: var(--space-3);
+}
+
+.home-intro__media > img:first-child,
+.home-event > img {
+  width: 100%;
+  object-fit: cover;
+  border-radius: var(--radius-card);
+  outline: 1px solid var(--color-gold);
+  outline-offset: 0.25rem;
+}
+
+.home-intro__ornament {
+  position: absolute;
+  bottom: -1.65rem;
+  right: 0;
+  width: 4.5rem;
+}
+
+.home-intro p + p {
+  margin: 0;
+}
+
+.home-intro .button,
+.home-event .button {
+  justify-self: start;
+  padding-inline: var(--space-6);
+}
+
+/* Royal Arena */
+.home-concert {
+  width: 100%;
+  padding: 0;
+  gap: 0;
+  background: var(--color-green);
+  color: var(--color-cream);
+}
+
+.home-concert > img {
+  grid-row: 1;
+  width: 100%;
+  aspect-ratio: 1.5;
+  object-fit: cover;
+  border-bottom: 2px solid var(--color-gold);
+}
+
+.home-concert .prose {
+  width: 100%;
+  max-width: 45rem;
+  padding: var(--space-section) var(--page-gutter);
+  margin-inline: auto;
+}
+
+.home-concert .eyebrow {
+  color: var(--color-gold);
+}
+
+.home-concert h2 + p {
+  margin-top: var(--space-6);
+}
+
+.home-concert__facts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: var(--space-3);
+  margin-top: var(--space-6);
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--color-gold);
+}
+
+.home-concert__facts dd {
+  grid-row: 1;
+  font-weight: 600;
+}
+
+.home-concert__facts dt,
+.home-concert .button-group + p,
+#koncertmenu .button + p {
+  font-size: var(--text-small);
+}
+
+.home-concert .button-group {
+  max-width: 24.75rem;
+}
+
+.home-concert .button-group + p {
+  width: min(100%, 24.75rem);
+  padding-left: 52%;
+  margin-top: var(--space-2);
+  text-align: center;
+}
+
+#koncertmenu .dialog__title {
+  font-size: clamp(1.5rem, 8.5vw, 2.25rem);
+}
+
+#koncertmenu [data-concert-price] {
+  border-bottom: 1px solid var(--color-gold);
+  padding-bottom: var(--space-4);
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+#koncertmenu p + p {
+  margin: 0;
+}
+
+#koncertmenu .button + p {
+  text-align: center;
+}
+
+/* Næste event og sidehandlinger */
+.home-event .eyebrow {
+  letter-spacing: normal;
+  font-size: 1rem;
+}
+
+.home-event > img {
+  grid-row: 4;
+  aspect-ratio: 1.4;
+}
+
+.home-event time {
+  font-weight: 700;
+}
+
+.home-event [data-event-date] {
+  font-size: 1.25rem;
+}
+
+.home-event [data-event-program] p + p {
+  margin-top: var(--space-2);
+}
+
+.home-event .button {
+  min-width: min(100%, 12.75rem);
+  border-width: 2px;
+}
+
+.home-actions.button-group {
+  justify-content: center;
+  margin-top: 0;
+  padding-block: var(--space-8);
+  border-top: 2px solid var(--color-gold);
+}
+
+@media (min-width: 48rem) {
+  .home-hero {
+    align-content: center;
+    min-height: clamp(35rem, 53vw, 52rem);
+    padding-block: 4rem 7rem;
+  }
+
+  .home-hero::before {
+    background: linear-gradient(90deg, #0d1b16 0%, rgb(13 27 22 / 90%) 28%, transparent 85%);
+  }
+
+  .home-hero::after {
+    display: none;
+  }
+
+  .home-hero__highlight {
+    font-size: clamp(5rem, 8.2vw, 7.375rem);
+  }
+
+  .home-hero h1 + p {
+    max-width: 48ch;
+  }
+
+  .home-intro,
+  .home-event {
+    grid-template-columns: 41% 53%;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0;
+  }
+
+  .home-intro {
+    padding-block: clamp(3rem, 4.5vw, 4.5rem);
+  }
+
+  .home-intro .prose,
+  .home-event .prose {
+    display: block;
+  }
+
+  main h2 {
+    font-size: clamp(2.125rem, 3.9vw, 3.5rem);
+    text-wrap: initial;
+  }
+
+  .home-intro h2,
+  .home-event h2 {
+    margin-block: var(--space-4);
+  }
+
+  .home-intro h2 + p,
+  .home-intro p + p,
+  .home-concert h2 + p {
+    max-width: 50ch;
+    font-size: 1.125rem;
+  }
+
+  .home-intro p + p {
+    margin-top: var(--space-5);
+  }
+
+  .home-intro__media,
+  .home-event > img {
+    grid-row: auto;
+    margin: 0;
+  }
+
+  .home-intro__media > img:first-child,
+  .home-event > img {
+    outline: none;
+    box-shadow: 1.125rem 1.125rem var(--color-cream),
+                1.125rem 1.125rem 0 1px var(--color-gold);
+  }
+
+  .home-intro__ornament {
+    right: 100%;
+    bottom: 0;
+    width: clamp(4rem, 7.25vw, 6.5rem);
+  }
+
+  .home-intro .button,
+  .home-event .button,
+  .home-event h3 {
+    margin-top: var(--space-8);
+  }
+
+  .home-event h3 {
+    margin-bottom: var(--space-4);
+  }
+
+  .home-concert {
+    grid-template-columns: 46% 54%;
+    align-items: stretch;
+  }
+
+  .home-concert > img {
+    height: 100%;
+    aspect-ratio: auto;
+    border: 0;
+    border-right: 1px solid var(--color-gold);
+  }
+
+  .home-concert .prose {
+    margin: 0;
+    align-self: center;
+    padding: clamp(3rem, 6vw, 6rem) clamp(2rem, 6.5vw, 6rem);
+  }
+
+  .home-concert h2 {
+    max-width: 13ch;
+  }
+
+  .home-concert .button-group + p {
+    padding-left: min(52%, 13rem);
+  }
+}
+
+/* Den lille knap styrer kun den dekorative video. */
+.home-hero__playback {
+  position: absolute;
+  inset-block-start: var(--space-4);
+  inset-inline-end: var(--page-gutter);
+  display: grid;
+  place-items: center;
+  inline-size: 2.75rem;
+  block-size: 2.75rem;
+  border: 1px solid var(--color-gold);
+  border-radius: 50%;
+  background: var(--color-green);
+  color: var(--color-cream);
+  cursor: pointer;
+}
+
+.home-hero__playback::before {
+  content: "";
+  margin-inline-start: 0.125rem;
+  border-block: 0.4rem solid transparent;
+  border-inline-start: 0.65rem solid currentColor;
+}
+
+.home-hero__playback[data-playing]::before {
+  inline-size: 0.6rem;
+  block-size: 0.8rem;
+  margin: 0;
+  border: 0;
+  border-inline: 0.18rem solid currentColor;
+}
+
+.home-hero__playback:focus-visible {
+  outline-color: var(--color-cream);
+}
