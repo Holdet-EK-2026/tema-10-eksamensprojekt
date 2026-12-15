@@ -1,24 +1,20 @@
-/* Forsidens navigation og knapper */
-.site-header {
-  display: flex;
-  flex-direction: column;
-}
-
-.site-header.woven-border::after {
-  order: -1;
-}
-
-.site-header__inner,
+/* Forsidens hero og handlinger i indholdet. */
 .home-hero__content {
   inline-size: min(95rem, 100% - 2 * clamp(1.5rem, 2.5vw, 3rem));
 }
 
-.button {
+@media (width < 48rem) {
+  .site-header__inner {
+    --page-gutter: 1.5rem;
+  }
+}
+
+:where(main, footer) .button {
   border-radius: var(--radius-pill);
   font-weight: 400;
 }
 
-.button--outline {
+:where(main, footer) .button--outline {
   border: 2px solid var(--color-gold);
   font-weight: 600;
 }

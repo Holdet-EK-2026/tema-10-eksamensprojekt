@@ -238,7 +238,6 @@
   }
 
   @media (width < 64rem) {
-    .site-header__inner,
     .events-hero__content {
       width: 95%;
     }

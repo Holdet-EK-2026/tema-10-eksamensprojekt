@@ -7,7 +7,6 @@
   background: linear-gradient(0deg, #10271ef5, #10271e99 55%, #10271e22 95%),
     var(--color-green) url("../assets/om-os/morter.webp") center / cover no-repeat;
 }
-.site-header__inner,
 .hero-content {
   inline-size: min(95rem, 100% - 2 * clamp(1.5rem, 2.5vw, 3rem));
 }
