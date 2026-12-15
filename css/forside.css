@@ -9,7 +9,7 @@
   }
 }
 
-:where(main, footer) .button {
+:where(main, footer) .button:not(:where(.page-action-buttons > .button)) {
   border-radius: var(--radius-pill);
   font-weight: 400;
 }
@@ -297,11 +297,6 @@ main h2 {
   margin-top: 0;
   padding-block: var(--space-8);
   border-top: 2px solid var(--color-gold);
-}
-
-.home-actions .button {
-  min-width: 6.5rem;
-  font-weight: 700;
 }
 
 @media (min-width: 48rem) {

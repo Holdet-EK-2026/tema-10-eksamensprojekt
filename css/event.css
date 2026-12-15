@@ -219,10 +219,6 @@
   font: 0.8125rem var(--font-inter);
 }
 
-.events-actions .button {
-  border-radius: var(--radius-pill);
-}
-
 .events-actions {
   justify-content: center;
   padding-block: 1.625rem;

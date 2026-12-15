@@ -237,10 +237,6 @@
 
 /* Godt at vide og knapper nederst */
 .side-knapper {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 0.5rem;
   padding: 0 var(--arena-sideafstand) 1rem;
 }
 

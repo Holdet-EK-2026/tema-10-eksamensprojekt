@@ -171,21 +171,6 @@
   margin-block: var(--space-8);
 }
 
-.food-actions .button {
-  border-radius: var(--radius-pill);
-}
-
-@media (max-width: 30rem) {
-  .food-actions {
-    gap: 0.5rem;
-  }
-
-  .food-actions .button {
-    padding-inline: 0.625rem;
-    font-size: 0.875rem;
-  }
-}
-
 @media (width < 48rem) {
   .site-header__inner,
   .food-hero {

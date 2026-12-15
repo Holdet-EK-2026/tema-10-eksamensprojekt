@@ -65,6 +65,15 @@
   gap: var(--space-3);
 }
 
+.page-action-buttons {
+  justify-content: center;
+}
+
+.page-action-buttons > .button {
+  min-inline-size: 7rem;
+  border-radius: var(--radius-pill);
+}
+
 .icon-button {
   display: inline-grid;
   place-items: center;
