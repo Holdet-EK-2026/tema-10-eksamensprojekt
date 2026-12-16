@@ -49,6 +49,11 @@
   border-radius: var(--radius-card);
 }
 
+/* Giv de første drikkevarer plads, mens de hentes. */
+[data-cocktail-menu][aria-busy="true"] {
+  min-block-size: 40svh;
+}
+
 .cocktail-card::before {
   position: absolute;
   inset: 4px;

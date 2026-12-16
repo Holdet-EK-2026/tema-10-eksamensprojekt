@@ -259,6 +259,20 @@
   border: 0;
 }
 
+/* Hold pladsen stabil. Hvis mobilmenuen ikke starter, vis de almindelige links efter 3 sekunder. */
+@media (width < 64rem) and (scripting: enabled) {
+  [data-navigation]:not([data-menu-ready]) .site-nav {
+    animation: vent-paa-mobilmenu 3s;
+  }
+}
+
+@keyframes vent-paa-mobilmenu {
+  from, to {
+    position: absolute;
+    visibility: hidden;
+  }
+}
+
 [data-menu-ready][data-menu-mobile] .site-nav {
   display: none;
 }

@@ -6,11 +6,13 @@
     <title>Eventkalender | Kinzo</title>
     <meta name="description" content="Se Kinzos eventkalender i Ørestad." />
     <link rel="icon" type="image/png" sizes="64x64" href="assets/logos/kinzo-knz-favicon.png" />
-    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="preload" href="assets/images/kinzo/eventkalender-hero.webp" as="image" fetchpriority="high">
     <link rel="stylesheet" href="css/global.css" />
     <link rel="stylesheet" href="css/components.css" />
     <link rel="stylesheet" href="css/footer.css" />
     <link rel="stylesheet" href="css/event.css" />
+    <link rel="preconnect" href="https://kgqgbjenamizthvgnshp.supabase.co" crossorigin>
+    <link rel="modulepreload" href="js/supabase.js">
     <script type="module" src="js/event.js"></script>
     <script type="module" src="js/scroll-to-top.js"></script>
   </head>
@@ -21,7 +23,9 @@
     <header id="top" class="site-header woven-border" tabindex="-1">
       <div class="site-header__inner content-width">
         <a class="brand" href="index.html">
-          <img src="assets/images/kinzo/kinzo-logo.webp" alt="Kinzo – forsiden" width="190" height="65" />
+          <img src="assets/images/kinzo/kinzo-logo.webp"
+               srcset="assets/images/kinzo/kinzo-logo-400.webp 400w, assets/images/kinzo/kinzo-logo.webp 800w"
+               sizes="(min-width: 64rem) 190px, 153px" alt="Kinzo – forsiden" width="190" height="65" />
         </a>
         <button class="menu-button" type="button" commandfor="mobilmenu" command="show-modal" aria-controls="mobilmenu" aria-haspopup="dialog">
           <img src="assets/icons/mobilmenu-aabn.svg" alt="Åbn hovedmenu" />
@@ -80,7 +84,7 @@
       <section class="events-upcoming" aria-labelledby="kommende-arrangementer" data-events-upcoming hidden>
         <div class="content-width">
           <h2 id="kommende-arrangementer">Flere oplevelser hos Kinzo</h2>
-          <div class="events-grid" data-event-list></div>
+          <div class="events-grid" data-event-list aria-busy="true"></div>
         </div>
       </section>
 
@@ -104,7 +108,9 @@
     <footer class="site-footer woven-border" data-site-footer>
       <div class="site-footer__grid content-width">
         <div class="site-footer__details" data-footer-content>
-          <a href="index.html"><img src="assets/images/kinzo/kinzo-logo.webp" alt="Kinzo – forsiden" width="153" height="52" loading="lazy"></a>
+          <a href="index.html"><img src="assets/images/kinzo/kinzo-logo.webp"
+               srcset="assets/images/kinzo/kinzo-logo-400.webp 400w, assets/images/kinzo/kinzo-logo.webp 800w"
+               sizes="(min-width: 64rem) 190px, 153px" alt="Kinzo – forsiden" width="153" height="52" loading="lazy"></a>
           <div class="site-footer__socials">
             <a class="icon-button" href="https://www.instagram.com/kinzo.copenhagen/" target="_blank" rel="noopener">
               <img src="assets/icons/instagram.svg" alt="Kinzo på Instagram" width="30" height="30" loading="lazy">

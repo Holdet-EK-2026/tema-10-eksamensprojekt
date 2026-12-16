@@ -302,6 +302,11 @@
   }
 }
 
+/* Reservér plads til næste event, så "Private arrangementer" ikke hopper. */
+main:has([data-event-list][aria-busy="true"]) .events-status {
+  min-block-size: clamp(24rem, 55svh, 36rem);
+}
+
 .events-status:not(:empty) {
   margin-block: 1.5rem;
 }
