@@ -150,6 +150,19 @@
   line-height: 1.4;
 }
 
+.spice-guide {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.25rem 1rem;
+  font-weight: 600;
+}
+
+.spice-guide > span,
+.item-spice {
+  white-space: nowrap;
+}
+
 .food-categories {
   margin-top: 2rem;
   text-align: left;

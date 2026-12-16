@@ -37,6 +37,7 @@ const connection = {
 };
 
 const formatPrice = new Intl.NumberFormat("da-DK", { maximumFractionDigits: 2 });
+const spiceLabels = ["Mild", "Medium", "Stærk"];
 const template = document.querySelector("#food-item-template");
 
 function priceInKroner(price) {
@@ -45,7 +46,18 @@ function priceInKroner(price) {
 
 function renderItem(item) {
   const row = template.content.firstElementChild.cloneNode(true);
-  row.querySelector("[data-item-name]").textContent = item.name;
+  const name = row.querySelector("[data-item-name]");
+  name.textContent = item.name;
+
+  const label = spiceLabels[item.spice_level - 1];
+  if (label) {
+    const spice = document.createElement("span");
+    spice.className = "item-spice";
+    spice.setAttribute("role", "img");
+    spice.setAttribute("aria-label", "Styrke: " + label);
+    spice.textContent = "🌶️".repeat(item.spice_level);
+    name.after(" ", spice);
+  }
 
   const description = row.querySelector("[data-item-description]");
   description.textContent = item.description ?? "";
@@ -69,7 +81,7 @@ async function loadFood(categories) {
     const rows = await fetchRows({
       ...connection,
       table: "menu_categories",
-      select: "id,name,menu_items(name,description,price_dkk,dietary_label)",
+      select: "id,name,menu_items(name,description,price_dkk,dietary_label,spice_level)",
       params: {
         section: "in.(food,drinks)",
         is_published: "eq.true",
